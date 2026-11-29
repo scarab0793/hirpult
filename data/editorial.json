@@ -9706,123 +9706,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-da894574b690c55171",
-      "r": "Belpolitika",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:03:54+00:00",
-      "t": "Velkey György újabb levelet mutatott be, amelyben Orbán Áron a miniszterelnök testvéreként kért segítséget az iraki nagykövettől",
-      "s": "A Tisza-kormány nyilvánosságra hozott leveleket, amelyek szerint a gyanúsított Orbán Áron 2023-ban vízumügyben a miniszterelnök testvéreként kért segítséget. A Fidesz szerint a közlés rágalmazás, Velkey György szerint a levelek a családi kapcsolatokra hivatkozást mutatják.",
-      "p": [
-        "A Tisza-kormány folytatja azoknak a leveleknek a nyilvánosságra hozatalát, amelyekkel azt igyekeznek bizonyítani, hogy Orbán Áron a miniszterelnök testvérére hivatkozva zaklatta az illetékeseket. Orbán Áron embercsempészés és befolyással üzérkedés gyanúja miatt előzetesben van. A bíróság letartóztatását múlt szerdán rendelte el a Nemzeti Nyomozó Iroda és a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal által négy személy ellen indított eljárásban.",
-        "Velkey György külügyi államtitkár egy olyan e-mailt mutatott be, amelyet Orbán Áron 2023 augusztusában írt az iraki nagykövetnek. Ebben egy kis segítséget kért 16 főnek időpont-egyeztetéshez, és jelezte, hogy a helyi partner készen áll a munkára, később valószínűleg további három csoport is érkezne. A levél végére külön odaírta, hogy ő a miniszterelnök testvére.",
-        "Az államtitkár szerint a levél hangvételéből nem úgy tűnik, mintha ez lett volna az első ilyen megkeresés. Múlt pénteken egy másik levelet is bemutatott, amelyben Orbán Áron Szijjártó Péter külügyminiszternek ajánlotta szolgálatait, a külügyminiszter pedig továbbította azt a munkatársainak.",
-        "Orbán Viktor Fidesz-elnök korábban, Havasi Bertalanon keresztül azt állította, hogy a kormányzati döntéseket az ő kormánya idején személyes vagy rokoni kapcsolatra hivatkozva nem lehetett befolyásolni. A volt miniszterelnök titkársága a levelek közlését újabb rágalmazási kísérletnek nevezte.",
-        "A bíróság a miniszterelnök testvérét egy hónapra előzetesben tartja, élettársa esetében ugyanígy döntött. A harmadik gyanúsítottat bűnügyi felügyelet alá helyezték, a negyedik gyanúsított szabadlábon védekezhet. Az ügyben tehát továbbra is csak gyanúsítások szerepelnek, bírósági ítélet nincs."
-      ],
-      "cav": "A források eltérnek abban, hogy Velkey György mikor hozta nyilvánosságra az e-maileket: az egyik szerint kedden, a másik szerint csütörtökön. Az egyik forrás a külügyminiszter nevét másként írja, mint a másik. Nem derül ki, válaszolt-e a nagykövet, és hogy a levelek nyomán történt-e bármilyen intézkedés. Az államtitkár bemutatása kormányzati forrásból származik, a levelek hitelességét a források nem ellenőrizték.",
-      "op": "A levelek nyilvánosságra hozatala jogos lehet, de egy folyamatban lévő büntetőügyben a kormány egyoldalú közlése politikai üzenetnek is tűnik. Ha a dokumentumok számítanak, a teljes iratanyagot a nyomozó hatóságok és a nyilvánosság előtt is hozzáférhetővé kell tenni, nem válogatva.",
-      "src": [
-        [
-          "444",
-          "https://444.hu/2026/11/19/orban-aron-az-iraki-nagykovetet-is-zargatta-vizumugyben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/belfold/2026/11/19/orban-aron-vizumugy-tisza/"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/belfold/2026/11/19/orban-aron-miniszterelnok-testvere-alairassal-kert-segitseget-az-iraki-nagykovettol-orban-viktor-occse"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/gazdasag/20261119_orban-aron-iraki-nagykovet-vizumbotrany-level"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/19/orban-aron-orban-viktor-vizum-szijjarto-peter-konzulok-velkey-gyorgy-dokumentumok-kulugyminiszterium-iraki-nagykovet/"
-        ]
-      ],
-      "img": "https://assets.4cdn.hu/kraken/8PlPPo8C2545zwYqs.jpeg",
-      "imgs": "444",
-      "imgl": "https://444.hu/2026/11/19/orban-aron-az-iraki-nagykovetet-is-zargatta-vizumugyben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "cred": "Kép: 444 – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-77ade2ebac7fa96f26",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T13:51:19+00:00",
-      "t": "Orbán Áron vízumügylete miatt nyomozás indult, a levélről szóló állítások vitatottak",
-      "s": "Orbán Áron, Orbán Viktor testvére ellen embercsempészés és befolyással való üzérkedés gyanújával folyik nyomozás egy vietnámi vízumügylet miatt. A Blikk szerint egy Velkey György László nevéhez kötődő levél került a középpontba.",
-      "p": [
-        "A Blikk beszámolója szerint Velkey György László, a Tisza parlamenti képviselője, aki a külügyminisztérium államtitkára is, olyan iratot tett közzé, amely 2023 augusztusában keletkezett, és Orbán Áron nevéhez köthető. A szöveg szerint a feladó a bagdadi nagykövet közreműködését kérte a dokumentumban szereplő tizenhat személy ügyében. Az iraton az érintettek neve nem látszik, Velkey állítása szerint a címzett Tar Attila volt, aki akkoriban Irakban képviselte Magyarországot.",
-        "A hatóságok feltételezése szerint Orbán Áron társával együtt pénz fejében segítette vietnámi állampolgárok magyar vízumhoz jutását. Az érintettek rövid képzésre hivatkozva kaptak vízumot, a tanfolyamokon azonban nem vettek részt. A gyanú szerint az ügyben több mint száz ember érintett. A nyomozás üzletszerű haszonszerzés, bűnszövetségben elkövetett embercsempészés és befolyással való üzérkedés gyanúja miatt folyik.",
-        "Az NVVH megítélése szerint Orbán Áron kormányzati kapcsolatai hozzájárulhattak a vízumok megszerzéséhez. Orbán Viktor ezt határozottan visszautasította, irodája közlése szerint senki nem élhetett személyes vagy rokoni kapcsolataival kormányzati döntések befolyásolására. November 11-én Orbán Áront és élettársát egy hónapos letartóztatásba helyezték, védőjük a kényszerintézkedés megalapozottságát vitatja.",
-        "Néhány nappal később Velkey újabb részleteket közölt, amely szerint a külügyminisztérium állítólag kedvezményes elbánást kért a vietnámi konzulátusoktól Orbán Áron cégei számára. Ezt az állítást egyelőre független forrás nem erősítette meg."
-      ],
-      "cav": "A levél tartalmát és a címzett személyét Velkey György László közlése alapján ismerjük, aki politikai szereplő, ezért állításait függetlenül kell ellenőrizni. A külügyminisztériumi kedvezményes elbánásról szóló információ csak állítólagos, a források nem mutatnak rá konkrét dokumentumra.",
-      "op": "Ha egy vízumügyben kormányzati kapcsolatok is szerepet játszhattak, a nyomozás tisztasága a közbizalom tétje is. A gyanú súlyát a bíróságnak kell megítélnie, de a nyilvánosságnak joga van tudni, ki és milyen befolyással intézte az ügyeket. Ha a minisztériumi állítások igazolódnak, a felelősségre vonás nem maradhat el.",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/politika/magyar-politika/orban-aron-vizumugy-vietnami-vizumbotrany-uj-reszletek/s7y76xf"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-3a2a923d195fc2094e",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:00:35+00:00",
-      "t": "2028-tól tilos lesz a rövid távú lakáskiadás a budai Várban, az I. kerület elfogadta a rendeletet",
-      "s": "Az I. kerületi önkormányzat képviselő-testülete elfogadta a rövid távú lakáskiadásról szóló rendeletet, amely a budai Várban 2028. január 1-jétől teljes tiltást vezet be. A Várnegyeden kívül a társasházakra és más lakóépületekre is szigorúbb szabályok vonatkoznak.",
-      "p": [
-        "Az I. kerület képviselő-testülete elfogadta azt a rendeletet, amely a rövid távú lakáskiadást, vagyis az Airbnb-hez hasonló szolgáltatásokat szabályozza. A határozatról az MTI számolt be, a HVG és a Telex is erre hivatkozik. Eszerint a budai Várban 2028. január 1-jétől teljes tiltás lép életbe.",
-        "A tiltást átmeneti időszak előzi meg. A Várnegyed területén a december 31-ig nyilvántartásba vett magán- és egyéb szálláshelyek 2027. december 31-ig folytathatják a tevékenységüket. A rendelet 2027. január 1-jén lép hatályba.",
-        "A Várnegyeden kívül a rendelet a társasház jellegű és a más típusú épületeket különbözteti meg. A társasházakban szintén van átmeneti időszak: a december 31-ig nyilvántartott szálláshelyek 2027. december 31-ig társasházi hozzájárulás nélkül működhetnek. 2028. január 1-jétől viszont ehhez hozzájárulás szükséges. A szabály kiterjed a lakásszövetkezeti házakra és a legalább három lakást magukban foglaló, közös tulajdonú, nem társasház jellegű lakóépületekre is. Ezekben a szálláshelyek egész évben üzemelhetnek.",
-        "A betartást a jegyző ellenőrzi. Szabályszegés esetén bírságot szabhat ki, és elrendelheti a szálláshely 45 napos ideiglenes bezárását. A legmagasabb bírság magánszemélyeknek és egyéni vállalkozóknak 200 ezer forint, jogi személyeknek és más szervezeteknek 2 millió forint lehet.",
-        "A kerületben jelenleg több mint négyszáz nyilvántartott vagy engedéllyel rendelkező magán- és egyéb szálláshely működik, ebből 19 a Várnegyedben. Ezt az önkormányzat korábbi közlése és az előzetes hatásvizsgálat is megerősíti. A Telex beszámolója szerint szeptemberben a kerület szavazást tartott a kérdésről. Ezen 4053 helyi lakos vett részt, miközben a kerületben kicsivel több mint 24 ezren élnek. A résztvevők 58,6 százaléka támogatta a teljes tiltást, 41,4 százalék szerint pedig nincs szükség ilyen korlátozásra. A Várban a tiltást támogatók aránya meghaladta a 66 százalékot.",
-        "A Telex emlékeztetett arra, hogy a VI. kerület már korábban teljesen betiltotta a rövid távú lakáskiadást, Terézváros pedig 2024-ben helyi ügydöntő szavazást tartott, és 2026. január 1-jétől szintén betiltotta. A HVG szerint egy törvényjavaslat négy hónappal kitolná az airbnb-s ingatlanok nyilvántartásba vételére vonatkozó ideiglenes tiltást, Budapesten pedig továbbra sincs egységes szabályozás, a kerületek külön-külön haladnak a tiltás felé."
-      ],
-      "cav": "A szavazás részleteit csak a Telex közli, a HVG nem, és a két forrás nem tér ki arra, mennyire reprezentatív a 4053 fős részvétel a közel 24 ezres lakosságra nézve. A törvényjavaslat állásáról a HVG nem ad bővebb információt, így annak jelenlegi státusza nem ismert.",
-      "op": "A szigor önmagában nem baj, de a szabályok akkor működnek, ha mindenki ugyanazt a sort látja, és a bírság, a bezárás vagy a hozzájárulás sorsa átlátható. Budapesten a kerületek külön-külön döntenek, a lakók és a vendéglátók pedig nem tudhatják, mire számíthatnak. Mikor lesz végre egységes, nyilvános szabály a fővárosban?",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/kkv/20261119_betiltjak-az-airbnb-t-a-budai-varban-rovid-tavu-lakaskiadas"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/gazdasag/2026/11/19/budapest-i-kerulet-airbnb-rovidtavu-lakaskiadas-rendelet-elfogadas-budai-var-tiltas"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/19/airbnb-szabalyozas-budai-var-tiltas-rendelet-i.kerulet/"
-        ]
-      ],
-      "img": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b6292eb2-d77e-44f7-aaed-1901fcf45226.jpg",
-      "imgs": "HVG",
-      "imgl": "https://hvg.hu/kkv/20261119_betiltjak-az-airbnb-t-a-budai-varban-rovid-tavu-lakaskiadas",
-      "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
       "id": "rss-ce8c07a76c1313018c",
       "r": "Kultúra",
       "c": "Hírpult",
@@ -9930,77 +9813,6 @@
       "imgs": "HVG",
       "imgl": "https://hvg.hu/kultura/20261119_megszunik-a-skyshowtime-streaming-sorozatok-filmek",
       "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-363de96763cf54c02e",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:13:46+00:00",
-      "t": "Törölte Facebook-oldalát a Semmelweis Egyetem főorvosa Magyar Péterre tett bejegyzése után",
-      "s": "Kuroli Enikő, a Semmelweis Egyetem klinikai főorvosa törölte Facebook-bejegyzését, majd közösségi oldalát is elérhetetlenné tette, miután a Magyar Péter miniszterelnök magánéletére reagáló posztja komoly vitát váltott ki. Az egyetem elhatárolódott a közléstől.",
-      "p": [
-        "Kuroli Enikő, a Semmelweis Egyetem klinikai főorvosa törölte Facebook-bejegyzését, és a Blikk szerint a Facebook-oldala sem érhető el. A bejegyzés nagy visszhangot váltott ki, a munkáltatója pedig elhatárolódott tőle. Az Index beszámolója szerint a doktornő a bejegyzésben arról írt, hogy szerinte felelőtlenség, ha egy 18 éves fiatalember óvszer nélkül létesít szexuális kapcsolatot, mert se a nem kívánt terhesség, se a nemi betegségek ellen nem védekezik.",
-        "A kifogásolt szöveg Magyar Péter miniszterelnök személyes történetéhez kapcsolódott. A Blikk szerint a főorvos a kormányfőt azért számonkérte, mert 18 éves korában óvszer nélkül szexelt egy fiatal lánnyal. Az Index szerint Kuroli Enikő egy 27 évvel ezelőtti szexuális együttlétről is kérdezte a miniszterelnököt. Magyar Péter kijelentette, hogy egy praktizáló orvos nem kérdezhet fel nyilvánosan sem őt, sem mást ilyen magánéleti kérdésekről, és szerinte az ilyen megnyilatkozás nem volna összhangban az orvosetikai szabályokkal.",
-        "A Blikk úgy tudja, hogy a miniszterelnök egy szóval-idézettel is válaszolt a doktornőnek, ám az Index erről nem ír. A főorvos ezután előbb elnézést kért a közösségi oldalán, majd törölte a bejegyzést. Később nyilvános helyreigazítást tett, és azt írta, nem állt szándékában senki magánügyeiben kutakodni, a megalázás és bántalmazás pedig távol áll tőle. Elismerte, hogy egy idézet félreérthető volt, és azt a látszatot keltette, hogy szakmai véleménye személyes történethez kapcsolódik.",
-        "A Semmelweis Egyetem közleményben jelezte, hogy minden munkatársától elvárja a szakmai és orvosetikai normák betartását. Az intézmény szerint a főorvos szándéka felvilágosító jellegű volt, a forma és a személyeskedő hangnem miatt azonban nem tud azonosulni a közléssel. Az egyetem a munkatárs nevében is elnézést kért az érintettektől. A közlemény az online kommunikációval kapcsolatban is követelményeket fogalmazott meg.",
-        "Az Index szerint Hegedűs Zsolt is reagált az ügyre, az általa mondottak részleteiről azonban a rendelkezésre álló összefoglaló nem ad információt. A történet a hírek alapján a kommunikációs hibáról és a szakmai szerepről szól, a közszereplők magánéletére vonatkozó állítások pedig továbbra is csak a fenti beszámolókban szerepelnek."
-      ],
-      "cav": "A források nem egyeznek abban, hogy a Facebook-oldal végleg törlődött-e, vagy csak felfüggesztették, a Blikk maga is bizonytalanul fogalmaz. Magyar Péter állítólagos válaszát csak a Blikk említi, az Index nem, Hegedűs Zsolt reakciójáról pedig egyik forrás sem közöl tartalmat.",
-      "op": "A közszereplők magánéletéről folyó vita lehet jogos, de a kritika nem csúszhat személyeskedésbe, különösen egy orvos szájából, akinek hitele a betegek bizalmán nyugszik. Az egyetem határozott elhatárolódása helyes, de a valódi kérdés az: mennyire lesz következetes az intézmény, ha a kényelmetlen vélemény nem a hatalomhoz, hanem a munkáltatóhoz érkezik?",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/aktualis/belfold/facebook-oldal-magyar-peter-doktorno/qh4xkd8"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/19/kuroli-eniko-foorvos-magyar-peter-bejegyzes-facebook-torles/"
-        ]
-      ],
-      "img": "https://ocdn.eu/pulscms/MDA_/157a860ddfdeb59f89e6ab7f23b45056.jpg",
-      "imgs": "Blikk",
-      "imgl": "https://www.blikk.hu/aktualis/belfold/facebook-oldal-magyar-peter-doktorno/qh4xkd8",
-      "cred": "Kép: Blikk – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-aecfc988e7a1c52440",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T13:59:00+00:00",
-      "t": "Dávid-Joó Zsanett nyílt levélben kérdezi a közmédia vezetését, miután visszalépett a pályázatától",
-      "s": "Dávid-Joó Zsanett, az M1 volt műsorvezetője nyílt levélben fordult Horváth P. András megbízott vezérigazgatóhoz, miután csütörtökön visszalépett az MRTV vezérigazgatói pályázatától. A levélben a munkaviszonya megszüntetésének okait és a közmédiában hozott döntések felelőseit firtatja.",
-      "p": [
-        "Dávid-Joó Zsanett nyílt levélben válaszolt Horváth P. András megbízott vezérigazgatónak, miután csütörtökön visszalépett a Magyar Rádió és Televízió Nonprofit Zrt. vezérigazgatói pályázatától. A levélben felidézte a meghallgatáson elhangzottakat, és leszögezte, ha bírósághoz fordul, a saját igazát fogja képviselni. Nem tartja helyesnek, hogy olyan intézmény vezetésére pályázzon, amelynek vitatja a döntését.",
-        "Az M1 volt műsorvezetője szerint Horváth P. András július 7-én került a közmédia élére, augusztus 17-én pedig azt ígérték, a munkavégzés alól mentesített dolgozók sorsáról a vizsgálatok lezárása után döntenek. Két héttel később viszont arról számoltak be, hogy egy külső tanácsadó tartalmi és személyzeti kérdésekben is átvette a vezetők jogköreit. Ez a tájékoztatás a levélben is másodkézből szereplő információként jelenik meg, a részleteit nem ismerjük.",
-        "Dávid-Joó Zsanett azt kérdezi, ki döntött arról, melyik hír kerülhet adásba, és mi lett a felelősségre vonás eredménye a felügyeleti szerveknél és a tulajdonosi jogok gyakorlóinál. Számon kéri azt is, hogy hány munkatársat hívtak be közös megegyezésre, kértek-e tőlük olyan aláírást, amely a távozás körülményeinek hallgatását vállalja, és lehet-e a felkínált ajánlatot ügyvéddel átnézetni. Öt hónapon át fizették a bérét úgy, hogy nem osztották be, ezt is kifogásolja.",
-        "Az MRTV ezzel szemben úgy reagált, hogy az érintett már október elején előzetes értesítést kapott a csoportos létszámcsökkentésről. Szerintük november 9-én személyes megjelenést kértek tőle, ennek nem tett eleget, ezért az írásbeli értesítést még aznap postán küldték el. A közmédia állítását a cikk forrásai nem ellenőrzik, így a két fél nyilatkozata egymásnak ellentmondva áll.",
-        "A Független Közmédia Testület élőben közvetíti a vezérigazgatói pályázók meghallgatását. A november 12-i határidőig huszonhét pályázat érkezett be, ebből tizennégyet fogadtak el érvényesnek. A Magyar Nemzeti Médiaszövetség elnöksége panaszt tett a testületnél, mert szerintük a később sorra kerülő jelöltek előre megismerhetik a kérdéseket, és a visszajelzések alapján átdolgozhatják a előadásukat. A panasz elbírálásáról a rendelkezésre álló anyagban nincs információ.",
-        "Csütörtökön nyolc jelöltet hallgatnak meg, a meghallgatások sorrendjét sorsolás alapján állapították meg."
-      ],
-      "cav": "A levél állításai, köztük a tanácsadó szerepéről szóló tájékoztatás, nem ellenőrzöttek, és a forrás szerint is másodkézből származnak. Az MRTV szerint a munkaviszony megszüntetése már régebben elindult, de az érintett szerint nem tudja, van-e összefüggés a pályázatától való visszalépése és a felmondás között. Az MNMSZ panaszának kimenetele nem ismert.",
-      "op": "A közmédia vezetése nem tartozik azzal, hogy a munkatársait a hírdöntések fölötti hatalmáról csak fél szavakkal tájékoztassa. Ha valakit kirúgnak, a szakmai indoklásnak írásban és nyilvánosan kell elhangzania, különben a függetlenség csak szólam marad. Vajon ki vállalja a felelősséget azokért a döntésekért, amelyeket most egy megbízott vezérigazgató neve alatt hoznak?",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/19/david-joo-zsanett-nyilt-level-horvath-andras-mrtv-vezerigaztato-palyazat-visszalepes/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261119_cafolta-a-kozmedia-david-joo-zsanett-allitasait-nem-a-vezerigazgatoi-palyazat-miatt-rugtak-ki-az-egykori-musorvezetot"
-        ]
-      ],
-      "img": "https://kep.index.hu/1/0/7261/72618/726184/72618401_5350391_cb2e6ea0d134339fbe862ae042e14539_wm.png",
-      "imgs": "Index",
-      "imgl": "https://index.hu/belfold/2026/11/19/david-joo-zsanett-nyilt-level-horvath-andras-mrtv-vezerigaztato-palyazat-visszalepes/",
-      "cred": "Kép: Index – eredeti cikk",
       "ai_edited": true
     },
     {
@@ -13558,6 +13370,10 @@
         [
           "Portfolio",
           "https://www.portfolio.hu/gazdasag/20261128/beszakadt-az-aszfalt-egy-busz-alatt-budapesten-879892"
+        ],
+        [
+          "Vezess",
+          "https://www.vezess.hu/vezetunk/2026/11/29/beszakadt-az-aszfalt-egy-busz-alatt-budapesten/"
         ]
       ],
       "img": "",
@@ -13794,6 +13610,611 @@
         [
           "budapestkornyeke.hu",
           "https://budapestkornyeke.hu/sesztak-miklos-ugye-ujabb-videot-mutattak-be-a-65-milliardrol-kozossegi-teremben-is-elrejtettek-a-keszpenzt-video-a-cikkben/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-4b4a9107a9bc41717a",
+      "r": "Megyei",
+      "m": "Fejér",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T14:04:55+00:00",
+      "t": "Szoboszlai rekordot döntött, de az Evertonnal csak 1-1 lett a Liverpool",
+      "s": "Szoboszlai Dominik góljával vezetést szerzett a Liverpool az Everton elleni városi rangadón, de a hazaiak még az első félidőben egyenlítettek. A mérkőzés végül döntetlenül zárult.",
+      "p": [
+        "A forrás szerint a Liverpool magyar középpályása már az ötödik percben betalált az Evertonnak az otthonában rendezett mérkőzésen. Florian Wirtz passzából kapásból, mintegy 16 méterről lőtt a jobb alsó sarokba.",
+        "A találat Szoboszlai Premier League-pályafutásának 18. gólja volt, amellyel a közlés szerint egyedüli magyar csúcstartó lett az angol élvonalban. Az eddigi rekordot Gera Zoltán tartotta 17 góllal, akit Szoboszlai egy héttel korábban utolért. A 26 éves játékos az idényben már harmadszor volt eredményes bajnoki mérkőzésen.",
+        "A vendégek vezetése a 25. percben megszűnt. Jack Grealish jobb oldali szabadrúgását Jeremie Frimpong próbálta menteni, de a holland védő a saját kapujába juttatta a labdát.",
+        "A Liverpool az egyenlítés után is támadott, Alexander Isak közelről is elhibázott egy nagy helyzetet. A csapat 63 százalékos labdabirtoklás mellett 19 kapura lövést adott le, mégsem szerzett újabb gólt, így az 1-1-es végeredménnyel két pontot hagyott el a városi riválisa ellen.",
+        "Szoboszlai számára a mérkőzés személyes sikert hozott, csapata számára viszont csalódást. A lefújás után a Liverpool a döntetlen miatt a bajnoki pontversenyben kieső helyzetbe került, ami a forrás szerint a küzdelem egyik fontos állomása lehet."
+      ],
+      "cav": "A történet egyetlen forrásra, a feol.hu beszámolójára épül, a rekordra vonatkozó állítások sem más forrásból ellenőrzöttek. A pontversenyben elfoglalt helyzetről a forrás nem ad egyértelmű adatot, ezért azt nem tekintjük megerősítettnek.",
+      "op": "A sportteljesítmény nem vitatható, de egy csapat mérlegét nem egyetlen gól határozza meg. A 63 százalékos birtoklás és a 19 lövés azt mutatja, hogy a Liverpool helyzeteket teremtett, a befejezés viszont elmaradt. Az ilyen kihagyások a mérkőzés végén mindig többet nyomnak, mint egy szép találat.",
+      "src": [
+        [
+          "feol.hu",
+          "https://www.feol.hu/helyi-sport/2026/11/szoboszlai-dominik-everton-liverpool-gol-gera-zoltan-rekord"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-da2835a5f92981524c",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T13:54:20+00:00",
+      "t": "Megatüzek és élővilág: Dezső Tamás kiállítása nyílt a Városligetben",
+      "s": "A Városligetben november 27-én nyílt meg Dezső Tamás tárlata, amely a 2020–2021-es kaliforniai megatüzek nyomán az élővilág szemszögéből vizsgálja a természeti változásokat. A kiállítás a Millennium Házában, a NEO Kortárs Művészeti Térben tekinthető meg.",
+      "p": [
+        "Az alkotó nem a megszokott katasztrófabemutatóhoz nyúlt: fotográfiák, nagyméretű szénrajzok, szobrok és hanginstallációk révén járja körül, miként alakul át a természet, és hogyan értelmezik a történteket a különböző élőlények.",
+        "A tárlat fő üzenete szerint az ember nem uralja a természetet, csupán egyik résztvevője annak. Ami nekünk pusztulás, egyes fajoknak új lehetőséget adhat. Ezt szemlélteti a Melanophila nevű szoborinstalláció, amely használt tűzoltótömlőkből és ezüstbevonatú rovarokból áll. A forrás szerint a tűzbogár nagy távolságból is érzékeli az erdőtüzek hőjét, és a leégett területekre érkezve rakja le petéit.",
+        "A legnagyobb mű a Transcript, egy 4,5 méter széles triptichon, amely száz Sierra Nevada-i madárfaj vészjelzéseit rajzolja át vizuális hullámformákká. A képek anyagául a tűzben elpusztult, több ezer éves mamutfenyők elszenesedett maradványai szolgáltak, a madárhangok pedig hanginstalláció formájában is megszólalnak.",
+        "Az Otthon című installáció bronztüskékkel borított, hangszigetelt szobájában egy szívmonitor sípolása hallható. A látszólag védett tér így az emberi élet végességére és a természettől való elválaszthatatlanságunkra hívja fel a figyelmet.",
+        "Cséka György kurátor szerint a művészet szavakkal nem írható ki teljesen, az alkotások elsősorban érzékszervi élményt adnak. A megnyitón Sári Zsolt államtitkár a környezetvédelem közös felelősségét emelte ki, a klímaváltozás kezeléséhez pedig a tudomány, a kultúra és az egyének összefogását tartotta szükségesnek.",
+        "Gyorgyevics Benedek, a Városliget Zrt. vezérigazgatója a Liget Budapest Projekt egyik céljaként az épített örökség, a kortárs kultúra és a természeti környezet egyensúlyát jelölte meg. A park zöldfelületének rehabilitációját és a kulturális programok társadalmi szerepét is megemlítette.",
+        "A Millennium Házában ingyenesen látogatható kísérőkiállítás, az Élő világunk – közös jövőnk is nyitva áll, három tematikus állomáson a környezeti válság kérdéseit és az egyéni cselekvés lehetőségeit mutatja be. A Dezső Tamás-tárlat 2027. február 28-ig látogatható."
+      ],
+      "cav": "A vizsgált források szövege azonos, így a cikk egyetlen közlésre támaszkodik, független megerősítés nincs. A szónoki idézetek csonkák, a látogatottságról és a kiállítás költségeiről a források nem szólnak.",
+      "op": "A klímaváltozásról szóló művészet önmagában nem elég, ha a városligeti beruházás mögött álló közpénz felhasználásáról hallgatnak. Kérdés, mennyibe került a projekt, és milyen környezeti vállalásokat lehet ténylegesen számon kérni a fenntartótól.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/hazai-kultura/2026/11/dezso-tamas-kiallitasa-a-varosligetben-klimavaltozas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-09d98181bb6da01b8c",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T13:33:24+00:00",
+      "t": "Patthelyzet Izraelben: Ejzenkot és Netanjahu vasárnapi tárgyalása nem hozott áttörést",
+      "s": "Két órás vasárnapi találkozójuk után sem született megállapodás az izraeli kormányalakításról, és újabb egyeztetés időpontját sem tűzték ki. A két párt közös közleménye szerint a megbeszélés professzionális volt, de a felek közötti nézetkülönbségeket nem sikerült áthidalni.",
+      "p": [
+        "Gadi Ejzenkot, a centrista Egyenesen (Jasár) párt elnöke és Benjámin Netanjahu, a jobboldali Likud vezetője a tel-avivi Kirija katonai főhadiszálláson ült tárgyalóasztalhoz, az egységkormány feltételeiről. A Telex az izraeli helyi médiára hivatkozva számolt be a vasárnap reggeli találkozóról, amelyről eredmény nélkül távoztak.",
+        "A két párt közös közleményében az szerepel, hogy mindkét fél igyekezett közelíteni álláspontjait. A helyi sajtó értesülései szerint ez nem sikerült, és abban sem állapodtak meg, hogy újabb egyeztetést tartanának. Egy CNN-nek nyilatkozó, névtelen forrás szerint Ejzenkot azt jelezte Netanjahunak, hogy elkötelezett partnerei mellett áll, akik ellenzik a Netanjahuval létrehozandó egységkormányt.",
+        "Netanjahu szombat este jelentette be, hogy kész olyan kormányt alakítani, amelyben a két vezető felváltva lenne miniszterelnök, és az első ciklusban Ejzenkot vezetné a kormányt. A tárgyalásokon Netanjahu azonban feltételt szabott: a rotáció csak egy közelgő, „érzékeny biztonsági esemény” után lépne életbe, amelyet szerinte ő irányítana. Ebben az esetben Netanjahu a kormány megalakulása után is megtartaná a miniszterelnöki széket, amit az Egyenesen határozottan visszautasít.",
+        "Több más kérdésben sincs egyetértés. A 2023. október 7-i támadás kivizsgálására létrehozandó bizottság és az igazságszolgáltatás átalakítását célzó törvények ügyében sincs közös álláspont. Ejzenkot állítása szerint a Likud még nem reagált arra a titkos javaslatra, amelyet egy héttel korábban nyújtottak be, és amelyben komoly engedményeket ajánlottak. Szerinte Netanjahu időhúzásra játszik. Ezeket az állításokat független forrás nem erősítette meg.",
+        "Az októberi választáson Netanjahu pártja a legnagyobb maradt, de koalíciója elvesztette a többségét. Jichák Hercog államfő ezért Ejzenkotot bízta meg a kormány megalakításával, aki 28 napot kapott erre, szükség esetén további 14 nappal. Az ultraortodox pártok részvétele is kérdéses: a Likud szombaton közölte, nem akarja kihagyni őket a kormányból. Jaír Lapid élesen elutasítja a Netanjahuval folytatott tárgyalást, Naftali Bennett viszont óvatos érdeklődéssel fogadta a lehetőséget."
+      ],
+      "cav": "A beszámolók szerint a találkozó részletei nem teljesen egyértelműek: a CNN-forrás névtelen, a nézetkülönbségek egy részét csak az egyik fél állítja. Az „érzékeny biztonsági esemény” pontos tartalma és időzítése nem ismert.",
+      "op": "A miniszterelnöki poszt átadását egy később bekövetkező, Netanjahu által irányított eseményhez kötni nem taktikai apróság, hanem a kormányzás alapjainak kérdése. A választók nem azt várták, hogy a hatalom elosztása a zárt tárgyalóasztalnál dől el. Vajon mi indokolja, hogy a koalíció feltételei a nyilvánosság elől maradjanak rejtve?",
+      "src": [
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/11/29/eredmenytelenul-zarult-a-koalicios-targyalas-izraelben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/global/20261129/sikertelenul-zarult-a-koalicios-targyalas-izraelben-879952"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-29896c89a27cb77f22",
+      "r": "Megyei",
+      "m": "Veszprém",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T13:30:10+00:00",
+      "t": "Bartók Béla életműve látható és hallható formában: új digitális kiállítás nyílt Veszprémben",
+      "s": "A veszprémi CODE Digitális Élményközpont Bartók Béla zenéjét és életútját immerzív, interaktív térben mutatja be. A november 27-i premieren Mizsei Zoltán és Bakk Ágnes is szólt a közönséghez.",
+      "p": [
+        "A veszprémi CODE Digitális Élményközpontban nyílt meg a Bartók – A zene látható univerzuma elnevezésű tárlat, a részletekről a központ sajtóanyaga alapján számolhatunk be. A bemutató a város zenei múltjához és az UNESCO Zene Városa cím adta lehetőségekhez kapcsolódik, és a zeneszerző örökségét digitális eszközökkel tárja fel.",
+        "A november 27-i ünnepségen Mizsei Zoltán, a Zeneakadémia docense mondott beszédet. Vikárius László helyett a Bartók Archívum vezetőjének üzenetét adta át, és arra hívta fel a figyelmet, hogy a közönség új módon találkozhat Bartók életével és munkáival. Szerinte a legizgalmasabb elem az immerzív tér, ahol a kép és a hang egymással párbeszédet folytat.",
+        "A megnyitót Bakk Ágnes, a MOME Jövő gondoskodása LAB vezetője és vezető kutatója tartotta. Felszólalását egy kérdéssel indította arról, mi az, ami nem fordítható le. Megközelítésében az élmény lényege, hogy a látogató nem csupán néző, hanem a saját átélésének formálója is.",
+        "A tárlat több térből és interaktív installációból áll. A Hexagon 360 fokos immerzív terében a Cantata profana dallamai és története kelnek életre. Az Élményfolyosón Bartók zeneszerzői, zongoraművészi, tanári és népdalgyűjtő szerepének főbb mérföldkövei személyes történetekként jelennek meg, a folyosó végén pedig a látogatók saját mozgásukkal rajzolhatnak grafikai alkotást a zenéjéből.",
+        "A Stúdióban a zene és a mozgás viszonya kerül előtérbe. A Mikrokozmosz a résztvevők lépéseivel és közös táncmozdulataival válik érzékelhetővé, az Éjszaka zenéjéhez kapcsolódó előadásban pedig a közönség szétbonthatja, majd új rendbe illesztheti a szólamokat. A Bartók nyomában – légy te is népdalgyűjtő! játék tíz rejtett hangdobozzal vezeti a látogatókat a népdalok világába.",
+        "A létrehozásban több művészeti és technológiai csapat működött közre. A zenei kurátori munkát Mizsei Zoltán végezte, az immerzív és interaktív anyagokat Hajdu Gáspár és a VEKTORLAB | Creative Technologies csapata készítette, a Mikrokozmosz 3D-tartalmát Nagy András László, az Éjszaka zenéjét Samu Bence jegyzi. A zenetudományos szakmai partner az MTA Bartók Archívum és az ELTE HTK Zenetudományi Intézet, a projektet pedig a Nemzeti Kulturális Alap támogatta.",
+        "A közleményből nem derül ki a nyitvatartás, a jegyárak vagy a várható látogatószám, ezeket a központtól érdemes közvetlenül megkérdezni."
+      ],
+      "cav": "Az információk a CODE Digitális Élményközpont sajtóanyagán és a megnyitón elhangzottakon alapulnak, független megerősítés nincs. Az ünnepi beszédek tartalmát a közlemény foglalja össze, ezért az idézett gondolatok nem szó szerinti jegyzőkönyvek. A támogatás összegéről és a költségvetésről nincs adat.",
+      "op": "Egy kulturális beruházásnál az is számít, hogy a közpénzből támogatott projekt nyilvános, mérhető eredményt ad-e. A Nemzeti Kulturális Alap pénzéből készült kiállításnál a közönségnek joga volna tudni a költségekről és a látogatottságról. Addig a dicsérő sajtóanyagok önmagukban keveset mondanak arról, mit kapott belőle a város és az adófizető.„\n]",
+      "src": [
+        [
+          "veol.hu",
+          "https://www.veol.hu/helyi-kozelet/2026/11/bartok-bela-kiallitas-code"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-fefd5dfaafabdc502f",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T13:16:28+00:00",
+      "t": "Navracsics Tibor szerint elúszik a magyar kutatás: Krausz Ferenc programja Hongkongban és Németországban folytatódik",
+      "s": "Navracsics Tibor a Tisza-kormány döntését bírálja, amely megvonta a Krausz Ferenc vezette Élvonal Alapítvány támogatását. A politikus szerint a kutatások egy része külföldre kerül, a magyar tudomány pedig versenyelőnyt veszíthet.",
+      "p": [
+        "Navracsics Tibor vasárnapi Facebook-bejegyzésében a Tisza-kormány döntését tette felelőssé azért, hogy Krausz Ferenc Nobel-díjas fizikus kutatásai részben külföldön folytatódnak. Emlékeztetett arra, hogy Magyar Péter a kormányváltás után bejelentette az Élvonal Alapítvány támogatásának megvonását. Az alapítvány 2031-ig összesen 261,7 milliárd forintot kapott volna, a már folyósított 22 milliárd forintot pedig vissza kellene fizetni.",
+        "Az Élvonal Alapítvány augusztus 31-én megszűnt. Krausz Ferenc a záró elszámolást is közzétette: a szervezet a fel nem használt forrásokon keletkezett kamatbevételek miatt mintegy 34 millió forinttal többet fizetett vissza az államnak, mint amennyi támogatást kapott.",
+        "A kutatás ugyanakkor nem állt le. Navracsics szerint Krausz Ferenc projektjének egyes részei Németországba kerülnek. November 23-án a Hongkongi Egyetemen elindult a Protecting.Health Hong Kong nevű kutatási program, amely a budapesti Molekuláris Ujjlenyomat Kutató Központ eredményeire épül. A cél olyan diagnosztikai eljárás kidolgozása, amellyel a daganatos betegségek és a cukorbetegség a tünetek megjelenése előtt felismerhetővé válhat. A magyarországi kutatásban eddig mintegy 13 ezer önkéntes vett részt rendszeres mintaadással.",
+        "Navracsics szerint a hongkongi programot a helyi kormány finanszírozza, az eredmények hasznosítása pedig az ottani intézményekhez kerülhet. Ez a állítás azonban csak a politikus értékelése. A hongkongi együttműködést a CMF, a müncheni Lajos–Miksa Egyetem és a Hongkongi Egyetem már 2025 novemberében bejelentette, tehát az előkészítés a kormányváltás előtt kezdődött.",
+        "A hazai finanszírozás valóban jelentősen változik. A Molekuláris Ujjlenyomat Kutató Központnak 2026-ra eredetileg csaknem 27 milliárd forint állami támogatást terveztek, a Tudományos és Technológiai Minisztérium becslése szerint viszont 2027-ben mindössze négymilliárd forint lehet a közvetlen állami szerepvállalás. A minisztérium szerint a hazai mintagyűjtést átmenetileg felfüggesztették, a lézertechnológia fejlesztése 2027-től elsősorban Németországban folytatódik. Megfelelő források esetén a kutatások később részben visszatérhetnek Magyarországra. A szaktárca szerint a külföldön gyűjtött minták eredményeinek nagy része továbbra is itthon hasznosulhat.",
+        "Nyitott kérdés, hogy a nemzetközi együttműködésben születő innovációk kereskedelmi jogai hogyan oszlanak meg a résztvevők között. Erről egyelőre nincsenek nyilvános információk. Navracsics bejegyzésében azt írta: „Az élvonalban voltunk. Visszaléptünk a sereghajtók közé”, és azt kérdezte, biztos-e, hogy ez volt a cél."
+      ],
+      "cav": "A Magyar Nemzet forrásában lévő szöveg nem a témáról szól, csak a cikk összefoglalója érhető el, ezért azt nem tudtuk felhasználni. A hongkongi program finanszírozásáról szóló állítás Navracsics Tibor értékelése, amelyet nem erősített meg független forrás, a minisztérium álláspontja pedig a 2027-es számokra vonatkozóan becslés.",
+      "op": "A tudományos támogatások sorsa nem pártügy, hanem közpénz és nemzeti versenyképesség kérdése. Ha a döntés következtében a magyar kutatók a hazai laboratóriumok helyett külföldön dolgoznak, a kormánynak meg kell magyaráznia, miért volt ez jobb a közjavaknak, és nyilvánosan számot kell adnia a megtakarítás mértékéről.",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/kozelet/2026/11/krausz-ferenc-alapitvany-kutatas-hong-kong-navracsics"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/11/krausz-ferenc-hongkongban-folytatja-kutatasait"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/11/29/krausz-ferenc-navracsics-tibor-fizikus-elvonal-alapitvany-nobel-dij/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-90716d542a68e59245",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T12:53:00+00:00",
+      "t": "Irán a Starlinket használhatta az amerikai erők elleni támadásokhoz, Musk állítólag feldühödött",
+      "s": "A Reuters forrásai szerint Irán a SpaceX Starlink internetszolgáltatását vehette igénybe az amerikai erők elleni akciókhoz, miután az Egyesült Államok és Izrael csapásokat indított az ország ellen. Elon Musk állítólag nagyon ideges lett, amikor a jogosulatlan felhasználásról értesült.",
+      "p": [
+        "Az amerikai és izraeli csapások után Irán a SpaceX műholdas internetét használhatta fel az amerikai csapatok ellen irányuló műveletekhez, a Reuters beszámolója szerint. Az értesülések forrásai azt mondják, hogy Musk indulatát az váltotta ki, hogy a cég munkatársai két olyan, nem engedélyezett esetet is összefüggésbe hoztak az iráni akciókkal.",
+        "Egy forrás szerint az amerikai hadsereg is élt a rendszerrel. A Starlink katonai célokra fejlesztett változatát, a Starshieldet egyirányú csapódrónok vezérlésére alkalmazta, mégpedig egy olcsóbb, eredetileg szárazföldi bevetésekre szánt előfizetés keretében. Az Index megfogalmazása szerint a drónok légi irányításához a szolgáltató ennél jóval drágább csomagot írt volna elő, a lap pedig azt is közli, hogy Muskot bosszantotta a rendszer eltérő használata.",
+        "A Washington Post szerint az iráni hadsereg Starlink-használatáról egy titkosított jelentés számolt be, amelyet Pete Hegseth amerikai védelmi miniszternek címeztek. Az amerikai védelmi minisztérium a Reutersnek küldött közleményében ezzel szemben azt állította, hogy nincs tudomása a védelmi miniszter hivatalához benyújtott dokumentumról.",
+        "Iránban a Starlinknak nincs működési engedélye, Musk azonban korábban azt állította, hogy a szolgáltatás ott is elérhető. Az Index emlékeztet arra, hogy Ukrajnában az orosz erők szintén megpróbálták drónjaik kommunikációjára használni a rendszert, a SpaceX pedig ezután szigorította az ügyfelek azonosítását és visszafogta a viszonteladói hálózatát.",
+        "A helyzet azért nehéz, mert a műholdas internet a tiltakozó civilek számára is fontos csatorna lehet, különösen akkor, ha a hatóságok internetkorlátozással akadályozzák az információk áramlását. Egy teljes lekapcsolás azokat is elvágná a külvilágtól, akik a korlátozások megkerülésére használják a technológiát.",
+        "Egy másik hazai portál azt írja, hogy a januári zavargások idején az iráni hatóságok többször is korlátozták a lakosság internetelérését, később pedig az amerikai kormány több ezer Starlink-terminált juttatott be az országba. Ezt a részletet azonban a többi forrás nem említi, ezért egyelőre csak ennek a lapnak az állításaként kezelhető."
+      ],
+      "cav": "A történet alapját lényegében a Washington Post beszámolója adja, amelyet a Reuters és a többi forrás továbbad, így a részletek nem függetlenül ellenőrzöttek. Az amerikai védelmi minisztérium cáfolta, hogy tudna a titkosított jelentésről, a dokumentum tartalma tehát nem nyilvános és nem igazolt. Az iráni terminálokra és a januári zavargásokra vonatkozó állítás más forrásokban nem szerepel.",
+      "op": "Ha egy katonai eszköz visszaélések áldozatává válik, a kérdés nem csak az, ki hibázott, hanem az is, mennyire ellenőrzött a rendszer. Egy titkosított jelentésre hivatkozó történetnél a nyilvánosságnak joga van tudni, mit tud valójában a védelmi minisztérium, és kik vállalják a felelősséget.",
+      "src": [
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/nemzetkozi/elon-musk-kiakadt-amerikai-katonak-ellen-hasznaltak-a-starlinket.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/11/29/elon-musk-iran-starlink-spacex/"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/11/29/iran-starlinket-is-hasznalt-az-amerikai-erok-elleni-tamadasokhoz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-10db624b3c98dab37f",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T12:21:39+00:00",
+      "t": "Szoboszlai Dominik gólt lőtt az Everton ellen, és megelőzte Gera Zoltánt az angol élvonal magyar góllövőinek listáján",
+      "s": "Szoboszlai Dominik a vasárnapi Everton elleni 1–1-es döntetlennel zárult derbin megszerezte Premier League-gólját, amellyel megelőzte Gera Zoltánt az angol élvonal magyar góllövőinek örökranglistáján.",
+      "p": [
+        "Az NB1.hu beszámolója szerint a Liverpool középpályása már az ötödik percben bevette Jordan Pickford kapuját. Florian Wirtz átadása után mintegy 16 méterről, a jobb alsó sarokba lőtt. Ez volt a pályafutása 18. találata az angol élvonalban.",
+        "Gera Zoltán 156 mérkőzésen 17 gólt szerzett a Premier League-ben, így a magyar rekord most Szoboszlai nevéhez fűződik. A forrás emlékeztet arra is, hogy egy héttel korábban, a Manchester United elleni szabadrúgásgóljával érte utol a korábbi légióst.",
+        "Az Everton a 25. percben egyenlített. Egy jobb oldali szabadrúgás után Jeremie Frimpong a saját kapujába lőtt, így a magyar játékos rekorddöntő gólja nem ért pontot a Liverpoolnak. A második félidőben egyik csapat sem talált be, a derbi pontosztozkodással végződött.",
+        "A Kisalföld.hu szintén beszámolt a rekordról, azonban a cikk csak rövid összefoglaló, részletek nélkül."
+      ],
+      "cav": "Az NB1.hu szövegében több, a 1–1-es meccstől eltérő eredmény is szerepel (4–0, 3–0), ezeket nem használtuk fel, mert nem egyeztethetők össze a derbi kimenetelével. A Frimpong-féle öngól részletei és a rekord statisztikái egyetlen forrásból származnak, a Kisalföld.hu pedig csak címet és rövid összefoglalót közölt.",
+      "op": "A rekord elismerést érdemel, de a sportsikerek nem helyettesítik a számonkérhető működést. Az eredmények mögött álló klubok és szövetségek átláthatóságán múlik, hogy a magyar futball hosszú távon is profitál-e ezekből. Mikor kezdünk el ugyanilyen igényesen kérdezni a hazai pályán elért eredményekről?",
+      "src": [
+        [
+          "NB1.hu",
+          "https://nb1.hu/hir/everton-liverpool-szoboszlai-dominik-gol-gera-rekord/"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/helyi-sport/2026/11/everton-liverpool-szoboszlai-gol-rekord"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-6538dc7f41ea4f702b",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T12:15:01+00:00",
+      "t": "Szoboszlai gólja ellenére 1–1 az Everton–Liverpool városi derbin",
+      "s": "A Liverpool az ötödik percben Szoboszlai Dominik góljával szerzett vezetést az Evertonnal vívott derbin, de a végeredmény 1–1 lett. Az Index szerint a gól a magyar játékost a Premier League legeredményesebb magyar góllövőjévé tette.",
+      "p": [
+        "Az Everton stadionjában rendezett idénybeli első Mersey-parti derbin Szoboszlai Dominik szerezte meg a vezetést az ötödik percben. Florian Wirtz lekészített labdáját a magyar válogatott csapatkapitánya 16 méterről, kapásból lőtte a kapuba. Az Index szerint ezzel Gera Zoltánt lehagyva a Premier League legeredményesebb magyar játékosa lett, 18 góllal.",
+        "A hazai csapat azonban nem adta fel. A 25. percben Grealish szabadrúgása után Frimpong szerencsétlen mozdulattal ért a labdához, és saját kapujába juttatta a labdát, így 1–1 lett az állás. Az Index szerint Frimpong két hónap után ismét kezdőként lépett pályára a bajnokságban, és a visszatérése nem úgy sikerült, ahogy elképzelte.",
+        "A második félidőben is nyílt, gyors játék folyt. Szoboszlai az 55. percben a bal szélen indult meg, de a lövése nem volt pontos. A 60. percben kiharcolt egy szabadrúgást, de abból helyzet nem lett. Az Everton több nagy helyzetet is kidolgozott, Jeremy Jacquet pedig két alkalommal is blokkolt.",
+        "Az utolsó percekben Szoboszlai még szabadrúgást is végzett, majd a bíró lefújta a mérkőzést. Az Index szerint a liverpooli játékosok a játékvezetőt rohamozták meg, a cikk azonban nem részletezi, pontosan melyik döntés váltotta ki a dühüket. A találkozó 1–1-es döntetlennel ért véget, ami az elmúlt 15 egymás elleni meccs közül a 11. ilyen kimenetelű mérkőzés volt.",
+        "A Liverpool az Everton elleni döntetlen előtt a Manchester United elleni győzelmet és a Bajnokok Ligájában az FC Bruges elleni 3–0-s sikert is elkönyvelhette. Az Index szerint Szoboszlai ezen a meccsen vezette ki először csapatkapitányként a Liverpoolt egy tétmérkőzésen. Virgil van Dijk az első perctől szerepelt, míg Araújo nem kezdett, amit angol sajtóhírekre hivatkozva betegségnek tulajdonítanak, ezt azonban a cikk nem erősíti meg."
+      ],
+      "cav": "A FociClub összefoglalója csak a korai gólt említi, és a Liverpool győzelmét sugallja, miközben az Index szerint a meccs 1–1-gyel zárult, így a két forrás a végeredményt tekintve ellentmond egymásnak. Araújo távolmaradásának okáról csak angol sajtóhírekre támaszkodó, nem megerősített információ áll rendelkezésre.",
+      "op": "A sportban is joggal várjuk el, hogy a döntések indoklása nyilvános legyen, különösen akkor, ha a játékosok a bírót rohamozzák meg. Egy derbi szenvedélye nem menti a tisztázatlan helyzeteket. Aki a szurkolóknak pontos képet akar adni, ne hagyja homályban, mi történt a pályán.",
+      "src": [
+        [
+          "FociClub",
+          "https://www.fociclub.hu/2026/11/29/szoboszlai-dominik-ujra-betalalt-most-a-varosi-derbin/"
+        ],
+        [
+          "Index",
+          "https://index.hu/sport/futball/2026/11/29/everton-liverpool-2026-2027-premier-league-12-fordulo-derbi-szoboszlai-dominik/"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/sport/sport-futball/2026/11/everton-liverpool-premier-league-osszefoglalo"
+        ],
+        [
+          "Nemzeti Sport",
+          "https://nemzetisport.hu/angol-labdarugas/2026/11/premier-league-everton-liverpool-4"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-28f3d5951ec8f6d102",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T11:42:38+00:00",
+      "t": "Ötös erősségű földrengés rázta meg Los Angelest, személyi sérülés nem történt",
+      "s": "Szombaton ötös erősségű földrengés rázta meg Los Angelest, amelyet több utórengés is követett. A hatóságok szerint senki nem sérült meg, a repülőtéren viszont leszakadt egy mennyezeti panel, és ablakok törtek be.",
+      "p": [
+        "A helyi idő szerint szombat délelőtt történt rengés epicentruma a Telex beszámolója szerint több mint öt kilométerrel nyugatra volt Manhattan Beach óceánpartjától. A HVG az amerikai földtani intézet (USGS) jelentésére hivatkozva csak annyit közöl, hogy az epicentrum Manhattan Beach partjainál volt.",
+        "A földrengés a Los Angeles-i repülőtérnél is éreztette a hatását. Helyi felvételek alapján az AFP szerint a Delta Airlines egyik gépe épp leszállt volna, amikor a rengés bekövetkezett, ezért a személyzet megszakította a manővert, mert repedés keletkezhetett a futópályán. Az egyik terminálban ablakok törtek be, egy utórengés pedig egy mennyezeti panelt szakított le.",
+        "A Telex szerint a fő rengést több mint nyolcvan utórengés követte, a HVG ezzel szemben nem közöl számot. A Telex másik megfogalmazásában nagyjából negyven utórengést mértek, köztük kettőt, amely elérte a négyes erősséget. Az utórengések számában tehát a két forrás nem egyezik.",
+        "A térségben a rengés mindenütt megrázta az ablaküvegeket, és számos helyen beindultak az autóriasztók. Egy Los Angeles-i lakos az AP-nek azt mondta: „Nagy rázkódás volt”, és rögtön lehetett tudni, hogy az 5-ös körüli erősségű lehetett. A Telex szerint a helyiek ugyan megszokták a földrengéseket, ez a mostani mégis komoly riadalmat keltett.",
+        "A Los Angeles-i Tűzoltóság (LAFD) közlése szerint „földrengés-üzemmódba” kapcsolt, és több mint száz tűzoltóállomás személyzete szárazföldön, levegőben és vízen is felmérte a kritikus infrastruktúrát. A HVG úgy írja, hogy a Chevron egyik dél-kaliforniai olajfinomítója biztonsági okokból fáklyázásba kezdett. A vállalat szerint ez ellenőrzött folyamat volt, amely „nem jelentettek biztonsági kockázatot a lakosságra nézve”. Ezt a közlést független forrás nem erősíti meg.",
+        "Kaliforniában a földrengések mindennaposak, mivel itt több tektonikus lemez találkozik. A szeizmológus, Lucy Jones szerint a mostani rengés az egyik legerősebb volt, amelyet a térségben az elmúlt időszakban tapasztaltak. A Telex szerint Los Angelesben legutóbb 2014-ben volt ilyen erős földrengés, akkor 5,1-es erősséggel.",
+        "A régió korábbi súlyos rengései is emlékeztetnek arra, hogy a veszély nem elméleti. Az 1994-es, Northridge-et érintő rengés több tucat ember halálát okozta, és többmilliárd dolláros kárt is okozott. Az 1906-os San Franciscó-i földrengés több mint 3000 ember életét követelte, a becslések szerint sokan a rengést követő tüzekben haltak meg."
+      ],
+      "cav": "A forrásokban eltérés van az utórengések számáról: a Telex összefoglalója szerint több mint nyolcvan, a szövegében viszont nagyjából negyven utórengést mértek. A HVG a 5,2-es erősséget egy közösségi médiás bejegyzésre hivatkozva közli, a hivatalos mérési adat nem szerepel a forrásokban. A finomítói fáklyázásról és a repülőgép-manőverről szóló információk másodkézből, helyi felvételek és nyilatkozatok alapján származnak.",
+      "op": "Szerencsére emberéletben nem esett kár, de a repülőtéri mennyezeti panel leszakadása és a betört ablakok azt mutatják, mennyire sérülékeny lehet a nagy forgalmú létesítmények épülete. A lakosságnak joga tudni, milyen ellenőrzést végeznek a sérült infrastruktúrán, és mennyibe kerül a javítás. Ha ezek a válaszok elmaradnak, a hatóságok biztonsági ígéretei nem sokat érnek.",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/tudomany/20261129_los-angeles-foldrenges-repter-repulo-landolas"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/11/29/los-angeles-foldrenges"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/kulfold/los-angeles-foldrenges/pt7ffpf"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/11/29/usa-foldrenges-los-angeles/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-a675004d29b3cba9a5",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T11:23:23+00:00",
+      "t": "Árrésstop és áfa: a Magyar Nemzet szerint visszaüthetnek Magyar Péter korábbi ígéretei",
+      "s": "Egy Magyar Nemzet-idézte elemzés szerint Magyar Péter 2025-ös bírálatai és áfacsökkentési ígéretei most ellene fordulhatnak. A lap a Tisza-kormány árrésstop-kivezetését és adópolitikáját veti össze a korábbi kijelentésekkel.",
+      "p": [
+        "Az ügy 2025 márciusában kezdődött, amikor a Központi Statisztikai Hivatal közlése szerint az élelmiszerárak éves inflációja 7,1 százalékra gyorsult. Erre az Orbán-kormány árrésstopot vezetett be, amely harminc élelmiszer-kategóriában korlátozta a kereskedői árrést.",
+        "Magyar Péter akkor a lépést látszatintézkedésnek minősítette, és élelmiszerhiányt meg további drágulást jósolt. Helyette a kiskereskedelmi különadó megszüntetését és az egészséges élelmiszerek áfájának azonnali, öt százalékra csökkentését ígérte. Szerinte a beavatkozás nélkül az élelmiszerárak még abban a hónapban tíz százalék fölé emelkedhettek volna.",
+        "A Magyar Nemzet szerint a későbbi adatok nem igazolták ezeket a előrejelzéseket. Az árrésstop bevezetését követő hónapban az élelmiszerek éves drágulása hét százalék volt, tehát a tíz százalékot nem érte el, és általános élelmiszerhiány sem jelentkezett.",
+        "A lap rámutat, hogy 2026 októberéig az élelmiszerárak összességében 1,6 százalékkal estek vissza. Hozzáteszi ugyanakkor, hogy ebben az árkorlátozáson kívül más tényezők is közrejátszhattak.",
+        "Az áfacsökkentés körül a legélesebb az ellentmondás: az egészséges élelmiszerek adómérséklése sem a 2026-os, sem a 2027-es adóterven nem szerepel. A Pénzügyminisztérium korábban a költségvetés stabilizálásához kötötte a csökkentést, legutóbbi tájékoztatása szerint pedig csak megfelelő fedezet esetén valósulhat meg. A kampányban bírált különadót a jelenlegi kormány nem törölte, hanem emelte: az 1 és 50 milliárd forint közötti árbevételrész utáni kulcs 0,15 százalékról 0,45 százalékra nő.",
+        "Az árrésstop kivezetéséről november 24-én szavazott az Országgyűlés. Forsthoffer Ágnes házelnök másnap aláírta a törvényt, amelyet még aznap továbbított a köztársasági elnöknek. A kihirdetéshez Baka András aláírása hiányzik; ha megadja, nyolc nap múlva lép életbe az intézkedés.",
+        "Bóka János, a Fidesz frakcióvezetője a döntést „karácsonyi ajándéknak” nevezte a multinacionális áruházláncok számára. Szerinte az árrésstop már december elején megszűnhet, így az adventi időszakban szabad kezet kaphatnak az alapvető élelmiszerek és drogériatermékek áremelésére. Az S&P hitelminősítő előrejelzésére is hivatkozott, amely szerint jövőre emelkedhet az infláció. Ezek az állítások a politikus szavai, a lap nem ellenőrzi őket külön."
+      ],
+      "cav": "A történet egy Magyar Nemzet-cikk átvételén alapul, a lap kormányellenes-politikai irányultságú, állításait ezért óvatosan kell kezelni. Az 1,6 százalékos csökkenésről a lap maga írja, hogy más tényezők is hathattak rá; a multikra és az S&P-előrejelzésre vonatkozó vádak Bóka Jánostól származnak, másodkézből.",
+      "op": "Magyar Péter ígéretei és a mostani adóemelés közötti különbség nem technikai kérdés, hanem a politikai felelősségvállalás próbája. A választópolgárnak joga van tudni, miért lett az áfacsökkentésből hosszabb távú ígéret, és ki fizeti meg a különadó emelését. Az áruk árát végül a háztartások látják, ezért a kormánynak nyíltan meg kell indokolnia, miért fordult meg az álláspontja.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/hazai-gazdasag/2026/11/arresstop-afacsokkentes-kulonado-magyar-peter-korabbi-igeretei-most-visszauthetnek"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-8a36a5fa7e471b3b9b",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T10:23:27+00:00",
+      "t": "Nagy István szerint a Tisza-kormány lépése végzetes lehet a magyar gabonatermesztésre",
+      "s": "Nagy István szerint a Tisza-kormány bejelentett intézkedése végzetes hatással lehet a magyar gabonatermesztésre. A politikus az ukrán importtilalom feloldása mögött brüsszeli alkut sejt.",
+      "p": [
+        "Nagy István szerint a Tisza-kormány bejelentése komoly veszélyt jelent a magyar gabonatermesztésre. A Magyar Nemzet beszámolója szerint a politikus szigorú hatósági ellenőrzést, dokumentált mintavételt, laboratóriumi vizsgálatot és nyomon követhetőséget tart szükségesnek.",
+        "Nagy beszélt a piaci vészfék alkalmazásának lehetőségéről is. Szerinte a hazai árak és készletek alakulásától függően lehetne felfüggeszteni az importot. Emellett célzott válságkezelő támogatásokat említett az aszálykárt szenvedő növénytermesztők és a veszteséges állattenyésztők számára.",
+        "A háttérben az ukrán mezőgazdasági termékek behozatali tilalma áll. A 130/2023. (IV. 18.) kormányrendelet 2023 áprilisában vezette be a tilalmat, a jogszabály pedig a veszélyhelyzet megszűnésével, 2026. május 14-én hatályát vesztette – idézi a cikk a politikust.",
+        "A bejelentés végrehajtásához a cikk szerint a Tisza-kormánynak a saját, 2026. május 22-én megalkotott 91/2026. számú rendeletét kellene módosítania, vagy megfelelő kivételszabályt alkotnia.",
+        "Nagy szerint az Európai Bizottság a tilalom bevezetése óta azon dolgozik, hogy Magyarország oldja fel. Attól tart, hogy a brüsszeli háttéralkuk eredménye a teljes tilalom feloldása lehet, és ezt az uniós források hazahozatalának feltételeként említi. Ezt a politikus maga is csak gyanúként fogalmazta meg.",
+        "Nagy szerint a teljes tilalom feloldása végzetes hatással lenne a magyar gabonatermesztésre. Hangsúlyozta, hogy a gazdákat nem szabad áldozatul hozni a brüsszeli megfelelésnek."
+      ],
+      "cav": "Az anyag egyetlen forrásra épül: egy politikus nyilatkozatára, amelyet a Magyar Nemzet véleményt is tartalmazó írása közöl. A kormány bejelentésének pontos tartalma, a kormány válasza és az Európai Bizottság álláspontja nem szerepel benne. Az uniós feltételről szóló állítás a politikus feltételezése, nem igazolt tény.",
+      "op": "Ha az importtilalom feloldása uniós pénzek feltétele, a kormánynak meg kell mondania, mit ígért Brüsszelnek és milyen kockázatot vállal a gazdák nevében. A gabonatermelők ne fizessék meg a politikai alkut; a döntés szövegét és várható hatásait a rendelet megjelenése előtt kell nyilvánosságra hozni.",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/gazdasag/2026/11/ukran-kukorica"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-bb535726d1e0535a47",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T10:00:12+00:00",
+      "t": "Szoboszlai szabadrúgásai: a Nemzeti Sport szerint ő a világ legjobb lövője",
+      "s": "A Nemzeti Sport szerint Szoboszlai Dominik jelenleg a világ legjobb szabadrúgáslövője. Az érvek többnyire gólstatisztikákra épülnek, de a végső ítélet a lap saját értékelése.",
+      "p": [
+        "A lap szerint a szabadrúgásgólok ritkulnak a világfutballban. Az idei világbajnokságon a 104 mérkőzés 308 gólja közül mindössze hat született közvetlen szabadrúgásból, ami 1,95 százalék. Ebben a közegben Szoboszlai Dominik a cikk szerint kiemelkedik, bár a magyar válogatottal nem volt ott a tornán.",
+        "A StatMuse adatai alapján a 2024–2025-ös idénytől a jelenlegi, 2026–2027-es szezonig tartó mintegy két és fél évben a Liverpool középpályása öt szabadrúgásgólt szerzett a Premier League-ben. Az öt európai topligát nézve ez szintén a legtöbb. A Bajnokok Ligájában egy ilyen gólja volt, így az öt topliga és a BL együttes összesítésében hat góllal Julián Álvarezzel közösen vezet.",
+        "A Nemzeti Sport a versenytársak közül Lionel Messit, Cristiano Ronaldót, Julián Álvarezt, Anton Stachot és több más játékost említ. Messiék és Ronaldo szerinte már nem a európai élvonalban játszanak, így a jelenlegi mezőnyben Szoboszlai áll az élen.",
+        "A szakportál, a Planet Football havi rangsora szintén a magyar játékost emeli ki. Szeptemberben még Messi állt az élen, Bruno Fernandes és Szoboszlai mögötte szerepelt, a novemberi összeállításban viszont már Szoboszlai került az első helyre. A lap ezt a nyers adatokkal és a szakmai értékeléssel együtt a csúcs jeleként mutatja be.",
+        "A cikk szerint a technika és a rendszeres gyakorlás adja a sikert. A lövőereje is számottevő, és a lap szerint távolról és közelről egyaránt veszélyes. Liverpoolban ő az első számú szabadrúgáslövő, ami a modern topcsapatokban ritkaság. Korábban Mohamed Szalah volt ebben a szerepben, a szerző szerint pedig Szoboszlai az első idényében nem kapott sok lehetőséget.",
+        "A lap három történelmi példát is felsorol. Ronald Koeman az IFFHS nyilvántartása szerint hatvan szabadrúgásgólt szerzett, Roberto Carlos 1997-es, Franciaország elleni gólját pedig minden idők egyik legszebbjeként írják le. Juninho Pernambucano 77 hivatalosan elismert közvetlen szabadrúgásgóllal a rekorder.",
+        "A cikkben megszólal Dibusz Dénes válogatott kapus is, aki szerint a játékos rengeteget gyakorolt. Elmondása szerint „Rengeteget gyakorolta a szabadrúgásokat” Telkiben, és az edzéseken nem árulta el előre, melyik sarokba lő."
+      ],
+      "cav": "A „világ legjobbja” állítás a lap saját véleménye, amelyet nem lehet egyetlen mérőszámmal igazolni. A gólszámok rövid, két és fél éves időszakra vonatkoznak, a Planet Football rangsora pedig nem részletezi a módszertanát. A Dibusz Dénesre hivatkozó részek is egy interjúból származnak.",
+      "op": "A címkét nehéz vitatni, de a „legjobb” jelző ilyen szűk mintából inkább szerkesztői ítélet, mint mérhető tény. Az olvasónak joga volna tudni, mely szempontok döntöttek a rangsorokban. Aki a cím mögé áll, mutassa meg a számolás módját is.",
+      "src": [
+        [
+          "Nemzeti Sport",
+          "https://nemzetisport.hu/magyar-valogatott/2026/11/allitjuk-szoboszlai-dominik-a-vilag-legjobb-szabadrugaslovoje"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-bb667a5db423c9e79f",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T09:33:01+00:00",
+      "t": "Irán a Starlinket is bevetette az amerikai erők elleni támadásokhoz, állítja a Washington Post",
+      "s": "A Washington Post értesülése szerint Irán a Starlink műholdas internetet használta amerikai erők elleni támadásokhoz, az amerikai hadsereg pedig egy olcsóbb előfizetési csomagon át működtetett drónokat a rendszeren. A lap forrásai névtelenek, a Pentagon pedig nem ismeri a jelentést.",
+      "p": [
+        "Az iráni háború elején Irán a Starlink műholdas internetszolgáltatását amerikai célpontok elleni támadásokhoz használta, írta a Washington Post. A lap két, a cég belső kommunikációját ismerő forrásra hivatkozik. A Reuters a Washington Postra hivatkozva szintén beszámolt az ügyről, a HVG szerint pedig az USA és Izrael február végi háborús támadása után történt mindez.",
+        "Az értesülések szerint Elon Musk, a SpaceX vezérigazgatója március első hetében szerzett tudomást arról, hogy legalább két alkalommal engedély nélkül használták a rendszert az amerikai erők ellen. Az Egyesült Államok hadserege emellett a Starshield nevű katonai változat egy olyan szolgáltatását vette igénybe drónok irányítására, amelyet eredetileg földi műveletekre szántak. A Post szerint a Pentagon nem a repülőgépeken és drónokon használható, drágább előfizetést választotta.",
+        "Muskot a hírek szerint az is felbosszantotta, hogy a katonai felhasználás kiskapun keresztül valósult meg. A Post egy, Pete Hegseth védelmi miniszternek szóló bizalmas jelentésre hivatkozik, ám az amerikai védelmi minisztérium a Reuters kérdésére csak annyit közölt, hogy nem tudnak ilyen jelentésről.",
+        "A Starlinknek nincs iráni működési engedélye, mégis elérhető az országban. Musk korábban arról beszélt, hogy a januári, halálos áldozatokat követelő kormányellenes tüntetések idején Irán korlátozta az internetet, az amerikai kormány pedig több ezer terminált juttatott be illegálisan az országba. A terminálok az iráni ellenzék kulcsfontosságú kommunikációs eszközévé váltak.",
+        "A Post szerint a cég alig néhány órával azután, hogy Irán támadást indított egy kuvaiti amerikai bázis ellen, korlátozta a 160 kilométer per óránál gyorsabb repülőgépeken működő terminálok használatát, és jelentősen megemelte az előfizetési díjukat. A támadásban hat amerikai katona halt meg. A lap azt nem írja le pontosan, mely célpontok ellen használták a polgári terminálokat.",
+        "Ukrajna a januári orosz drónos támadások után kérte a Starlinktől a szolgáltatás korlátozását, és külön listát küldött az engedélyezhető terminálokról. Iránban ezt a megoldást nem lehetett alkalmazni, mert az egyetlen lehetőség a teljes leállítás lett volna, amit viszont az iráni ellenzék internetezése miatt nem akartak megtenni, írta a Post."
+      ],
+      "cav": "Az állítások névtelen, a cég belső kommunikációját ismerő forrásokon alapulnak, és másodkézből, a Washington Post beszámolójából ismertek. A Pentagon a jelentés létezését tagadta, az értesülések ezért nem ellenőrzöttek. A cikkek nem közlik, mely célpontok ellen indult pontosan a támadás, és azt sem, hány alkalommal történt a használat.",
+      "op": "Ha a hadsereg egy magáncég szolgáltatását kiskapun át, a drágább, repülőgépekre szánt csomag helyett olcsóbban használja, az nem csak szerződéses kérdés. A közpénz és a háborús szabályok átláthatósága egyaránt azt követelné, hogy a Pentagon ne egy egyszerű tagadással intézze el a kérdést, hanem nyilvánosan megmondja, ki hagyta jóvá ezt, és kinek a felelőssége.„]",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/tudomany/20261129_iran-starlink-usa-tamadas"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/11/29/iran-a-starlinket-hasznalta-amerikai-celpontok-elleni-tamadasra"
         ]
       ],
       "img": "",
