@@ -9706,375 +9706,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-ce8c07a76c1313018c",
-      "r": "Kultúra",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:22:31+00:00",
-      "t": "Négy magyar kutató szerepel a világ legidézettebb tudósainak 2026-os listáján",
-      "s": "Négy magyar kutató is felkerült a Web of Science adatain alapuló „Highly Cited Researchers” listára, amelyen idén 6802 tudós szerepel. Hárman a Semmelweis Egyetem munkatársai, a negyedik a HUN-REN Kísérleti Orvostudományi Intézet kutatója.",
-      "p": [
-        "A Semmelweis Egyetem csütörtöki közleménye szerint négy magyar tudós is szerepel a világ legtöbbet idézett kutatóinak 2026-os listáján. A lista a Web of Science adatain alapul, és azokat a kutatókat sorolja fel, akik az elmúlt tizenegy évben kiemelkedően széles körű hatást gyakoroltak a saját területükön. A felkerüléshez több olyan publikáció kell, amelyek az adott szakterület idézettségi listáján a felső egy százalékba tartoznak, vagyis más kutatók is kivételesen gyakran hivatkoznak rájuk.",
-        "A magyar névsorban dr. Ferdinandy Péter, dr. Győrffy Balázs és dr. Buzás Edit a Semmelweis Egyetem munkatársai, dr. Dénes Ádám pedig a HUN-REN Kísérleti Orvostudományi Intézetben dolgozik. Ferdinandy Péter és Győrffy Balázs a korábbi években is szerepelt a listán, Buzás Edit ebben a körben új nevnek számít.",
-        "Ferdinandy Péter, a Farmakológiai és Farmakoterápiás Intézet igazgatója és a Semmelweis Egyetem tudományos és innovációs rektorhelyettese, a világ vezető halálokai közé tartozó szív- és érrendszeri, valamint anyagcserebetegségekkel foglalkozik. Csoportja szerint a társbetegségek figyelembevétele kulcsfontosságú a szívinfarktus és a szívelégtelenség gyógyszereinek fejlesztésében. Fő területe a nem kódoló mikroRNS-ek kutatása, amellyel több gyógyszercélpontot céloznak meg egyszerre.",
-        "Győrffy Balázs a Semmelweis Egyetem Bioinformatika Tanszékének vezetője. Kutatásai az onkológia és a bioinformatika kapcsolatára épülnek: nagy mennyiségű genomikai és egyéb molekuláris adat elemzésével a daganatok jellemzőit vizsgálják. Egyik gyakran idézett munkájuk a „rák jellemzői” elméletet dolgozza ki, amely a különböző daganattípusok közös biológiai alapelveit írja le, és a közlemény szerint a megelőzés, a diagnosztika és az új terápiák számára is fontos lehet.",
-        "Buzás Edit a HUN-REN–Semmelweis Egyetem Transzlációs Extracelluláris Vezikula Kutatócsoportjának vezetője. A sejtek által kibocsátott, membránnal határolt vezikulák szerepét vizsgálja a sejtek közötti kommunikációban. A közlemény szerint csapata elsőként szolgáltatott közvetlen kísérletes bizonyítékot arra, hogy ezek felszínén a vérplazmában spontán fehérjekorona alakul ki, ami új megközelítést jelenthet a terület kutatásában.",
-        "Dénes Ádám, a HUN-REN agykutatója korábban elsőként tárta fel a mikroglia sejtek szerepét az agyi keringés és a neurovaszkuláris csatolás szabályozásában. A közlemény szerint ez a felfedezés az olyan idegrendszeri betegségek megértéséhez is fontos, mint a stroke, az Alzheimer-kór, a Parkinson-kór, az epilepszia vagy a demencia, amelyek hátterében gyakran agyi keringési zavarok állnak.",
-        "A listán szereplő tudósok 62 országot képviselnek, az elismerések 86,1 százaléka azonban mindössze tíz országra koncentrálódik. Az élen az Egyesült Államokban dolgozó kutatók állnak, a második helyen Kína, a top tízben pedig többek között az Egyesült Királyság, Németország és Franciaország szerepel. A legtöbb kutató a Chinese Academy of Sciences, a Harvard University és a Stanford University kötelékéből került ki.",
-        "A közép- és kelet-európai régióban hat kutatóval Csehország vezet. Magyarország négy kutatójával Lengyelországgal és Észtországgal osztozik a második helyen, a közlemény alapján ez a listán hármas holtverseny."
-      ],
-      "cav": "Az adatok a Semmelweis Egyetem közleményéből származnak, amelyet mindkét forrás átvett, így a lista tartalmát nem ellenőriztük közvetlenül. A Telex szerint csak minden ezredik tudós mondhatja el magáról, hogy felkerült a listára, ezt a HVG nem említi. A HVG szerint Magyarország négy kutatóval Lengyelország és Észtország mellett szerepel, a Telex viszont második helyen, hármas holtversenyben említi, a régiós sorrend tehát nem teljesen egyértelmű.",
-      "op": "A nemzetközi listák jó hírt hoznak, de a magyar tudomány erejét nem egy táblázat mutatja meg, hanem az, hogy itthon mennyi stabil forrást és kiszámítható munkakörülményt kapnak a kutatók. Azt kellene számon kérni, hogy az elismerések mögött milyen közpénzes támogatás áll, és miért kell a legjobbaknak ilyen gyakran megküzdeniük a fenntartható finanszírozásért.",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/tudomany/20261119_negy-magyar-kutato-legidezettebb-tudos-2026-lista"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/techtud/2026/11/19/magyar-kutatok-2026-highy-cited-researchers-lista-idezettseg-semmelweis-egyetem-hun-ren"
-        ]
-      ],
-      "img": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/36bbcd2c-8402-4baf-ba8b-889259d9e520.jpg",
-      "imgs": "HVG",
-      "imgl": "https://hvg.hu/tudomany/20261119_negy-magyar-kutato-legidezettebb-tudos-2026-lista",
-      "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-524b2fe2d0ebd79e18",
-      "r": "Külföld",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:18:26+00:00",
-      "t": "Hamuszerű port szórtak Várhelyi Olivérre Brüsszelben a növényvédőszer-szabályok enyhítése elleni tiltakozáson",
-      "s": "Két aktivista hamunak tűnő, poros anyagot szórt Várhelyi Olivér uniós egészségügyi biztosra egy brüsszeli rákellenes csúcstalálkozón. A tiltakozás a növényvédő szerek engedélyezését gyorsító uniós javaslat ellen irányult.",
-      "p": [
-        "A Politico beszámolója szerint a rákbetegségből felépült embereket tömörítő francia Cancer Colère csoport aktivistái léptek fel. Várhelyi Olivér éppen beszédet mondott az EU rákbetegség visszaszorításáról szóló brüsszeli csúcstalálkozón, amikor két aktivista felment a színpadra, és szürke, poros anyagot szórt a biztosra.",
-        "Az egyik tiltakozó azt kiáltotta, hogy „Ez azoknak az embereknek a hamva”, a HVG szerint pedig a biztosra mutatva azt mondta: akiket megmérgeztek a növényvédő szereikkel. A látható elégedetlenségű Várhelyi lesöpörte magáról a port, majd folytatta a beszédét.",
-        "A HVG közlése szerint a nő később Fleur Breteau francia írónőként azonosítható, aki 2020-ban mellrákot kapott, és ezt követően alapította meg a Cancer Colère szervezetet. A szervezet a szerinte rákkeltő kémiai anyagok, köztük bizonyos növényvédő szerek ellen tiltakozik.",
-        "Azt, hogy valóban emberi hamvakat szórtak-e a biztosra, a források szerint nem erősítették meg. A videón egy férfi aktivista is lendíti a karját Várhelyi felé, de az nem látszik egyértelműen, hogy ő is leszórta-e az uniós biztost.",
-        "A tiltakozás célpontja egy omnibusztörvény-javaslat, amely az EU felgyorsítaná az engedélyezésre váró növényvédő szerek elbírálását, ezzel a gazdák helyzetét könnyítené. A HVG szerint a Bizottság olyan szerek használatát engedélyezné, amelyek engedélyezési kérelme még elbírálásra vár. A javaslatot számos civil szervezet elítéli, több mint 2000 tudós pedig azt kéri, hogy függesszék fel egy független hatásvizsgálat elvégzéséig.",
-        "November 24-én több mint 300 európai civil szervezet tüntetést tart az Európai Parlament strasbourgi épülete előtt, 25 európai országból érkező résztvevőkkel. A HVG idézi Daniel Freund politikust, aki szerint a volt nagykövet alkalmatlan a mostani tisztségére, az EU-biztos azonban ennek ellenére megúszhatja a dolgot."
-      ],
-      "cav": "A jelenetről szóló információk a Politicón alapulnak, a források szerint a hamu valódi összetétele és az emberi maradványokra vonatkozó állítás nem igazolt. Freund megjegyzésének kontextusa a rendelkezésünkre álló szövegből nem derül ki egyértelműen.",
-      "op": "A színpadi akció durva volt, de a vita lényege nem a hamu, hanem az, hogy a gyorsítás független vizsgálat nélkül történik-e. Ha a Bizottság figyelmen kívül hagyja a több ezer tudós kérését, a gazdák rövid távú könnyebbsége a fogyasztók és a természet hosszú távú kárává válhat. Mikor kerül sor a független hatásvizsgálatra, mielőtt a szabályok megváltoznak?",
-      "src": [
-        [
-          "24.hu",
-          "https://24.hu/kulfold/2026/11/19/hamut-szortak-varhelyi-oliverre-aktivistak-brusszel/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/gazdasag/20261119_varhelyi-oliver-hamu-tuntetok-cancer-colere"
-        ]
-      ],
-      "img": "https://s.24.hu/app/uploads/2026/11/varhelyi-oliver-e1795097877863-1024x669.jpg",
-      "imgs": "24.hu",
-      "imgl": "https://24.hu/kulfold/2026/11/19/hamut-szortak-varhelyi-oliverre-aktivistak-brusszel/",
-      "cred": "Kép: 24.hu – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-deb741f64f366f6c79",
-      "r": "Gazdaság",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T14:17:34+00:00",
-      "t": "2027 végén megszűnik a SkyShowtime streaming-szolgáltatás",
-      "s": "A Comcast és a Skydance bejelentése szerint a több mint 20 országban elérhető SkyShowtime 2027 végén leáll, a vezérigazgató, Monty Sarhan pedig távozik. A döntés hátterében a részvényesek elégedetlensége állhat, a források szerint.",
-      "p": [
-        "A több mint 20 országban elérhető SkyShowtime streaming-szolgáltatás bezár. A Comcast és a Skydance közös bejelentése szerint a platform 2027 végéig működik tovább. A szolgáltatást 2021-ben indította útjára a Comcast és az akkori ViacomCBS közös vállalkozásaként.",
-        "A HVG a Deadline értesülésére hivatkozva arról írt, hogy a részvényesek aggodalmukat fejezték ki amiatt, hogy a szolgáltatás sok pénzt költ tartalomra, nyereséget mégsem termel. A Hollywood Reporter nyomán megjelent cikk szerint a vállalat igazgatótanácsa a munkatársakat szerdán tájékoztatta a döntésről.",
-        "Az előjelek már szeptemberben megjelentek, amikor a tulajdonosok közölték az alkalmazottakkal, hogy felülvizsgálják a „stratégiai lehetőségeket”. Akkor Monty Sarhan még azt hangoztatta, hogy a szolgáltatásnak több millió előfizetője van. Most viszont a vezérigazgató a döntéssel egy időben távozik a platform éléről.",
-        "Az alkalmazottaknak írt levélben a vezetés azt írta, hogy a streamingpiac jelentősen fejlődött az indulás óta, a nagy globális versenytársak pedig bővítenek és fejlesztenek. A regionális szereplőknek ez egyre nagyobb kihívást jelent. A részvényesek végül úgy döntöttek, hogy az üzletág leépítése a legmegfelelőbb út.",
-        "A szolgáltatás kínálatában olyan sorozatok szerepeltek, mint a Dexter, a Yellowstone, az Olajügynök vagy a Gengsztervilág, a Showtime, a Nickelodeon, a Paramount Pictures és a Universal Pictures műsoraival együtt. A cikkek szerint a sorozatok és filmek a leállásig elérhetők maradnak, a megszűnés előtt pedig egy egyéves átmeneti időszak áll.",
-        "A háttérben a piaci szerkezet is változott. A Comcast júniusban bejelentette, hogy két önálló cégre bontja, és a tervek szerint a különválás jövőre zárul le. A ViacomCBS később Paramount Skydance lett, amely megvásárolta a Warner Bros Discovery-t, így a CNN, az HBO és a Warner Bros. filmstúdió is a Paramounthoz került."
-      ],
-      "cav": "A két forrás a megszűnés idejét és a bejelentés napját eltérően említi: az egyik cikk 2027 végéig tartó működésről ír, a másik 2027 végi megszűnésről, a tájékoztatás napjaként pedig csütörtököt, illetve szerdát jelöl meg. A részvényesi aggodalmakról szóló információ másodkézből, a Deadline és a Hollywood Reporter közléseire támaszkodva származik, a belső indokok részleteit a cikkek nem közlik.",
-      "op": "A SkyShowtime leállása nem csupán egy streaming-szolgáltatás vesztét jelenti, hanem azt is mutatja, mennyire kiszolgáltatottak a regionális szereplők a nagy tulajdonosi döntéseknek. A nézőknek és az alkalmazottaknak egy egyéves átmenet marad, miközben a részvényesek számlája kerül előtérbe. Vajon kinek a döntése volt ez valójában, és ki vállalja érte a felelősséget?„]",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/kultura/20261119_megszunik-a-skyshowtime-streaming-sorozatok-filmek"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/elet-stilus/2026/11/19/skyshowtime-megszunes-comcast-skydance/"
-        ]
-      ],
-      "img": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4c868cfa-80c8-447a-9f06-c40ee3594211.jpg",
-      "imgs": "HVG",
-      "imgl": "https://hvg.hu/kultura/20261119_megszunik-a-skyshowtime-streaming-sorozatok-filmek",
-      "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-92007639a3267f5652",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T19:36:42+00:00",
-      "t": "Személyi sofőrt keres a körözött Matolcsy Ádámhoz köthető dubaji cég",
-      "s": "Online álláshirdetésben személyi sofőrt keres egy Matolcsy Ádámhoz köthető dubaji vállalat, az RTL és más hírportálok beszámolója szerint. A gazdasági csalás gyanújával körözött Matolcsy Ádám ügyében a hatóságok továbbra is keresik.",
-      "p": [
-        "Az RTL Híradó vette észre azt az álláshirdetést, amelyben a dubaji vállalat személyi sofőrt keres. A leírás szerint a munkavállaló feladata a munkáltató családtagjainak és gyermekeinek fuvarozása, valamint egy 6-8 autóból álló járműflotta kezelése lenne. A jelentkezőktől diszkréciót és precizitást várnak el. A hirdetés egy dubaji álláskereső portálon jelent meg, a munkavégzés helyeként pedig egy konkrét városrészt is megjelöltek.",
-        "A híradó szerint a hirdetés később egy népszerű üzleti közösségi oldalon is feltűnt, ahol már egy kapcsolattartó e-mail-cím is szerepelt. Ez egy budapesti céghez tartozik, így a jelentkezésekről állítólag Budapesten döntenek majd. Az RTL kutatása szerint a cég végső tulajdonosa Matolcsy Ádám. Ezt az állítást a források a médium saját vizsgálatára alapozzák, független megerősítés nélkül.",
-        "Matolcsy Ádámot gazdasági csalás gyanújával keresik, a bűnügyi eljárás az MNB-alapítványokhoz kapcsolódik. Az elfogatóparancsot októberben adták ki, az európai és a nemzetközi elfogatóparancs október 27-én lépett életbe. Édesapját, Matolcsy György volt jegybankelnököt korábban letartóztatták, a bíróság november elején másodfokon is fenntartotta a kényszerintézkedést. A Telex szerint Matolcsy Ádám csaknem egy hónapja van szökésben.",
-        "Egy korábbi nyomozó az RTL-nek azt mondta, hogy az ilyen hirdetések segíthetik a rendőrséget, mert a bennük szereplő cégek és kapcsolattartók támpontot adhatnak a körözött személy kapcsolatrendszeréhez és tartózkodási helyéhez. Kátai Elek volt nyomozó egy másik hírportálnak úgy fogalmazott: „Mindent figyel a hatóság”. Szerinte a hirdetésből rövid idő alatt sok következtetést lehet levonni.",
-        "Hadházy Ákos volt országgyűlési képviselő fényképeket tett közzé olyan dubaji luxusingatlanokról, amelyeket állítása szerint Matolcsy Ádámhoz lehet kötni. Forrásaira hivatkozva úgy tudja, hogy a volt jegybankelnök fia a körözése előtt feltűnő luxusban élt Dubajban. Arról azonban nincs információja, hol tartózkodik az elmúlt hetekben. Stofa György neve is felmerült az ügyben: őt szintén gazdasági csalás miatt keresik."
-      ],
-      "cav": "A hirdetés tulajdonosára vonatkozó állítás az RTL kutatásán alapul, a források nem erősítették meg függetlenül. A luxusingatlanokról szóló információk Hadházy Ákos forrásaira támaszkodnak, a cikkek nem mutatják be, hogy Matolcsy Ádám vagy képviselője mit válaszolt.",
-      "op": "Ha egy vagyonos gyanúsított a körözés alatt is szolgálatot tart, az a rendőrség és a bíróság hitelét teszi próbára. A nyilvánosságnak joga van tudni, ki áll a cégek mögött és milyen eszközökkel fizetik a személyzetet. Vajon a hatóságok ezúttal tényleg elkapják a gyanúsítottat, vagy a hirdetésből kiderülő nyomok is a végén kifutnak a homokba?",
-      "src": [
-        [
-          "Telex",
-          "https://telex.hu/belfold/2026/11/19/matolcsy-adam-erdekeltsege-dubaj-szemelyi-sofor"
-        ],
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/gazdasag/20261119/sofort-keres-egy-matolcsy-adamhoz-kotheto-dubaji-ceg-877866"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/belfold/2026/11/19/hirdetesben-keres-sofort-matolcsy-adam-breaking/"
-        ],
-        [
-          "444",
-          "https://444.hu/2026/11/19/diszkret-es-preciz-sofort-keres-dubajban-matolcsy-adam-erdekeltsege?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/gazdasag/20261119_diszkret-es-preciz-szemelyi-sofort-keres-a-matolcsy-adamhoz-kotheto-dubaji-ceg"
-        ],
-        [
-          "Index",
-          "https://index.hu/kulfold/2026/11/19/matolcsy-adam-dubaj-allashirdetes-mnb-alapitvany-korozes/"
-        ]
-      ],
-      "img": "https://assets.telex.hu/images/20261022/1792677191-temp-euc4lhp02ufhbaofdef_cimlap-normal.jpg",
-      "imgs": "Telex",
-      "imgl": "https://telex.hu/belfold/2026/11/19/matolcsy-adam-erdekeltsege-dubaj-szemelyi-sofor",
-      "cred": "Kép: Telex – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-b87884940cf1002051",
-      "r": "Gazdaság",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T18:54:00+00:00",
-      "t": "Kapitány István szerint a cégek hálózathasználati díjai átlagosan 55 százalékkal csökkennek",
-      "s": "Kapitány István közösségi oldalán arról számolt be, hogy a vállalkozások rendszerhasználati díjai átlagosan mintegy 55 százalékkal mérséklődnek. Szerinte a lakossági díjak módosítása sem emeli meg a háztartások villanyszámláját, a rezsicsökkentett áramár pedig nem változik.",
-      "p": [
-        "Kapitány István szerint az elmúlt években aránytalanul nagy részt vállaltak a cégek az áramhálózat használatáért fizetett díjakból, ami európai összevetésben is magas áramárakhoz vezetett a magyar vállalkozásoknál. Bejegyzésében ezt a helyzetet a díjrendszer igazságtalanságaként írta le, a változtatást pedig a versenyképesség javításaként mutatta be.",
-        "Az ő tájékoztatása szerint a kormánytól független Magyar Energetikai és Közmű-szabályozási Hivatal áttekintette a rendszerhasználati díjakat, majd új díjszabásról határozott. A hálózathasználati díjak a vállalkozásoknál átlagosan mintegy 55 százalékkal esnek vissza, ami alacsonyabb üzemeltetési kiadást és több szabad pénzt jelenthet a cégeknek.",
-        "A lakossági díjelemek szintén változnak, Kapitány azonban azt állítja, hogy ez nem drágítja meg a háztartások áramszámláját, mert a kompenzáció ugyanabban a számlában jelenik meg. A rezsicsökkentett, kilowattóránként 36 forintos ár érintetlen marad, a cél szerinte a cégek terheinek csökkentése úgy, hogy a lakossági védelem megmarad.",
-        "A bejelentésből nem derül ki, mikor lép életbe az új díjszabás, és az egyes vállalkozások mekkora megtakarítással számolhatnak. Mivel az 55 százalék átlagérték, a valós csökkenés fogyasztói csoportonként eltérő lehet.",
-        "A Fidesz képviselője, Hortay Olivér ezzel szemben azt állítja, hogy a nagyobb része a lakosságnak rosszabbul jár az új rezsidíjakkal. Szerinte az elosztói alapdíj emelkedik, a változó díjelemek viszont csökkennek, ezért a háztartások nagyjából 90 százalékának, valamint a mikro- és kisvállalkozások csaknem felének összességében többet kell majd fizetnie. Emlékeztetett arra is, hogy korábban azt ígérték, a rezsicsökkentéshez nem nyúlnak."
-      ],
-      "cav": "A forrás nem hivatkozik a MEKH közleményére, így a döntés részletei csak Kapitány István szavaiból ismertek. A hatálybalépés időpontja és a cégenkénti megtakarítás nincs megadva, a 90 és a csaknem fele arányokat pedig Hortay Olivér állítja, ezeket a cikk nem tudja ellenőrizni.",
-      "op": "Ha a díjcsökkentés valóban a cégeknek jár, a kérdés az, miért a háztartások kapnak a rendszer átalakításának terhéből. A rezsivédelem nem politikai szlogen, hanem a családok pénztárcáját érinti, ezért a MEKH döntésének számai nyilvánosan, részletesen is megjelenjenek. Addig Kapitány állítását és az ellenzéki számolást is ugyanolyan szigorúan kell ellenőrizni.",
-      "src": [
-        [
-          "Origo",
-          "https://www.origo.hu/belpol/2026/11/kapitany-istvan-vallalkozas-rendszerhasznalati-dij"
-        ],
-        [
-          "Index",
-          "https://index.hu/gazdasag/2026/11/19/kapitany-istvan-vallalkozasok-rendszerhasznalati-dij-csokkenes/"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/fn/gazdasag/2026/11/19/kapitany-vallalkozas-rendszerhasznalat-villanyszamla/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/gazdasag/20261119_kapitany-istvan-rendszerhasznalati-dij-csokkentes-rezsi-vallalkozasok"
-        ]
-      ],
-      "img": "https://cdn.origo.hu/2026/11/JyUBW3eVoA1jdG7vESA1-QVjbAehmJDcnjKJx_Gq8_o/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xOS85MDQ4MWY4ZmE5NjQzY2I5ODQ2YmY0NWYyNGU0M2RiMDEzMTFjNThiNTZiZTMyYzFlYzJmY2U2NDg0MzFjOTIw.jpg",
-      "imgs": "Origo",
-      "imgl": "https://www.origo.hu/belpol/2026/11/kapitany-istvan-vallalkozas-rendszerhasznalati-dij",
-      "cred": "Kép: Origo – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-86223a12c606a2243f",
-      "r": "Belpolitika",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T20:53:00+00:00",
-      "t": "A BRFK közleményben magyarázza, miért perli vissza Laponyi Zsolttól a két havi illetményt",
-      "s": "A Budapesti Rendőr-főkapitányság közleményben indokolta, miért kezdeményezett bírósági eljárást a volt őrmester, Laponyi Zsolt ellen. A rendőrség szerint nem egyedi döntésről, hanem jogszabályi kötelezettségről van szó.",
-      "p": [
-        "A Budapesti Rendőr-főkapitányság (BRFK) csütörtök esti közleményében részletesen elmagyarázta, miért perelte be Laponyi Zsoltot. A rendőrség a jelentős érdeklődésre hivatkozva azt írta, nem saját döntése vagy személyes megfontolás állt a lépés hátterében, hanem a törvény kötelezi őket az eljárásra. Az Index szerint a követelt összeg két havi illetmény, amely nagyjából 949 ezer forintnak felel meg, a Telex beszámolója pedig a lemondási időre járó illetményt említi.",
-        "A rendőrség szerint Laponyi Zsolt 2026. március 9-én kezdeményezte a szolgálati jogviszonyának azonnali hatályú megszüntetését. A BRFK nem találta megalapozottnak az azonnali lemondás indokaként megjelölt körülményeket, ezért nem fogadta el azokat. A volt őrmester ezután szolgálati panaszt nyújtott be, amelyet a főkapitányság elutasított. A határozat ellen 30 napon belül további jogorvoslati kérelmet lehetett volna előterjeszteni, ezzel azonban Laponyi nem élt, így a döntés jogerőre emelkedett.",
-        "A közlemény szerint a jogszabályok alapján, ha az azonnali lemondás indoka nem megalapozott, a hivatásos állomány tagjának meg kell térítenie a lemondási időre járó illetmény összegét. A rendőrség állítása szerint Laponyi ezt önként nem fizette vissza, ezért a BRFK-nak törvényi kötelessége a követelés érvényesítése. Hangsúlyozták, hogy kizárólag ez az ok vezette a bírósági eljárás megindítását.",
-        "A főkapitányság arra is kitért, hogy nem dönthet úgy, hogy eltekint a pénz visszakövetelésétől, mert ezzel maga is törvénysértést követne. Közlésük szerint a kötelezettség mindenkire egyformán vonatkozik, és még a belügyminiszter sem adhat felmentést alóla. Azt is jelezték, hogy a követelt összeget költségvetési szervként nem ajánlhatják fel jótékony vagy más célra, mert arra nincs törvényi lehetőségük.",
-        "Laponyi Zsolt ügye azzal kezdődött, hogy tiltakozott amiatt, hogy egy rendőrségi kampányhoz készült fotóját Rétvári Bence politikai célokra használta. Az Index beszámolója szerint a volt őrmester állítása szerint tiltakozása után megalázó intézkedések és retorziók érték, a Telex pedig arról írt, hogy lemondásában öt konkrét esetet említett diszkriminatív bánásmódról. Ezek az állítások a bíróság előtt még nincsenek eldöntve. A rendőrség és a jogi képviselő eltérően látja a történteket.",
-        "A jogvita a Fővárosi Közigazgatási és Munkaügyi Bíróságon folyamatban van. Az Index szerint a per október 18-án kezdődött, a folytatás februárban várható. Laponyi Zsolt az első tárgyaláson méltánytalannak nevezte, ahogy meghurcolták, a Telex szerint pedig a belügyminiszterhez is fordult a Facebookon. A rendőrségi közlemény a per kimenetéről nem mond semmit, csak a jogi kötelezettségre hivatkozik."
-      ],
-      "cav": "A források eltérnek a lemondás időpontjának megjelölésében: a Telex március végére teszi, a BRFK közleménye alapján az Index március 9-ét említi. Az összeg (nagyjából 949 ezer forint) csak az Index cikkében szerepel, a Telex nem közöl számot. Laponyi állításai a megalázó bánásmódról és a retorziókról csak a volt őrmester közlésén alapulnak, bírósági döntés nincs. Az Index szövege a jótékonysági kérdésnél félbeszakad, így a rendőrség záró állásfoglalása nem teljes.",
-      "op": "A rendőrség hivatkozhat a törvényre, de a közérdeklődés azért nem múlik el, mert a tét nem csak két havi fizetés, hanem az, hogy egy belső panasz és egy nyilvános tiltakozás után ki és hogyan dönt a hivatásos állományban. A nyilvánosságnak joga van tudni, mi történt a lemondás mögött. Az ügy tisztázásához nem elég a jogszabályra hivatkozni, a bíróságnak és a belügyi vezetésnek a fellebbezési és panaszi utak működését is át kell látnia.",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/19/laponyi-zsolt-budapesti-rendor-fokapitanysag-kozigazgatasi-per-kozlemeny/"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/belfold/2026/11/19/kozlemenyben-magyarazza-a-rendorseg-hogy-miert-perelte-be-laponyi-zsoltot"
-        ]
-      ],
-      "img": "https://kep.index.hu/1/0/6964/69646/696465/69646519_5139249_bbaa91a1cf8491884fe84efd83236bdd_wm.jpg",
-      "imgs": "Index",
-      "imgl": "https://index.hu/belfold/2026/11/19/laponyi-zsolt-budapesti-rendor-fokapitanysag-kozigazgatasi-per-kozlemeny/",
-      "cred": "Kép: Index – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-524536a11f0ae93903",
-      "r": "Gazdaság",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T19:31:36+00:00",
-      "t": "Jövőre drágulhat az áram? Hortay Olivér szerint nő a villanyszámla, Kapitány István szerint nem fizetnek többet a családok",
-      "s": "Hortay Olivér, a Fidesz-KDNP képviselője szerint 2027-től sok háztartásban emelkedhet a villanyszámla egy új díjszabás miatt. Kapitány István gazdasági és energetikai miniszter ellentétes állítást tett.",
-      "p": [
-        "A Blikk összefoglalása szerint Hortay Olivér csütörtöki közösségi oldali bejegyzésében arra jutott, hogy a háztartások nagy része jövőre drágábban fizethet áramot. Érvelése szerint a korábbi kormányzati és miniszteri ígéretek a rezsicsökkentés megőrzéséről szóltak, ezért a változás ellentmondani látszik nekik.",
-        "Hortay állítása szerint 2027 januárjától az elosztói alapdíj szinte tízszeresére nő, miközben a fogyasztással arányos hálózathasználati díjak csökkennek. Úgy véli, a két módosítás együtt a legtöbb otthonban magasabb számlát hozhat, és a kevesebb áramot használók járhatnak a legrosszabbul.",
-        "Példájában a rezsicsökkentett sávhatárig, évi 2523 kilowattórát fogyasztó háztartást vizsgált. Saját számítása szerint ilyen esetben az éves villanyszámla 10,5 százalékkal emelkedhet.",
-        "Kapitány István ezzel szemben azt közölte, hogy a vállalkozások hálózathasználati díjai átlagosan 55 százalékkal csökkennek. A lakossági díjak szerinte szintén változnak, a családok viszont nem fizetnek majd többet. A kilowattóránkénti 36 forintos rezsicsökkentett árat is megtartják, a lakossági kompenzáció pedig a számlán is látszik majd.",
-        "A két állítás a beszámoló alapján egyelőre nem egyeztethető össze, mert a lakossági díjak pontos változásáról nincs részletes adat."
-      ],
-      "cav": "A cikk Hortay Olivér saját számítására és Kapitány István nyilatkozatára támaszkodik, a díjszabás részleteit a források nem közlik. A 10,5 százalékos becslés és a lakossági hatás mértéke ellentmondásos, ezért független megerősítésre van szükség.",
-      "op": "Ha a díjszabás tényleg az alacsonyabb fogyasztókat terheli, az a hétköznapi családoknak fáj, nem a nagy vállalkozásoknak. A miniszternek most konkrét, nyilvános számításokat kell bemutatnia, mert a számlák úgyis megmutatják, kinek volt igaza.",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/politika/magyar-politika/hortay-oliver-villanyszamla-dragulas-kapitany-istvan-rezsicsokkentes/2zbyg60"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-961b7b78a2bd618f10",
-      "r": "Gazdaság",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T18:05:00+00:00",
-      "t": "Háromoldalú megállapodás: jövőre 347 ezer forint lehet a bruttó minimálbér",
-      "s": "A munkáltatók, a munkavállalók és a kormány képviselői megegyeztek a 2027-es minimálbérről és garantált bérminimumról. A számokat a kormány részéről Kármán András és Kátai-Németh Vilmos közölte.",
-      "p": [
-        "Az Állandó Konzultációs Fórum ülésén a versenyszféra és a kormány képviselői egyeztek meg a jövő évi legkisebb béremelésről. A bejelentést Kármán András és Kátai-Németh Vilmos tette közzé a közösségi oldalán, és azt ígérte, hogy a dokumentumot a következő héten írják alá.",
-        "A közlés szerint a minimálbér bruttó összege 347 ezer forintra, a garantált bérminimum 396 ezer forintra emelkedik, ami 7,5, illetve 6,1 százalékos növekedés. A kormányzati számítás a tervezett adójóváírással együtt számol: ennek alapján a nettó minimálbér mintegy 37 ezer forinttal, a garantált bérminimum nettója körülbelül 33 ezer forinttal nőhet, mindkettő a 2026-os szinthez képest. Ez a kalkuláció azokra a dolgozókra vonatkozik, akik nem vehetik igénybe az egyéb személyi jövedelemadó-kedvezményeket.",
-        "A Portfolio korábbi beszámolója szerint a nettó minimálbér 2025-ben és 2026-ban még 193,4, illetve 214,7 ezer forint volt. A 2027-re becsült összeg ehhez képest a közlés szerint két év alatt havi 58,3 ezer forintos különbséget jelentene. A garantált bérminimum nettója 2025-ben 232, 2026-ban 248,2 ezer forint volt, a várható 281,2 ezer forint pedig 49,2 ezer forinttal haladná meg a 2025-ös értéket.",
-        "A közlemény szerint a felek az idei év lezárása után egy középtávú, képletalapú megállapodáson is dolgoznak, amely a béreket a gazdaság teljesítőképességéhez igazítaná. A forrásban szereplő adatok nem számolnak az elmúlt évek inflációjával."
-      ],
-      "cav": "A nettó számok a bejelentett adójóváírás megvalósulásától függnek, és csak bizonyos munkavállalói körre vonatkoznak. A korábbi évek nettó összegei a Portfolio beszámolójából származnak, másodkézből, és az inflációt a közlés nem veszi figyelembe. A munkáltatói oldal álláspontját a források nem részletezik.",
-      "op": "A nettó béremelés nagy része egy még nem életbe lépett adójóváírásra épül, ezért a számokat csak a végrehajtás nyilvánosságával lehet hitelesen értékelni. Az inflációt kihagyó összehasonlítás szépít, és a kormánynak meg kell mondania, mennyit ér mindez a dolgozóknak a tényleges árak mellett.",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/gazdasag/2026/11/19/beremeles-minimalber-berminimum-2027-versenyszfera-es-kormany-allando-konzultacios-forum-megallapodas/"
-        ]
-      ],
-      "img": "https://kep.index.hu/1/0/5712/57128/571281/57128127_4224903_86e82a0499a1359ce8c2a8eaa600a085_wm.jpg",
-      "imgs": "Index",
-      "imgl": "https://index.hu/gazdasag/2026/11/19/beremeles-minimalber-berminimum-2027-versenyszfera-es-kormany-allando-konzultacios-forum-megallapodas/",
-      "cred": "Kép: Index – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-5f1956f5a483ae9328",
-      "r": "Külföld",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T21:43:27+00:00",
-      "t": "Flamingo rakéta, korrupciógyanú: a Fire Point, amelynek termékeit a kercsi hídnál vetették be",
-      "s": "A Telex beszámolója szerint a kercsi hidat megrongáló Flamingo rakétákat az ukrán Fire Point gyártja, amely rövid idő alatt az ukrán hadiipar egyik kulcsszereplőjévé vált. A cég gyors felemelkedését ugyanakkor korrupciógyanús ügyek és a fegyverbeszerzések átláthatatlansága övezi.",
-      "p": [
-        "A Fire Point 2022-ben alakult, és mára az ukrán hadsereg nagy hatótávolságú drónjainak és robotrepülőgépeinek egyik legfontosabb gyártója. A cég termékei között szerepel a Flamingo rakéta és az FP drónok is, és a Telex szerint ezekkel a fegyverekkel támadták meg a kedden beomlasztott kercsi hidat. A 18 kilométeres híd a Krím-félszigetet köti össze Oroszországgal, ezért a szimbolikus jelentősége is nagy.",
-        "A híd elleni támadások nem most kezdődtek. A cikk felidézi, hogy a 2022-es teherautós robbantás hónapokra megbénította a forgalmat, és Ukrajna 2023 júliusában, valamint tavaly nyáron is támadta az építményt. Az elmúlt napokban több csapás is érte, és a vasúti sínek mellett érkező találatok után a vasúti forgalmat is fel kellett függeszteni.",
-        "A cég termékeiről szóló adatok főként a gyártó és a fejlesztők nyilatkozataiból származnak. Az FP–5 Flamingóról a beszámoló szerint körülbelül 900 kilométer per órás sebesség és 3000 kilométeres hatótávolság olvasható, egyetlen darabja nagyjából 600 ezer dollárba, azaz körülbelül 200 millió forintba kerül. Ez jóval olcsóbb az amerikai Tomahawk 1,2 milliárd forintos árához képest, a cég pedig napi három darabot tud legyártani.",
-        "Denisz Stilerman, a Fire Point alapítója szerint a cég a lehető legolcsóbb megoldásokat keresi: szénszálas testet használnak, és régi szovjet repülőgépek sugárhajtóműveit alakítják át. A Telex azt is hozzáteszi, hogy a rakéták emiatt szokatlan külsejűek. A tervek között szerepel egy európai rakétavédelmi kezdeményezés, a FREYJA, valamint egy ballisztikus rakéta fejlesztése is, amelyet a remények szerint az év végéig tesztelhetnek.",
-        "A cikk szerint a Fire Point vezetői közül Stilerman múltja is vitatott. A Telex az Atlantic interjújára hivatkozva írja, hogy a férfi Oroszországban tanult, egy moszkvai védelmi kutatóintézetnél dolgozott, és két alkalommal is töltött időt orosz börtönben. Ezeket az állításokat a beszámoló nem ellenőrzi, a forrás a férfi saját elbeszélése.",
-        "Ami a korrupciós vádakat illeti, a helyzet összetettebb, mint a cím sugallja. Az ukrán Nemzeti Korrupcióellenes Hivatal (NABU) azt vizsgálja, hogy a Fire Point túlárazta-e a drónjaihoz használt alkatrészeket. A Telex szerint a cég neve a Timur Mindics üzletemberhez köthető, nagy horderejű botrányban is felmerült. Stilermant ugyanakkor nem vádolták meg törvénysértéssel, a hadsereggel kötött szerződései vizsgálat alatt állnak.",
-        "Irina Terekh vezérigazgató a Guardiannek azt mondta, hogy a fejlesztésnél nem a NATO-szabványok voltak az elsődleges szempont, hanem a frontkénti hatékonyság. Ez érthető hadi helyzetben, de a közpénzből finanszírozott beszerzésekről a nyilvánosságnak akkor is tudnia kell, mit vásárol az állam, és mennyiért."
-      ],
-      "cav": "A források többsége a gyártó vezetőinek nyilatkozataiból és interjúiból dolgozik, így a költség- és teljesítményadatok nem függetlenül ellenőrzöttek. A korrupciós ügyben a NABU vizsgálata folyamatban van, a cikk nem közöl döntést, és a cím hangsúlya erősebb vádat sugall, mint amit a szöveg ténylegesen alátámaszt.",
-      "op": "Ha egy hadiipari cég közpénzből él, a túlárazás gyanúja nem magánügy, hanem az adófizetők ügye. A nyilvánosságnak joga van tudni, ki és mennyiért szállít fegyvert, és a NABU vizsgálatának eredményét is ugyanilyen figyelemmel kell kísérni. Addig is joggal kérdezhetjük: ki ellenőrzi a szerződéseket, ha a háború miatt minden gyorsan és titokban történik?",
-      "src": [
-        [
-          "Telex",
-          "https://telex.hu/techtud/2026/11/19/kercsi-hid-felrobbantas-orosz-ukran-haboru-fire-point-startup-raketa"
-        ]
-      ],
-      "img": "https://assets.telex.hu/images/20261119/1795101836-temp-934u9tfi7mgnalfpjoi_cimlap-normal.jpg",
-      "imgs": "Telex",
-      "imgl": "https://telex.hu/techtud/2026/11/19/kercsi-hid-felrobbantas-orosz-ukran-haboru-fire-point-startup-raketa",
-      "cred": "Kép: Telex – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-35984ef17b72dbf74d",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 19.",
-      "published_at": "2026-11-19T21:01:13+00:00",
-      "t": "Visszaadta képviselői megbízatását a szentesi fideszes gimnáziumi igazgató",
-      "s": "Sipos Kitti Lídia, a szentesi Horváth Mihály Gimnázium fideszes igazgatója megvált önkormányzati képviselői megbízatásától. A döntésről a város polgármestere a csütörtöki testületi üléseken számolt be.",
-      "p": [
-        "Sipos Kitti Lídia, a szentesi Horváth Mihály Gimnázium vezetője visszaadta önkormányzati képviselői megbízatását. A 444 és a HVG beszámolója szerint Szabó Zoltán polgármester a képviselő-testület csütörtöki összejövetelén tett erről említést.",
-        "A politikus a 2024-es önkormányzati választáson a Fidesz települési listájáról jutott be a testületbe, miután egyéni körzetében alulmaradt a polgármester civil egyesülete által indított jelölttel szemben. A testületben a polgármester egyesülete tíz, a Fidesz négy, a Mi Hazánk egy helyet szerzett.",
-        "Sipos az országos figyelmet korábban egy iskolai döntésével keltette fel. Igazgatóként véget vetett a gimnázium és a Keleti István Alapfokú Művészeti Iskola közötti együttműködésnek, amely több mint 25 éven át biztosította a drámatagozat működését. A szülők és a diákok csendes tiltakozása nem változtatott a helyzeten.",
-        "A 444 szerint a vezetőség sem a drámatagozat képzéséért felelős KIMI-vel, sem a szülőkkel nem egyeztetett a döntésről. A reklamáló szülőknek adott válaszában az igazgató szerint „mert most már így lesz”, vagyis a véleményük nem számít.",
-        "Alföldi Róbert és Nyáry Krisztián a drámatagozat megmentése mellett állt ki, később pedig petíció indult Sipos lemondásáért. A forrásokból nem derül ki, hogy a mostani megbízatás-visszaadás összefügg-e ezzel a vitával."
-      ],
-      "cav": "A források nem közlik, miért adta vissza a politikus a megbízatását. A szülők és a vezetőség állításai csak a beszámolókon keresztül ismertek, a drámatagozat jövőjéről pedig nincs információ.",
-      "op": "Aki közpénzből működő iskolát vezet, annak a szülők kérdéseire is válaszolnia kell, nem csak a pozícióit kell megőriznie. A mandátum visszaadása nem zárja le a drámatagozat ügyét. Kíváncsi vagyok, lesz-e nyilvános magyarázat arra, miért és hogyan születtek ezek a döntések.",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261119_lemond-onkormanyzat-kepviselo-szentes-gimnazium-fidesz-igazgato"
-        ],
-        [
-          "444",
-          "https://444.hu/2026/11/19/lemondott-kepviseloi-mandatumarol-a-szentesi-gimnazium-fideszes-igazgatoja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ]
-      ],
-      "img": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/29cf5656-95d1-4221-a02d-031ade46577d.jpg",
-      "imgs": "HVG",
-      "imgl": "https://hvg.hu/itthon/20261119_lemond-onkormanyzat-kepviselo-szentes-gimnazium-fidesz-igazgato",
-      "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
       "id": "rss-83ace3138116411d9f",
       "r": "Külföld",
       "c": "Hírpult",
@@ -14215,6 +13846,599 @@
         [
           "Telex",
           "https://telex.hu/kulfold/2026/11/29/iran-a-starlinket-hasznalta-amerikai-celpontok-elleni-tamadasra"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-29dbc634acddbba59e",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T21:30:45+00:00",
+      "t": "Borbély szerint reálisabb lett volna a 4-0, Bognár ajándék pontnak nevezte a döntetlent",
+      "s": "A Csakfoci összegyűjtötte a vasárnapi NB I-es mérkőzések edzői értékeléseit a Groupama Arénából és Pakson. A nyilatkozatok szerint a Ferencváros az egy gólra épülő győzelmet ünnepelte, a Paks pedig két vezetést is elveszített.",
+      "p": [
+        "A Ferencváros és a ZTE mérkőzésén az FTC egygólos győzelmet aratott a Groupama Arénában. Borbély Balázs, az FTC szakvezetője szerint az első félidőben nehezen találták meg a ritmust, a másodikban viszont lendületesebben játszottak. Azt is mondta, hogy a játék képe alapján háromgólos vagy négygólos különbség reálisabb lett volna, de a csapat az egy gólért és a három pontért is hálás.",
+        "Borbély a két mérkőzés közötti rövid pihenőre is kitért, amely szerinte a pontrúgásoknál éreztette a hatását. Hozzátette, hogy a bajnokságban minden ellenfél felkészül a Ferencvárosra, és a csapat több mérkőzést játszott, mint a mezőny többi tagja, ezért többször látják őket. Ezt kifogásnak nem tartotta, szerinte ez tény.",
+        "A ZTE szakvezetője, Filipe Celikkaya szerint vendégként is megvoltak a helyzetek, és nem tartja rossznak a csapata teljesítményét. Az első félidő 0-0-ás állása után az ellenfél egy hibából szerzett gólt, amelyre a ZTE készült. Elismerte, hogy az FTC ezen a napon jobb volt, és azt is kiemelte, hogy minden csapat más labdát használ ebben a bajnokságban.",
+        "A Paks és a Puskás Akadémia találkozóján a helyzet fordított volt. Bognár György, a Paks edzője szerint a mérkőzést 3-1-es állásnál meg kellett volna nyerniük. Elismerte, hogy nem látta a meccs minden részletét, és a második gólt vissza kell néznie, de összességében úgy fogalmazott, hogy ajándékba adtak egy pontot az ellenfélnek. Kiemelte Pető és Haraszti játékát, a középpályás védekezésben tapasztalt gondokat pedig már az első félidőben látta.",
+        "Babó Levente, a PAFC edzője a második félidőt tartotta döntőnek, és szerinte a csapat más mentalitással lépett pályára. Megjegyezte, hogy a félidei beszélgetésen a küzdeni akarásról volt szó, és csak így szerezhették meg az egy pontot. Krupa Zsoltot tehetséges fiatalként jellemezte, és elmondta, hogy szívesen cserélt volna többször is.",
+        "A meccs végén Dárdai Pál helyzetét több szó is érintette. Babó szerint a játékvezető a helyzet után hagyott még néhány másodpercet a játékra, miközben a játékosok a bíró korábbi szavai alapján azonnali lefújásra számítottak. Ezt a játékosok nyilatkozatai alapján idézte fel, így az állítás csak másodkézből ismert."
+      ],
+      "cav": "A cikk edzői és játékosi nyilatkozatokra támaszkodik, a bíró korábbi mondatairól szóló információ pedig másodkézből származik. A Paks–PAFC mérkőzés pontos végeredménye a forrásokból nem derül ki egyértelműen, Bognár pedig maga is elismerte, hogy nem látta a meccs minden részletét.",
+      "op": "Az edzői nyilatkozatok önmagukban nem döntenek el semmit, és a játékvezetői vitát is a játékosok szavai hordozzák. Ha a bajnokság tisztasága a tét, a klubok és a játékvezetés legyen nyitottabb a magyarázatokra, és a mérkőzések utáni kérdésekre adjon egyértelmű választ.",
+      "src": [
+        [
+          "Csakfoci",
+          "https://www.csakfoci.hu/magyar-foci/borbely-a-4-0-realisabb-lett-volna-bognar-nem-is-latta-hogy-golt-kapott-a-csapata-igy-lattak-az-edzok"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-b607b7cb46ca2d136d",
+      "r": "Megyei",
+      "m": "Békés",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T21:10:49+00:00",
+      "t": "Gyulán a várkertben kezdődött az advent, az idei programok központja az új helyszín",
+      "s": "Gyulán vasárnap a várkertben nyitották meg az adventi programsorozatot, ahol az első gyertyát dr. Görgényi Ernő polgármester gyújtotta meg. A városvezetés szerint idén a várkert lesz az adventi közösségi programok központja.",
+      "p": [
+        "A gyulai advent vasárnapi nyitóeseményén a polgármester arra hívta fel a figyelmet, hogy az év ebben a szakaszában egyre rövidebbek a nappalok, ezért különösen fontos a közösségi élmény. Szerinte az adventi várakozás igazán ott teljesedik ki, ahol az emberek együtt vannak.",
+        "Görgényi Ernő elmondta, a városvezetők tapasztalatai alapján élő és vonzó adventi programokat csak akkor lehet sikeresen szervezni, ha van egy olyan főattrakció, amely köré a szórakoztató és kulturális programok, a vendéglátás és a vásár épülhet. Ezt a szerepet tölti be idén a várkertben épülő jégkorcsolyapálya, amelynek megvalósítását a beszámoló szerint a most tavasszal elnyert pályázati támogatás teszi lehetővé.",
+        "A polgármester közlése szerint a VárKoripálya Mikuláskor nyit, az adventi vásár a pálya környezetében működik majd. Emellett lesz adventi traktoros felvonulás, koncertek sora, valamint méz- és mézeskalács-fesztivál is, a beszámoló szerint pedig még több program szolgálja az ünnepvárást.",
+        "Ráki Zsolt országgyűlési képviselő az első gyertyát a hit gyertyájaként értelmezte, és a hitet a vallásos jelentése mellett világi értelemben is említette: a jóban, az összefogásban és a közös munka értelmében való hitként. Felidézte, hogy a helyi sajtóarchívumok adatai szerint Gyulán 1998 óta tartanak hivatalos, közös városi adventi ünnepséget és gyertyagyújtást.",
+        "A polgármester arra is kitért, hogy az ünnepi készülődés idején a környezetünkben élő, magányos, beteg vagy idős emberekre is érdemes gondolni. Az egyházak képviselői is megosztották gondolataikat a jelenlévőkkel, mielőtt a koszorún meggyulladt az első gyertya."
+      ],
+      "cav": "A forrásokból nem derül ki a jégkorcsolyapálya költsége, a pályázat összege vagy a várkerti rendezvények várható látogatottsága. A gyulai adventi hagyomány kezdőéveként megjelölt 1998 a helyi sajtóarchívumokra hivatkozó képviselői állítás, nem önálló, ellenőrzött adat.",
+      "op": "Az adventi programokat részben közpénzből, pályázati forrásból finanszírozzák, ezért a városnak meg kell mutatnia, mibe kerül a jégpálya és a vásár, és mekkora hasznot hoz. Egy ünnepi attrakció akkor válik valódi közösségi sikerré, ha a költségek és a döntések nyilvánosak, és nem csak a fényes megnyitón látszanak.„]",
+      "src": [
+        [
+          "beol.hu",
+          "https://www.beol.hu/helyi-kozelet/2026/11/gyulai-advent-varkert-elso-gyertya"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-8f6f0ab67032b54dbd",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:44:29+00:00",
+      "t": "Miskolci tetőről lezuhant fiú barátja: „Próbáltam elkapni”, a család fenyegetéseket kap",
+      "s": "Csütörtökön egy 15 éves fiú életét vesztette, miután lezuhant egy miskolci tízemeletes lakóház tetejéről. A baleset egyik szemtanúja, a barát, az RTL Híradónak nyilatkozott.",
+      "p": [
+        "Csütörtök este egy tizenöt éves fiú életét vesztette Miskolcon, miután lezuhant egy tízemeletes lakóház tetejéről. Az esetről az RTL Híradó beszámolt, ahol megszólalt az a fiú, aki a baleset pillanatában a tetőn tartózkodott.",
+        "A barát elmondása szerint megpróbálta megfogni társát, de a zuhanást már nem tudta megakadályozni. „Én próbáltam elkapni” – idézte fel a történteket, majd azonnal lefelé indult, hogy segítséget hívjon. Szerinte először a rendőrök érkeztek a helyszínre, és ők kezdték meg az újraélesztést.",
+        "A fiú állítása szerint nem ugráltak át egyik házról a másikra, csupán az eget akarták fotózni. Az elhunyt azért akart átmászni a szomszédos lépcsőház tetejére, mert megcsúszott a lába. Ezzel szemben korábbi hírek szerint hárman lehettek a tetőn, a barát viszont azt mondja, csak ketten mentek fel.",
+        "A tragédia helyszínén továbbra is mécsesek, virágok és fényképek jelzik az emlékezést. A kamasz legjobb barátja, az idősebb testvér az RTL szerint nem akart felmenni a havas, csapadékos időben, ezért csak az ajtóig kísérte a fiúkat, majd visszament az épület aljába. Más forrás ugyanakkor úgy fogalmaz, hogy a testvér nem volt fent a tetőn.",
+        "A család a tragédia óta sok fenyegetést kap az interneten, mert többen őket teszik felelőssé a fiú haláláért. Az édesapa szerint egy online csoportban arról írtak, hogy megkeresik a két fiút, és bosszút állnak rajtuk. Az ilyen üzenetek valóságalapja nem ismert, a közölt állításokat a családtól kaptuk meg."
+      ],
+      "cav": "A részletek többsége a barát és a család nyilatkozatán alapul, független megerősítés nélkül. A források eltérnek abban, hogy a testvér fent volt-e a tetőn, illetve hogy hárman vagy ketten mentek-e fel. A fenyegető üzenetekről szóló beszámoló sem ellenőrzött.",
+      "op": "Egy gyerek halála nem lehet az online indulatok levezetése. Ha valóban fenyegetések érkeznek egy család ellen, a hatóságoknak és a platformoknak kötelessége reagálni. Kíváncsi lennék, hogy ezek az üzenetek vajon kinek a felelősségét vizsgálják, és ki vonja őket végre számon.„]",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/11/29/miskolc-tizemeletes-tragedia-lezuhant-barat/"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/miskolc-lezuhant-fiu-baratja/kfx8zwc"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-138bde93a2b776b6fb",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:37:01+00:00",
+      "t": "Elon Musk cége tagadja, hogy Irán a Starlinkkel amerikai célpontokat támadott volna",
+      "s": "A SpaceX „nyilvánvalóan hamisnak” nevezte a Washington Post cikkét, amely szerint Irán a cég műholdas internetszolgáltatását használta amerikai csapatok elleni támadásokhoz. A cég szerint sem a vállalaton belül, sem a Pentagonnál nincs erre bizonyíték.",
+      "p": [
+        "A SpaceX vasárnap visszautasította a Washington Post szombati cikkét, amely szerint Irán a Starlink műholdas internetszolgáltatását használta fel az amerikai erők elleni támadásokhoz. A cég az X-en közölte, hogy nincs bizonyítéka arra, hogy iráni fegyveres erők használták volna a szolgáltatást.",
+        "A lap két, a vállalaton belüli megbeszéléseket ismerő forrására hivatkozott. Eszerint Elon Musk állítólag felháborodott, amikor megtudta, hogy Irán két esetben engedély nélkül fért hozzá a Starlinkhez. A cikk egy titkos jelentésre is hivatkozik, amely Pete Hegseth hadügyminiszternek készült. A Pentagon a Reutersnek azt mondta, hogy „nincs tudomása” ilyen jelentésről.",
+        "A SpaceX szerint a Washington Post hetekkel korábban megkapta a tájékoztatást, hogy a történet nem igaz, mégis közzétette. A cég ezt a lap újságíróinak és kiadóinak szóló éles kritikával egészítette ki. A lap tulajdonosa 2013 óta Jeff Bezos.",
+        "A Starlinknek nincs engedélye Iránban internetszolgáltatásra, Musk pedig korábban azt állította, hogy a szolgáltatás ott is aktív. A Wall Street Journal szerint az amerikai kormány több ezer Starlink-terminált csempészett be az országba, miután az iráni hatóságok korlátozták az internet-hozzáférést a zavargások idején. Teherán az Egyesült Államok és Izrael februári katonai akciója óta is szigorúan ellenőrzi az internetet."
+      ],
+      "cav": "A cikk névtelen forrásokra és egy titkos jelentésre támaszkodik, amelyet a források szerint nem lehet ellenőrizni. A Pentagon csak annyit mondott, hogy nincs tudomása a jelentésről, a Musk-féle felháborodás pedig a lap forrásainak állítása. A Wall Street Journal terminál-csempészetről szóló híre sem szerepel független megerősítésként.",
+      "op": "Egy titkos jelentésre és névtelen forrásokra épülő vádat nem lehet a nyilvánosság ellenőrzése nélkül elfogadni, és egy cég tagadása sem helyettesíti a bizonyítékot. Ha a Washington Post állítása igaz, a jelentést kell nyilvánosságra hozni; ha nem, a lapnak kell megmagyaráznia, miért jelent meg a cáfolat ellenére.„}]",
+      "src": [
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/11/29/spacex-starink-iran"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/11/29/elon-muskek-tagadjak-hogy-iran-a-starlinket-hasznalta-az-amerikaiak-elleni-tamadasokhoz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-824b5636370aa28201",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:28:00+00:00",
+      "t": "Heti adatsorozat jön: ipari árak, GDP-becslés, költségvetés és kiskereskedelem a fókuszban",
+      "s": "A KSH és a Pénzügyminisztérium a következő napokban több fontos gazdasági adatot tesz közzé az ipari árakról, a GDP-ről és az államháztartásról. A Világgazdaság összefoglalója szerint ezek pontosabb képet adhatnak a magyar gazdaság állapotáról az év vége előtt.",
+      "p": [
+        "Hétfőn a KSH közli az ipari termelői árak októberi alakulását. A szerkesztőségi összefoglaló szerint szeptemberben a belföldi értékesítés árai 7,2, az exportértékesítés árai 6,7 százalékkal nőttek, az együttes növekedési ütem pedig 4,8-ról 6,9 százalékra gyorsult. A harmadik negyedévben mindkét árcsoportban folyamatosan élénkült az emelkedés.",
+        "Kedden a KSH a GDP harmadik negyedévi második becslését publikálja. Az első becslés szerint a bruttó hazai termék az előző negyedévhez képest 0,1, a tavalyi harmadik negyedévhez képest 1,5 százalékkal nőtt. Ugyanezen a napon az MLBKT a novemberi Beszerzésimenedzser-index adatát közli; az októberi érték 53,1 pont volt, 0,2 ponttal a szeptemberi alatt, ami a feldolgozóipar árnyalatnyi lassulására utal.",
+        "Csütörtökön a KSH a szolgáltatások harmadik negyedévi külkereskedelméről tesz közzé statisztikát. Az összefoglaló azonban a második negyedéves adatokat említi: eszerint a szolgáltatások euróban számított exportja 11, importja 13 százalékkal bővült, az aktívum pedig 3,394 milliárd euró volt. Ugyanezen a napon a Pénzügyminisztérium a november végi államháztartási helyzetről ad gyorstájékoztatót.",
+        "A költségvetés október adatai szerint a központi alrendszer hiánya 200,6 milliárd forint volt, ami 138,4 milliárd forinttal kevesebb, mint egy évvel korábban. Az első tíz hónap hiánya 5462,5 milliárd forint. Ebből a szöveg szerint 2186,9 milliárd forintot augusztusban a Helyreállítási és Ellenállóképességi Eszköz felhasználásából fakadó előfinanszírozások okoztak. Ezek nélkül a tízhavi hiány 3275,6 milliárd forint lett, 392,1 milliárddal kevesebb a 2025-ös azonos időszaknál.",
+        "Pénteken a KSH az októberi kiskereskedelmi forgalom adatai mellett a mezőgazdaság előzetes teljesítményéről is közöl adatokat. A szeptemberi kiskereskedelmi volumen naptárhatástól megtisztított adatok szerint 4,3 százalékkal nőtt egy évvel korábbihoz képest. A nem élelmiszer-kiskereskedelemben 8,7, az üzemanyag-kiskereskedelemben 6,2 százalékos bővülés történt, az élelmiszer-jellegű üzletekben viszont 0,1 százalékos csökkenés.",
+        "A mezőgazdasággal kapcsolatban az összefoglaló arról számol be, hogy a kibocsátás tavaly meghaladta a 4,4 ezer milliárd forintot, ami 6,2 százalékos növekedés. A termelési volumen ugyanakkor 3,6 százalékkal esett vissza, a növénytermesztésben 8,7 százalékos visszaesés volt, az állattenyésztés 2,5 százalékkal bővült."
+      ],
+      "cav": "Az összefoglaló közzétett előzetes naptár, nem az adatközlések szövege, így a számok nincsenek ellenőrizve a KSH vagy a Pénzügyminisztérium kiadványaival. Több rész időszakokat keverve említ: a szolgáltatások külkereskedelmi adatai a második negyedévre vonatkoznak egy harmadik negyedéves előnézetben, a mezőgazdasági részben a „tavaly” és a 2026-os adatok jelölése nem egyértelmű.",
+      "op": "Az államháztartás számait csak akkor tudjuk értelmezni, ha az előfinanszírozások hatását a költségvetési jelentésekben is világosan megmutatják. Mekkora hiányt mutat a költségvetés, ha a hazai adófizetők pénzét a helyreállítási forrásokból a kiadásokhoz nem számoljuk hozzá, és ki felel azért, ha ez a kép később módosul?",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/magyar-gazdasag-allapot-kapitany-karman-ipar-gdp-kisker"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-4d3f4bb05ba2e544b2",
+      "r": "Megyei",
+      "m": "Hajdú-Bihar",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:22:18+00:00",
+      "t": "Debrecenben is meggyújtották az első adventi gyertyát a főtéren",
+      "s": "Papp László polgármester a református, görögkatolikus és római katolikus egyház képviselőivel együtt gyújtotta meg az első adventi gyertyát Debrecen főterén. A beszámolók szerint a belvárosban sokan vettek részt az eseményen.",
+      "p": [
+        "Debrecen főterén meggyújtották az első adventi gyertyát, a hagyományokhoz híven a református, a görögkatolikus és a római katolikus egyházképviselőivel együtt. Az eseményről a Haon számolt be, a Debreceni Városháza közleményére hivatkozva. A beszámolók szerint az ünnepre a belvárosban sokan gyűltek össze.",
+        "Papp László polgármester beszédét a Lukács evangéliumának történetével kezdte: Mária útra kel, hogy felkeresse rokonát, Erzsébetet, akivel együtt várják gyermekeiket. A polgármester szerint ebben a történetben ott van advent egyik legszebb üzenete, vagyis a szeretet a másik ember felé indul el.",
+        "A városvezető a közleményben közölt szavai szerint a városi és egyházi szeretetszolgálati alkalmak, valamint a felajánlások a rászorulókat és a magányosokat segítik. Azt is hangsúlyozta, hogy nem mindenkihez jutnak el, de a szándék és a tett célba érhet, és számos rászoruló család életét boldogabbá teheti.",
+        "Papp László szerint Debrecenben a hitnek, a közösségnek és az egymásért vállalt felelősségnek mély gyökerei vannak. Beszédében hangsúlyozta, hogy ezeket az értékeket a gyermekekre is tovább kell adni: a gyerekekkel való beszédmóddal, az idősek segítésével és a nehéz helyzetbe került családok észrevételével.",
+        "Az ünnepi alkalmon Fekete Károly, a Tiszántúli Református Egyházkerület püspöke, Sivadó Miklós, a Hajdúdorogi Főegyházmegye parókusa és Krakomperger Zoltán, a Debrecen-Nyíregyházi Egyházmegye plébánosa is megosztotta adventi üzenetét a jelenlévőkkel.",
+        "A beszámoló alapján az esemény nagy közösségi élmény volt, a polgármester pedig a következő hetekre is türelmet, bátorságot és nyitott szívet kért a debreceniektől. Az adventi szavak mellett azonban a közleményből kevés derül ki arról, konkrétan milyen segítség jut el a rászorulókhoz, és mennyi forrást fordít rá a város."
+      ],
+      "cav": "Az információ egyetlen forrásból, a Debreceni Városháza közleményéből és az arról szóló rövid beszámolóból származik, így az ünnepi beszédek tartalma a városvezetés megfogalmazásában szerepel. A résztvevők pontos számáról a források nem írnak, az „sokan” csak általános leírás. A szeretetszolgálati akciók méretéről, költségéről és eredményéről nincs adat.",
+      "op": "Szép szavak hangzottak el a téren, de a közösségi összefogás mércéje nem a beszéd, hanem az, hogy a rászorulók kapnak-e valódi segítséget. A város költségvetéséből mennyi jut erre, és kik döntenek róla? Ezeket a kérdéseket az adventi hangulatnak sem szabad elnyomnia.",
+      "src": [
+        [
+          "haon.hu",
+          "https://www.haon.hu/helyi-kozelet/2026/11/advent-elso-vasarnap-2026-debrecen"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-68acb95926cb4e0acd",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:10:00+00:00",
+      "t": "Bóna Szabolcs tagadja, hogy érintett lenne a Cserpes-ügyben, és jogi lépéseket helyezett kilátásba",
+      "s": "Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter Facebook-bejegyzésben elvetette, hogy bármilyen módon köze lenne a Cserpes Sajtműhely tulajdonosváltásához vagy beszállítói döntéseihez. Jogi lépések megtételét is felvetette.",
+      "p": [
+        "Bóna Szabolcs egy közösségi oldalon közzétett bejegyzésben reagált arra, hogy a Cserpes Sajtműhely tulajdonosváltásában és beszállítói döntéseiben felmerült az érintettsége. Szerinte ezzel kapcsolatban nincs mit számon kérni rajta, és ezt egyértelműen elutasította. Jogi lépések lehetőségét is felvetette arra az esetre, ha a vele szemben megfogalmazott állítások fennmaradnak.",
+        "Az agrárminiszter ugyanezen a szombaton a hazai gabonaellátásról is beszélt. Szerinte az idén betakarított 1,4 millió tonna kukorica nem éri el az ország évi 3,4 millió tonnás igényének felét. A hiány egy részét már most Romániából és Lengyelországból pótolják.",
+        "Az ukrán kukorica behozatalát a miniszter csak abban az esetben tartja elindíthatónak, ha a hazai termés nagyobb részét már eladták és felhasználták. A közölt számokból az látszik, hogy a hiány nagyjából kétmillió tonna. Ez az adat a miniszter saját közlésén alapul, független forrásból nem erősítették meg.",
+        "A Portfolio összefoglalója szerint a Pénzügyminisztérium az Európai Bizottsággal egyeztet a magyar költségvetésről, miután Brüsszel a túlzottdeficit-eljárás szigorítását javasolta. Ugyanebben az összefoglalóban szerepel, hogy a bécsi gazdasági tárca vasárnapi közlése szerint osztrák delegáció érkezik kedden Magyarországra, hogy Kapitány István gazdasági és energetikai miniszterrel tárgyaljon új exportlehetőségekről. Ezek a témák a Cserpes-üggyel nincsenek közvetlen kapcsolatban.",
+        "Mivel a Cserpes-ügyről szóló információ egy összefoglalóban jelent meg, az eredeti forrás és a konkrét állítások nem ismertek. A miniszter által említett jogi lépések tartalmáról, illetve az ügy esetleges eljárásának állásáról a rendelkezésre álló anyagok nem adnak képet."
+      ],
+      "cav": "A forrásokból nem derül ki, kik fogalmazták meg a Cserpes-üggyel kapcsolatos állításokat, és a miniszter által említett jogi lépések részletei sem ismertek. A kukoricahiány adatait a miniszter közölte, függetlenül nem ellenőrizhetők a rendelkezésre álló anyagokból.",
+      "op": "Ha egy miniszter ellen felmerülő gyanú esetén csak annyi derül ki, hogy az érintettséget tagadja és pert fontol, a közvélemény joggal kéri az érdemi válaszokat. A nyilvánosság nem a politikusok magánügye, hanem ellenőrzési jog, és a tisztánlátás a miniszter érdeke is. Mikor kerülnek elő a tények a Cserpes-ügyben?",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-dbc767888043d2ce87",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:10:00+00:00",
+      "t": "Ünnepi fényekbe borult a Kossuth tér: a 16 méteres jegenyefenyő fogadja a látogatókat",
+      "s": "Vasárnap este felkapcsolták az ország idei karácsonyfájának fényeit a Kossuth Lajos téren, a Parlament előtt, a miniszterelnök közösségi oldalon közzétett beszámolója szerint. A 16 méter magas fát egy pécelі család ajánlotta fel.",
+      "p": [
+        "A hírek szerint vasárnap este világítottak ki az ország karácsonyfájának fényei a Parlament előtti téren. Magyar Péter miniszterelnök a Facebookon számolt be az eseményről, és ünnepi jókívánságot írt a bejegyzésében.",
+        "A miniszterelnök szerint a 24 éves, 16 méter magas jegenyefenyő a péceli Varmuzsa Péter és családja felajánlásaként került a fővárosba. A család 24 évvel ezelőtt kapta ajándékba a csemetét a fiúktól, és azóta gondosan gondozta. Magyar Péter megköszönte a felajánlást.",
+        "Az Országgyűlés Sajtóirodája korábban az MTI-nek jelezte, hogy az idei fát tíz felajánlás közül az Országgyűlés Hivatala választotta ki. A fa alsó ágainál a mintegy hat méteres átmérő mérhető.",
+        "A fát november 22-én a fővárosi hivatásos tűzoltók vágták ki, a szállítást pedig a Magyar Honvédség oldotta meg. Az Origo korábbi adatokra hivatkozva négy tonnás súlyt említ, ám ezt az adatot más forrás nem erősíti meg, és a lap sem nevezi meg pontosan, honnan származik.",
+        "A fa hétfőn érkezett a Kossuth térre, ahol szinte azonnal hozzáláttak a díszítéséhez. Az Index fotóinak képaláírása szerint a csúcsát nyolcágú csillag alakú dísz koronázza. Ugyanezen a vasárnapon a budapesti Szent István-bazilikánál is kigyulladtak az ünnepi fények, és ott is meggyújtották az első adventi gyertyát.",
+        "Az Origo összefoglalója szerint a fa a fények felkapcsolásától vízkeresztig, január 6-ig áll a téren díszben és kivilágítva, tehát több mint egy hónapig látogatható.",
+        "A rendelkezésre álló közlések keveset mondanak a költségekről. Nem derül ki, mennyibe került a fa szállítása, a díszítése vagy a fények üzemeltetése, és az sem, hogy ezeket ki finanszírozta."
+      ],
+      "cav": "A négy tonnás súlyadat második kézből, korábbi adatokra hivatkozva származik, más forrás nem erősíti meg. A költségekről és a finanszírozásról egyik cikk sem ír.",
+      "op": "Egy ilyen közösségi ünnep nem attól lesz nyilvános ügy, hogy ki kapcsolja fel a fényeket, hanem attól, hogy kinek a pénzéből és mennyiért készül. Ha közpénz is szerepet kap benne, a kormánynak és az Országgyűlés Hivatalának érdemes lenne nyilvánosan elszámolnia a költségekkel.",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/11/29/magyar-peter-az-orszag-karacsonyfaja-advent/"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/11/karacsonyfa-orszag-karacsonyfaja-karacsony-kossuth-ter"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-c54ad3b15671ffa1d7",
+      "r": "Megyei",
+      "m": "Hajdú-Bihar",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T20:05:04+00:00",
+      "t": "Fellobbant az első adventi gyertyaláng Hajdúszoboszlón",
+      "s": "Hajdúszoboszlón is meggyújtották az első adventi gyertyát, az ünnepi műsort koncert zárta. A hírről Czeglédi Gyula polgármester számolt be közösségi oldalán.",
+      "p": [
+        "A polgármester bejegyzése szerint a település közösségi ünnepén az adventi koszorú első gyertyáját gyújtották meg. Czeglédi Gyula ünnepi köszöntőjében a karácsonyi készülődés fontosságáról beszélt, a gyűlölettel szemben a szeretetről, valamint a békéről és a szegények segítéséről. Befejezésül János evangélista üzenetét idézte: „Szeressétek egymást!”",
+        "Az egyházak képviselőiben Czető Norbert református lelkipásztor és Fekete András görög katolikus parókus mondott köszöntőt. A közös gyertyagyújtás után a programon a Hajdúsámsonból érkező Vozárikné Farkas Valéria énekelt, a kíséretet Vozárik Péter adta. Sági Endre, a Főnix versmondó kör tagja verset mondott.",
+        "Az est Torres Dani akusztikus szólókoncertjével zárult a művelődési ház galériájában. A beszámoló fotókat is ígér, a részvevők számáról azonban nem szól."
+      ],
+      "cav": "A tudósítás egyetlen forrásra, a polgármester saját közösségi oldali bejegyzésére épül, független megerősítés nélkül. A látogatottságról és a rendezvény költségeiről a cikk nem közöl adatot.",
+      "op": "Egy ünnepi gyertyagyújtás méltó hír, de a város szerepvállalását nem a fotók és a jókívánságok mérik. Azt kérdezzük, mennyibe került az est, és ki fizette, mert a közpénzből szervezett közösségi programokat is nyilvánosan kell tudni ellenőrizni.",
+      "src": [
+        [
+          "haon.hu",
+          "https://www.haon.hu/helyi-kozelet/2026/11/advent-elso-vasarnap-2026-hajduszoboszlo"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-650ee6c24f2a1f8bf0",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T19:53:12+00:00",
+      "t": "Fellobbant az első adventi gyertya Baján és Szekszárdon",
+      "s": "Advent első vasárnapján Baján és Szekszárdon is meggyújtották a városi adventi koszorú első gyertyáját. Mindkét helyen ünnepi programsorozat készül a karácsonyig tartó időszakra.",
+      "p": [
+        "Baján a belvárosban ünnepi díszbe öltözött a főtér: a karácsonyfa és a dekorációk mellett szombattól az adventi vásár is nyitva áll. A baon.hu beszámolója szerint az Eötvös utcában és a Szentháromság téren berendezett színpadon a karácsonyig négy héten át helyi előadók, óvodások és iskolások lépnek fel. November 29-én a Bajazz Adventi Koncertje volt a délutáni program, az esti órákban pedig a közös gyertyagyújtással kezdődött meg az ünnepi várakozás.",
+        "Az adventi koszorú első, hitet jelképező gyertyáját Kékesi Brigitta, a Mogyi Bajai Vízisport Klub Magyarország Tehetsége-díjas kenusa gyújtotta meg. A forrás szerint a sportoló 2026 őszén a 10. helyen végzett a kajak-kenu maraton világbajnokságon az argentínai Gualeguaychúban. A baon.hu szerint a gyertyákat az elmúlt évek gyakorlatát követve olyan bajai emberek kapják, akik a kultúra, a sport vagy a tudomány területén értek el kimagasló eredményt.",
+        "Az ünnepi műsor után Tóth Szilárd adventista lelkipásztor szólt a közönséghez. Beszédében azt emelte ki, hogy a gyertya fénye a nehéz pillanatokban is emlékeztet arra, hogy van kire támaszkodni. A beszámoló szerint vasárnap délelőtt rövid időre hó is esett, amely délutánra el is olvadt, a havas táj tehát még váratott magára.",
+        "Szekszárdon, a Béla király téren Fusz György alpolgármester mondott ünnepi beszédet, aki a gyertyagyújtást a hit lángjának nevezte, és a csendes várakozás fontosságát hangsúlyozta. A teol.hu tudósítása szerint az alpolgármester a következő hetekről is beszélt: a Béla király tér és a Garay tér szabadtéri színpadán, valamint a Babits Mihály Kulturális Központban előadások várják a közönséget. Az ünnepi beszéd után Kaszó Gyula református lelkipásztor mondott áldást.",
+        "A beszámolók egyaránt egy eseményt írnak le, a részletekről azonban nem árulnak el sokat. Nem derül ki, hány látogató vett részt a programokon, és az sem, mennyibe kerültek az adventi díszítések, a színpadok és a műsorok. Az egyházi és városi szónokok beszédei is inkább a közösségi üzenetet hangsúlyozzák, konkrét számokat nem közölnek.",
+        "Baján december 6-án a második gyertyát Bán Béla református lelkész fogja meggyújtani, a következő hetek programjai pedig Baján és Szekszárdon egyaránt folytatódnak."
+      ],
+      "cav": "Mindkét forrás helyi rendezvényről szóló tudósítás, a közölt adatok nagy része a szervezőktől vagy a szónokoktól származik. A látogatószámról és az ünnepi programok költségeiről a cikkek nem szólnak, így ezek nem ellenőrizhetők.",
+      "op": "Az adventi vásár és a színpadi programok a városok költségvetését is terhelhetik, ezért a lakosoknak joguk van tudni, mennyi közpénz fogy el a fényekre és a műsorokra. A közösségi ünnep értéke vitathatatlan, de a nyilvános elszámolás nem kevésbé fontos. Kérdés, hány település teszi közzé pontosan, mibe került a karácsonyi hangulat.",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/helyi-kozelet/2026/11/advent-karacsony-gyertyagyujtas-koszoru-baja"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/helyi-kozelet/2026/11/advent-szekszard-fusz-gyorgy"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-9225b8f13f9a4af0e4",
+      "r": "Megyei",
+      "m": "Szabolcs-Szatmár-Bereg",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T19:20:05+00:00",
+      "t": "Nyíregyházán elindult az advent: meggyulladt az első gyertya és a fényfüzér",
+      "s": "Vasárnap délután Nyíregyházán elindult a karácsonyig tartó ünnepi programsorozat. A szon.hu beszámolója szerint a Kossuth téren az első adventi gyertyát is meggyújtották.",
+      "p": [
+        "Az ünnepség a Nyíregyházi Cantemus Kórus fellépésével kezdődött, majd Dr. Kovács Ferenc polgármester közös visszaszámlálással kapcsolta be a városközpont díszkivilágítását. A forrás szerint a több mint 12 méteres karácsonyfát két kilométer hosszú fényfüzér ékesíti.",
+        "Az újonnan felállított fotózási helyszínek között egy 4 méter átmérőjű fénygömb található, amelyet a beszámoló szerint több mint 12 ezer LED-izzó világít. A hópelyhek és csillagok dekorációja a kisgyermekeknek és az idősebbeknek egyaránt látványt ígér.",
+        "A polgármesteri köszöntő után a Mikulás-ház is megnyílt, a görögkatolikus egyház áhítata pedig az adventi koszorú első gyertyájának meggyújtását előzte meg. Az eseményt Wolf Kati koncertje zárta.",
+        "A Mikulás decemberi hétvégéken és hétköznapokon is fogadja a gyerekeket, az Adventi Kuckóban pedig december 18-ig kézműves és mesefoglalkozásokat tartanak helyi intézmények részvételével. A Hősök tere és a villamos is ünnepi díszbe öltözött.",
+        "A cikk a díszítés előző évi hasonlóságát említi, részletesebb összehasonlítást nem közöl."
+      ],
+      "cav": "A cikk nem mondja meg, mennyibe került a díszítés és a programok, és azt sem, hogy ki finanszírozta őket. Nem közöl látogatószámot sem, a beszámoló pedig kizárólag a szon.hu tudósítására épül.",
+      "op": "Egy városi ünnepség akkor szolgálja a lakókat, ha az árát is nyilvánosan meg lehet ismerni. Nyíregyháza vezetése mikor számol be arról, mennyi közpénz ment el a fényfüzérekre és a látványelemekre?",
+      "src": [
+        [
+          "szon.hu",
+          "https://www.szon.hu/helyi-kozelet/2026/11/nyiregyhazi-advent-unnepi-feny-gyertyagyujtas-2026"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-eb7b9cf23026345a19",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T19:16:00+00:00",
+      "t": "Jövőre csaknem 37 ezer forinttal nő a nettó minimálbér, 251 575 forintra",
+      "s": "Kármán András pénzügyminiszter szerint január 1-jétől a minimálbéren dolgozók nettó keresete 214 662 forintról 251 575 forintra emelkedik. A bejelentés alapján a növekedés csaknem 60 százalékkal meghaladja a 2024-es emelést.",
+      "p": [
+        "A pénzügyminiszter vasárnap egy közösségi oldalon közzétett videójában ismertette a jövő évi béremelés részleteit. Számítása szerint a nettó minimálbér csaknem 37 ezer forinttal nő, ami az eddigi legnagyobb, 2024-es emelés összegénél mintegy 60 százalékkal több.",
+        "A Telex beszámolója szerint a kormány, a munkáltatók és a munkavállalók november 26-án állapodtak meg a 2027-es bérekről. Ennek értelmében a bruttó minimálbér 322 800 forintról 347 000 forintra, a garantált bérminimum pedig 396 000 forintra emelkedik. Ezeket az összegeket a Szociális és Családügyi Minisztérium már november 19-i ülés után közölte.",
+        "A havi többletjövedelem két forrásból tevődik össze: a miniszter szerint több mint 16 ezer forintot a munkáltatók által fizetett béremelés, csaknem 21 ezer forintot pedig az adócsökkentés biztosít.",
+        "Az személyi jövedelemadó általános, 15 százalékos kulcsa változatlan marad, az adójóváírás miatt viszont a minimálbéresek keresetét valójában 9 százalékos szja terheli. Kármán ebből havi 20 820 forintos, évente csaknem negyedmillió forintos adómegtakarítást számolt ki. A kedvezmény a részmunkaidőben dolgozókra is kiterjed, és a minimálbér kétszeres összegéig, havi bruttó 694 ezer forintig fokozatosan csökken.",
+        "A várt, 3 százalék körüli infláció mellett a nettó minimálbér vásárlóereje a miniszter becslése szerint csaknem 14 százalékkal nő, ami lehet az elmúlt évtized legnagyobb reálértékű emelése. Jövőre nagyjából 2,5 millió ember jövedelme nőhet. A nettó minimálbér 17,2, a garantált bérminimum nettó összege 13,3 százalékkal emelkedik, az átlagos nettó kereset pedig várhatóan 7,5 százalék körül bővül.",
+        "A miniszter szerint a béremelés és az adócsökkentés együttes alkalmazása úgy teszi lehetővé a bérek érdemi emelését, hogy a vállalatok csak a költségek egy részét viselik. Hozzátette: az alacsonyabb keresetű háztartásoknál maradó többlet gyorsan megjelenhet a fogyasztásban, a részmunkaidős munkavállalást pedig az alacsonyabb adóteher vonzóbbá teheti."
+      ],
+      "cav": "A 14 százalékos reálbér-emelkedés a 3 százalékos inflációs várakozáson alapul, a 2,5 milliós érintetti kör és a 7,5 százalékos átlagos kereset-növekedés pedig a miniszter becslése. A források nem közlik a számítás részletes alapját, így a „legnagyobb” és az „elmúlt évtized” minősítés nincs külön igazolva.",
+      "op": "A bejelentés számai mögött az áll, hogy a béremelés egy része a cégek mérlegét, az adócsökkentés pedig a közös költségvetést terheli. Aki állami eszközökkel finanszírozott kedvezményről beszél, annak meg kell mutatnia a számítás alapjait is. Kérdés, hogy a jövő évi adatok valóban igazolják-e a 2,5 millió ember tényleges nyereségét.",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter"
+        ],
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/karrier/20261129/minimalber-2027-nagy-bejelentest-tett-karman-andras-ilyen-meg-nem-tortent-magyarorszagon-1209906"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/11/29/karman-andras-37-ezer-forintos-minimalber-emelest-jelentett-be?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/gazdasag/2026/11/29/minimalber-emeles-karman-andras-penzugyminiszterium"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/gazdasag/penz/karman-andras-minimalber-penz/5h1dmmy"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-9879108ad091365d17",
+      "r": "Megyei",
+      "m": "Zala",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T19:00:28+00:00",
+      "t": "Nagykanizsán vasárnap meggyújtották az első adventi gyertyát",
+      "s": "Nagykanizsán vasárnap az adventi programsorozat keretében meggyújtották az első gyertyát. A beszédek mellett a város hétvégi és év végi programjairól is szó esett.",
+      "p": [
+        "Az adventi rendezvényen a Nagykanizsai Piarista Iskola diákjai léptek fel, majd Takács Kamilla diákpolgármester mondott ünnepi beszédet. Szavai szerint a fiataloknak is nehéz lelassulniuk a mai rohanó világban, az advent pedig az úton levés időszaka, amely a családra, a barátokra és a hagyományokra irányíthatja a figyelmet.",
+        "A diákpolgármester az adventi koszorú négy gyertyáját, a hit, a remény, a szeretet és az öröm jelképeit emelte ki. Hangsúlyozta, hogy a karácsony értékét az ajándékok helyett a szeretet és az együtt töltött idő adja.",
+        "Ezután Várnai László katolikus esperes-plébános szólalt fel. Beszédében az első gyertya lángját a hétköznapok rohanásával szembeállítva úgy fogalmazott, hogy az újra felébreszti a gyermeki várakozást az ünnep iránt.",
+        "A forgatag a következő időszakban is folytatódik. A pénteki, szombati és vasárnapi napokon koncertek, zenés-táncos műsorok, táncház és fénytraktoros felvonulás szerepel a programban. Karácsony után közös óévbúcsúztatót tartanak az Erzsébet téren.",
+        "A beszámoló a rendezvény hangulatát és a programokat ismerteti, a látogatottságról azonban nincs adat. A közlés a szervezők által meghirdetett programokra épül, a jövőbeli eseményekről szóló információk pedig még nem valósultak meg."
+      ],
+      "cav": "A cikk egyetlen forrásra támaszkodik, és nem közöl részletet a látogatók számáról vagy a szervezés költségeiről. A jövőbeli programok egyelőre csak meghirdetett tervek.",
+      "op": "Egy város adventje akkor ad valódi közösségi értéket, ha a programok mindenki számára nyitottak és átláthatóak. Ha a rendezvényeket közpénzből finanszírozzák, joggal kérdezhetjük meg, hány embert értek el, és mennyibe kerültek.",
+      "src": [
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/helyi-kozelet/2026/11/kanizsai-adventi-forgatag-piarista-iskola"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-876eb9e13b7bc61958",
+      "r": "Megyei",
+      "m": "Nógrád",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T18:54:44+00:00",
+      "t": "Salgótarjánon meggyulladt az első adventi gyertya, a főtéren ünnepi program volt",
+      "s": "Salgótarján főterén az első adventi gyertya meggyújtásával kezdődött a karácsonyig tartó várakozás időszaka. A vasárnap délutáni programon korcsolyashow, koncert, a karácsonyi fények felkapcsolása és a városi adventi koszorú megáldása is szerepelt.",
+      "p": [
+        "A közös ünneplésre hívó eseményt idén is a főtéren rendezték meg, a salgótarjániak nagy számban érkeztek. A program a Jégvarázs Jégpálya megnyitójával indult, ahol a Hoffmann Korcsolya Akadémia tanítványai léptek jégre egy látványos bemutatón.",
+        "Ezután Veres Mónika Nika lépett színpadra, és ismert karácsonyi dalokkal szórakoztatta a közönséget, amely a hideg ellenére kitartott. A műsor később a fények felkapcsolásával és az adventi koszorú megáldásával folytatódott.",
+        "Varga András esperes-plébános a várakozás keresztény jelentéséről beszélt, arra emlékeztetve, hogy a gyertyák fénye mindenki számára áldást jelenthet. Imájában a hívek lelki felkészülését kérte, és a szeretet megerősödését.",
+        "A szertartás után Kreicsi Bálint polgármester óvodásokkal közösen gyújtotta meg az első gyertyát. Az éneklés és az ima zárta a délutánt, amelynek résztvevői a karácsonyra készülődhettek."
+      ],
+      "cav": "A beszámoló nem közli a résztvevők pontos számát, és nem derül ki belőle, mibe kerültek a programok vagy ki finanszírozta őket. Az esperes beszédéről és imájáról csak részletek olvashatók, a teljes szöveg nem.",
+      "op": "Ha a város ünnepi rendezvényei a közösség pénzéből valósulnak meg, a lakosoknak joguk van tudni, mibe kerültek a fények, a koncert és a jégpálya. Az ünnep akkor szolgálja a közösséget, ha költségei is nyilvánosak, nem csak a fényképek.",
+      "src": [
+        [
+          "nool.hu",
+          "https://www.nool.hu/helyi-kozelet/2026/11/elso-adventi-gyertya-hit-lang-karacsony-salgotarjan"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-bee8b4f80f18bb7c9b",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 29.",
+      "published_at": "2026-11-29T18:53:13+00:00",
+      "t": "Ökumenikus Segélyszervezet: adventi adománygyűjtés indult, 1353-as vonalon már 500 forinttól lehet segíteni",
+      "s": "Az Ökumenikus Segélyszervezet ünnepi gyűjtést indított, amelynek keretében élelmiszercsomagokat, tűzifát és közös ünnepi programokat ígérnek a rászorulóknak. A szervezet szerint már egy kisebb felajánlás is számít.",
+      "p": [
+        "A segélyszervezet adventi gyűjtésének megnyitóján a résztvevők délután 13 óra 53 perckor gyújtottak gyertyát, ezzel a szervezet 1353-as adományvonalára utaltak. A budapesti központ mellett vidéki intézmények munkatársai is bekapcsolódtak: a kaposvári Biztos Kezdet Gyerekházból, a vizsolyi Jelenlét Pontról, a gyulai hajléktalanokat segítő központtól, a soproni szenvedélybeteg-ellátótól és a szolnoki családok átmeneti otthonától is többen részt vettek az eseményen.",
+        "Gáncs Kristóf, a szervezet elnöke a közösségi összefogás erejéről beszélt. Szerinte egy telefonhívás, egy adomány vagy egy felajánlott segítség külön-külön is számít, együtt pedig rengeteg család kapaszkodója lehet.",
+        "A szervezet tájékoztatása szerint a felajánlásokból élelmiszercsomagokat készítenek a nehéz helyzetben élő családoknak, segítenek az otthonteremtésben, és olyan programokat finanszíroznak, amelyek hosszabb távon a gyermekek és szüleik előrelépését szolgálják. Állításuk szerint a támogatás az ünnepek után is folytatódik, mert az adományok az intézmények egész éves működését is segítik.",
+        "December 16. és 22. között hét napon át szeretetvendégségeken várják a rászorulókat meleg étellel. Gyermekélménynapokat is szerveznek, a hideg hónapokban pedig tűzifával segítik a családokat. Országos összefogással kétezer gyermek karácsonyi kívánságát szeretnék teljesíteni.",
+        "Sándorné Pólik Róza, a szolnoki családok átmeneti otthonának vezetője a hosszú távú munka jelentőségét hangsúlyozta. Mint mondta, a segítség nem merülhet ki az azonnali szükségletek enyhítésében, a bizalomépítés és a személyre szabott támogatás is az esélyteremtés része.",
+        "A kampányhoz több vállalati partner is csatlakozott. December 31-ig a Tesco áruházaiban 300 forintos adománykupon vásárlásával lehet támogatni a szervezetet, a Sauska és a Gerbeaud jótékonysági termékei szintén a gyűjtést segítik. A Mastercard és az MBH Bank digitális fizetési lehetőségeket biztosít, a Karácsonyra megjövök című film jótékonysági vetítéssel, a TV2 és az RTL pedig televíziós gyűjtőműsorokkal csatlakozik a kezdeményezéshez.",
+        "A budapesti Advent Bazilika rendezvénysorozatának helyszínén december 22-ig adománypont működik, ahol a szervezet intézményeiben készült ajándéktárgyakat is meg lehet vásárolni. A szervezet szerint az 1353-as vonalon egy hívás vagy egy SMS 500 forint támogatást jelent."
+      ],
+      "cav": "A cikk szövege minden forrásnál azonos, ezért valószínűleg a szervezet közleménye vagy a kampányhoz kapcsolódó átvett anyag, nem önálló újságírói munka. A bevételekről, a gyűjtött összegről és a támogatott családok számáról az anyag nem közöl adatot, a hatékonyságra vonatkozó állítások pedig a szervezet saját megfogalmazásai.",
+      "op": "Egy jótékonysági kampányban a legfontosabb kérdés az, hová kerül a pénz. A segélyszervezetnek most olyan átláthatóságot kellene vállalnia, amely a gyűjtött összegeket és azok felhasználását is nyilvánosan megmutatja. Az adakozó ember joga tudni, hogy a forintjai a rászorulókhoz érnek-e.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/11/adventi-adomanygyujtes-okumenikus-segelyszervezet-1353"
         ]
       ],
       "img": "",
