@@ -9706,331 +9706,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-bc81849aed9e593c53",
-      "r": "Külföld",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T21:07:55+00:00",
-      "t": "Az amerikai kormány január előttig békét sürget Ukrajnában, a demokraták kongresszusi többsége miatt",
-      "s": "A Financial Times négy, a tárgyalásokra rálátó forrására hivatkozva azt írja, Washington január elejéig békemegállapodást szeretne Oroszország és Ukrajna között. A sürgetés hátterében a republikánusok novemberi választási veresége áll, a lap szerint.",
-      "p": [
-        "Amerikai tisztviselők azon dolgoznak, hogy Vlagyimir Putyin orosz és Volodimir Zelenszkij ukrán elnök között megállapodás szülessen, mielőtt a demokraták átveszik a kongresszus irányítását – írja a Financial Times, amelyre a Telex és a HVG is hivatkozik. A lap szerint Donald Trump kormánya európai és ukrán tisztviselőknek is jelezte, hogy január elejéig békemegállapodást szeretne látni.",
-        "A lap négy, a tárgyalásokról tudó forrása szerint az amerikaiak sietnek. A HVG beszámolója szerint a demokrata többségű új kongresszus januári megalakulása előtt akarják lezárni az ügyet. A republikánusok a novemberi félidős választáson mind a képviselőházban, mind a szenátusban alulmaradtak, ezért a lap szerint a demokraták várhatóan több támogatást adnának Kijevnek, és erősebb nyomást gyakorolnának Moszkvára, például új szankciókkal.",
-        "A tárgyalások résztvevői közül Steve Witkoff, Trump különmegbízottja és Jared Kushner, Trump veje szerepel név szerint. A Telex szerint novemberben Abu-Dzabiban tárgyaltak Ukrajnával és Oroszországgal, a HVG pedig az elmúlt napokban Moszkvában, Dublinban és Berlinben tartott találkozóikról ír. Ez a két beszámoló nem mond ellent egymásnak, de a pontos menetrend a forrásokból nem derül ki teljesen.",
-        "A lap európai kormányforrása szerint az amerikaiak keményen nyomulnak, és attól lehet tartani, hogy Ukrajnának komoly engedményeket kellene tennie. Egy másik forrás szerint az amerikaiak sietnek, Putyin viszont nem. Egy magas rangú ukrán illetékes, akit a HVG idéz, úgy fogalmazott, Trump kedveli Putyint, és Oroszország kedvezőbb feltételeket érhet el, ha a megállapodás januárig létrejön.",
-        "A Telex a héten Kínában tartott háromoldalú találkozóról is ír, amelyen Trump, Putyin és Hszi Csin-ping vett részt. A szerkesztőség szerint ezen Putyin nyert a legtöbbet, mert egyenrangú félként jelenhetett meg. Ez azonban a lap saját értékelése, nem a forrásoké. Donald Tusk lengyel miniszterelnök a Trump-féle baráti megszólításra ironikusan reagált, a svéd Ulf Kristersson pedig a szabályokon alapuló világrend megőrzése mellett foglalt állást.",
-        "Zelenszkij a héten bejelentette, hogy Európa is részt vesz majd az Oroszországgal folytatott béketárgyalásokon, a HVG pedig Pavlo Klimkin volt ukrán külügyminiszter nyilatkozatát is közli. Klimkin szerint a közeli békekötés nem valószínű, egy részleges tűzszünetben viszont bízik, és úgy véli, az új budapesti kormány alatt javulni fog a magyar–ukrán viszony. Ez utóbbi állítás csak az ő véleménye, a forrásokból nem derül ki, mire alapozza."
-      ],
-      "cav": "A békemegállapodásról szóló információk névtelen forrásoktól származnak, és a magyar cikkek a Financial Times beszámolóját másodkézből közlik. A Telex Putyin kínai szereplését értékelő megállapítása a szerkesztőség saját véleménye, nem tény, a HVG-s Klimkin-idézetek pedig a volt külügyminiszter személyes vélekedését tükrözik.",
-      "op": "Ha egy béketárgyalás határideje a belpolitikai naptárhoz igazodik, az nem a háborút szenvedő emberek érdekét szolgálja. Ukrajna és a lakosság sorsáról nem választási ciklusok szerint kellene dönteni. Azt kellene tudnunk, ki vállalja majd a költségeket, ha a megállapodás engedményeket követel.",
-      "src": [
-        [
-          "Telex",
-          "https://telex.hu/kulfold/2026/11/20/financial-times-trump-beke-ukrajna-januar"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/vilag/20261120_donald-trump-bekemegallapodas-oroszorszag-ukrajna"
-        ]
-      ],
-      "img": "https://assets.telex.hu/images/20261120/1795208767-temp-0nelupek5k8jbnchlng_cimlap-normal.jpg",
-      "imgs": "Telex",
-      "imgl": "https://telex.hu/kulfold/2026/11/20/financial-times-trump-beke-ukrajna-januar",
-      "cred": "Kép: Telex – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-f78d29fce740f5d89b",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T20:41:00+00:00",
-      "t": "Póser Zoltán távozhat az N7 éléről, utódjaként Baráth István vezérőrnagy jöhet szóba",
-      "s": "Értesülések szerint Póser Zoltán elhagyja az N7 Nemzeti Védelmi Ipari Innovációs Zrt. vezetését, utódjaként Baráth István vezérőrnagy jöhet szóba. A kinevezéshez a miniszterelnök egyelőre nem adta meg a jóváhagyását.",
-      "p": [
-        "A Telex értesülése szerint Póser Zoltán hamarosan távozik az állami védelmi csoport élén álló cég vezetéséből. Az Index a hírt azzal egészítette ki, hogy a cég új vezetője Baráth István vezérőrnagy lehet.",
-        "Póser 2025 áprilisában került a cég élére, abban az időszakban, amikor az N7 a 4iG Nyrt.-vel nagy horderejű együttműködést kötött, és számos állami védelmi ipari tulajdonrész is magáncégi kézbe került. A védelmi szakma szerint Póser nem a területen szerzett szakmai tapasztalatával, inkább politikai támogatásával lett vezető.",
-        "Nyitott kérdés, hogy az N7 a Kapitány István vezette Gazdasági és Energetikai Minisztériumnál marad, vagy a Honvédelmi Minisztériumhoz kerül. A gazdasági tárca az ügyben nem nyilatkozott.",
-        "Baráth István a Magyar Honvédség logisztikai és hadkiegészítési területének tábornoka. Katonai pályáját 1987-ben kezdte Lentiben, törzstisztként szolgált, és kétszer teljesített szolgálatot Irakban. 2013 és 2019 között az MH Logisztikai Központot vezette, 2020-ig pedig a Hadkiegészítő, Felkészítő és Kiképző Parancsnokságot.",
-        "2022 januárja óta az MH Tartalékképző és Támogató Parancsnokság parancsnoka. A Telex értesülése szerint a miniszterelnök még nem hagyta jóvá a kinevezését, így a személyi döntés nem tekinthető lezártnak."
-      ],
-      "cav": "A távozásról szóló információ a Telex értesülésén alapul, az utódlásról szóló hír pedig az Index összefoglalójából származik, így mindkettő második kézből való. A források nem mondják meg, mikor születhet döntés, és hivatalos megerősítés sincs.",
-      "op": "Állami védelmi cég vezetését értesülések alapján cserélgetni nem alkalmas arra, hogy a közvélemény megbízzon a döntésekben. Ha politikai bizalmi emberek kerülnek a közpénzből működő cégek élére, a kinevezések indoklását is nyilvánosan meg kell ismerni. Mit tud a kormány felmutatni a szakmai alkalmasságról?",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/gazdasag/2026/11/20/magyar-honvedseg-n7-defence-holding-barath-istvan-poser-zoltan/"
-        ]
-      ],
-      "img": "https://kep.index.hu/1/0/6526/65268/652681/65268129_4817697_e410771d31b1fb6f5de8744402ab3be4_wm.jpg",
-      "imgs": "Index",
-      "imgl": "https://index.hu/gazdasag/2026/11/20/magyar-honvedseg-n7-defence-holding-barath-istvan-poser-zoltan/",
-      "cred": "Kép: Index – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-256271be685f8d63e2",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T19:39:18+00:00",
-      "t": "Távozhat Póser Zoltán, az állami védelmi N7 Holding vezetője",
-      "s": "A Telex értesülése szerint a kormány hamarosan bejelenti, hogy Póser Zoltán távozik az N7 Nemzeti Védelmi Ipari Innovációs Zrt. éléről. Utódjáról még nincs végleges döntés.",
-      "p": [
-        "A HVG a Telex értesülésére hivatkozva arról számolt be, hogy az állami védelmi csoport, az N7 vezetője távozik. A lap forrásai szerint az áprilisi választás után az N7-nél már kezdettől biztosnak tartották a változást.",
-        "Póser Zoltán 2025. április 17-én vette át a cég irányítását. Az értesülés szerint nem szakmai, inkább politikai bizalmi emberként került a posztra.",
-        "Az utódjáról még nincs biztos információ. A Telex szerint egy katonai logisztikai szakember neve merült fel, kinevezése azonban nem biztos, mert Magyar Péter miniszterelnök még nem adta rá a jóváhagyását.",
-        "A társaság felügyeleti helyzete is nyitott. Állami cégként a Kapitány István vezette Gazdasági és Energetikai Minisztériumhoz tartozik, miközben a lap szerint tevékenysége alapján a Ruszin-Szendi Romulusz vezette Honvédelmi Minisztérium alá is indokolt lenne helyezni. A döntést a források szerint végül a miniszterelnök hozhatja meg.",
-        "A gazdasági tárca nem válaszolt a lap kérdéseire. Az N7 korábban egy széles körű megállapodást kötött a 4iG Nyrt.-vel, amelynek révén több állami védelmi ipari cég és részesedés került magáncég irányítása alá. A HVG szerint a befektetők ezt nem díjazták, a Jászai Gellért cége vezette vállalat részvénye kedden tovább esett a tőzsdén.",
-        "Az információk egyelőre nem hivatalos forrásokra épülnek, a távozás bejelentése még várat magára."
-      ],
-      "cav": "A távozásról szóló hírt a Telex értesülése alapján közvetíti a HVG, hivatalos megerősítés még nincs. A cég felügyeletének kérdésében a források szerint a döntés a miniszterelnöké lesz, a minisztériumok álláspontjáról pedig nincs közlés.",
-      "op": "Egy állami védelmi cég vezetését nem lehet politikai bizalmi alapon, átlátható pályázat nélkül cserélgetni. Ha az N7 működése közpénzből és kiterjedt magáncég-megállapodásokon nyugszik, a nyilvánosságnak tudnia kell, ki felel, és kinek a felügyelete alatt áll a cég.",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/gazdasag/20261120_ujabb-allami-vezeto-levaltasa-tisza-kormany-n7-holding-zrt"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/gazdasag/2026/11/20/ner-tisza-honvedelem-magyar-peter-n7-holding"
-        ],
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/uzlet/20261120/ujabb-fontos-embert-valt-le-a-kormany-tavozhat-a-kulcsfontossagu-vallalat-vezere-878136"
-        ]
-      ],
-      "img": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/50f12d99-77d6-4f25-a857-2c6022caf565.jpg",
-      "imgs": "HVG",
-      "imgl": "https://hvg.hu/gazdasag/20261120_ujabb-allami-vezeto-levaltasa-tisza-kormany-n7-holding-zrt",
-      "cred": "Kép: HVG – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-273bd5ba6c6b566c34",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T17:53:20+00:00",
-      "t": "Szombatra halasztották a közmédia vezérigazgatói döntését, a két élen álló jelölt között alig egy százalék a különbség",
-      "s": "A Független Közmédia Testület pénteken nem tudott győztest hirdetni a közmédia új vezérigazgatói pályázatán. Szombaton ismét meghallgatják a két legerősebb jelöltet, Kert Attilát és Szabó Stein Imrét.",
-      "p": [
-        "Bayer Judit, a Független Közmédia Testület (FKT) elnöke pénteken este jelentette be, hogy az első fordulóban nem tudtak döntést hozni. Az egyik beszámoló szerint a döntést a vártnál is szorosabb eredmény tette lehetetlenné, ezért a törvény adta lehetőséggel élve a testület újra meghallgatja a két legjobb pályázót. A HVG szerint a két első jelölt között alig 1 százalék volt a különbség, a harmadik pedig nem sokkal maradt le mögöttük.",
-        "A pályázatra eredetileg 27 anyag érkezett. A testület formai és tartalmi hiányosságokra hivatkozva 13-at érvénytelenített, így 14 jelöltet hallgattak meg csütörtökön és pénteken. A meghallgatások a törvény szerint nyilvánosak voltak, és az interneten is követhetők voltak. Az egyik beszámoló szerint ez a módszer a testület tagjaira is szokatlan nyomást helyezett, mert a nyilvánosság a pályázat szövege helyett a személyes szereplés alapján ítélte meg a jelölteket.",
-        "Az eljárás körül vita is kialakult. Dávid-Joó Zsanett, aki korábban az M1 Híradónál dolgozott, a meghallgatás előtt visszalépett a jelöltségtől, és azt állította, hogy előbb felfüggesztették, majd a pályázata benyújtása után elbocsátásáról értesítették. A közmédia szerint ilyen összefüggés nincs, bár a csoportos létszámleépítés valóban érinti. Közlésük szerint az érintettet november 9-én tájékoztatták, vagyis a november 12-i jelentkezési határidő előtt. Ez az állítás az eddigi információk alapján nem ellenőrizhető.",
-        "A jelöltek közül Kert Attila jelenleg az Euronews magyarországi irodáját vezeti, korábban az MTV hírigazgatója volt, és 2010-ben bocsátották el a közmédiából. Nyilvános meghallgatásán mintegy egynegyedes létszámcsökkentést vállalt, és új közszolgálati hírportált, valamint streamingplatformot ígért. Szabó Stein Imre a kilencvenes években a Magyar Rádióban és az MTV-ben dolgozott, később az RTL kommunikációs igazgatója volt. Ő azt mondta, hogy a közmédia az elmúlt 16 évben „mélyrepülésben” volt, és a jövő évi, nagyságrendileg 80 milliárdos keretet elégtelennek tartja, ezért plusz bevételeket szeretne bevonzani.",
-        "A vezérigazgatói kinevezés határozatlan idejű lenne, az alapfizetés bruttó havi 2,9 millió forint. A közszolgálati média költségvetését az Országgyűlés 61,3 milliárd forinttal, több mint 43 százalékkal csökkentette, ami a HVG és az egyik másik beszámoló szerint is a létszámleépítést és a drága sportközvetítési jogok sorsát teszi kérdéssé. A pontozás 150 pontos volt: 90 pont járt az írásos koncepcióra, 60 pont a szóbeli meghallgatásra.",
-        "Szombaton délután a két jelöltnek újabb meghallgatáson kell megmutatnia, miért ő a jobb választás. A közmédia új vezetőjének kiválasztása közpénzből működő intézményt érint, ezért az eredményhirdetésnek érdemi indoklással kell járnia."
-      ],
-      "cav": "A források eltérően adják meg a szombati meghallgatás időpontját: az egyik beszámoló délután 2 és 4 között, a HVG 14 órától említi, és a HVG szerint még aznap eredményt is hirdetnek. A Dávid-Joó Zsanett-ügyben csak a két fél állítása szerepel, függetlenül ellenőrzött tények nélkül. A Közszolgálati Tanács összetételéről szóló bírálat egy beszámoló saját értékelése, nem ellenőrzött tény.",
-      "op": "A közmédia vezetőjének kiválasztása nem technikai ügy: egy közpénzből fenntartott intézményről van szó, amelyet most jelentős megszorítás terhel. Az átláthatóság ezért a legfontosabb garancia, és a szoros verseny után az FKT-nak érdemi indoklással kell bizonyítania, hogy a döntés nem a hangulaton múlt.",
-      "src": [
-        [
-          "444",
-          "https://444.hu/2026/11/20/kert-attila-vagy-szabo-stein-imre-lesz-a-kozmedia-kovetkezo-vezerigazgatoja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261120_nincs-meg-uj-vezetoje-a-kozmedianak-tul-szoros-a-verseny-szabo-stein-imre-es-kert-attila-kozott"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/21/mrtv-vezerigazgato-fuggetlen-kozmedia-testulet-kert-attila-szabo-stein-imre-meghallgatas/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261121_kert-attila-vagy-szabo-stein-imre-folytatodnak-a-meghallgatasok-a-kozmedia-vezerigazgatoi-posztjara-elo-kozvetites"
-        ]
-      ],
-      "img": "https://assets.4cdn.hu/kraken/8Pzz08ZpeJ1cWCHes.png",
-      "imgs": "444",
-      "imgl": "https://444.hu/2026/11/20/kert-attila-vagy-szabo-stein-imre-lesz-a-kozmedia-kovetkezo-vezerigazgatoja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "cred": "Kép: 444 – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-dae2f60e392e663752",
-      "r": "Külföld",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T20:32:33+00:00",
-      "t": "Trump megtiltaná az amerikai cégeknek a külföldi adatközpontépítést",
-      "s": "Donald Trump bejelentése szerint az amerikai vállalatoknak tilos lenne külföldön adatközpontokat építeniük. A részletekről azonban alig árult el valamit.",
-      "p": [
-        "Trump amerikai elnök azt közölte, hogy megtiltja a hazai vállalatoknak, hogy külföldön adatközpontokat hozzanak létre. A BBC beszámolója szerint aki mégis ilyen beruházásba fog, „óriási adóval” számolhat.",
-        "Az elnök az ország megtartásának fontosságát hangsúlyozta, és azzal indokolta a lépést, hogy Kína nem előzheti meg az Egyesült Államokat a technológiai fejlesztésekben. Állítása szerint a kabinet többi tagja is most értesült a tervről.",
-        "A beszámoló szerint a Meta és a Google már kötött megállapodásokat külföldi adatközpontok építéséről. Az is kérdéses, hogyan lehetne a tilalmat érvényesíteni, ha bevezetnék.",
-        "Háttérként a Pew Research Centre adatai szolgálnak: áprilisban nagyjából 3000 adatközpont működött az Egyesült Államokban, további mintegy 1500 pedig engedélyezési vagy építési szakaszban volt. Ezeket gyakran vidéki térségekben építik, a zajszennyezéssel és az energiafogyasztással kapcsolatos aggodalmak pedig a november 3-i választásokon is szerepet kaptak."
-      ],
-      "cav": "A bejelentés egyelőre csak szóban hangzott el, részletes szabályozás nem ismert. Az információ másodkézből származik, egy összefoglaló alapján, a külföldi megállapodásokra vonatkozó adatok pedig nem tartalmaznak megerősített dátumokat.",
-      "op": "Ha egy tilalom részletei nincsenek kidolgozva, az a gazdaságban bizonytalanságot szül, nem stabil szabályt. A nagy technológiai cégek felé mondott szigorú szavak csak akkor érnek valamit, ha a kormányzat megmutatja, hogyan és kivel szemben akarja érvényesíteni. Addig a bejelentés inkább politikai üzenet, mint jogi döntés.",
-      "src": [
-        [
-          "444",
-          "https://444.hu/2026/11/20/trump-megtiltja-az-amerikai-cegeknek-hogy-kulfoldon-epitsenek-adatkozpontokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/gazdasag/2026/11/20/trump-adatkozpontok-amerikai-cegek-kulfold-tiltas"
-        ]
-      ],
-      "img": "https://assets.4cdn.hu/kraken/8PRZD5EZUQzCtkbAs.jpeg",
-      "imgs": "444",
-      "imgl": "https://444.hu/2026/11/20/trump-megtiltja-az-amerikai-cegeknek-hogy-kulfoldon-epitsenek-adatkozpontokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-      "cred": "Kép: 444 – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-8e66dd717d69b7fafa",
-      "r": "Gazdaság",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T20:16:00+00:00",
-      "t": "Januártól tízszeresére nő a lakossági áram rendszerhasználati alapdíja, a növekményt az állam fizeti",
-      "s": "A Gazdasági és Energetikai Minisztérium szerint a háztartások januártól magasabb rendszerhasználati alapdíjat látnak majd, de a növekményt a költségvetés vállalja át. A minisztérium a Telexnek írásban részletezte a változásokat.",
-      "p": [
-        "A kormány csütörtökön jelentette be a rendszerhasználati díjak átalakítását, amelynek elsődleges célja a kormány szerint a magyar vállalkozások versenyképességének javítása. A tervezett változásokat a Gazdasági és Energetikai Minisztérium most a Telexnek küldött írásos válaszában részletezte.",
-        "Eszerint a lakossági felhasználók áram rendszerhasználati alapdíja január elsejétől tízszeresére nő. A növekményt azonban a felhasználók helyett az állam fizeti meg.",
-        "A januári számlákon így a korábbinál lényegesen magasabb díj szerepel majd, ugyanakkor a minisztérium bevezet egy 90 százalékos kompenzációt. Ez a számlán is megjelenik, így a háztartások követni tudják a változást. A minisztérium állítása szerint a családok pénztárcáján mindez nem jelenik meg érezhető terhelésként.",
-        "A GEM szerint a módosítás lényege, hogy megszűnik az a gyakorlat, amikor az indokolatlanul alacsony alapdíjat forgalomarányos díjakkal ellensúlyozták. Ezzel a minisztérium szerint a háztartások a tényleges költségeket ismerve tudatosabban dönthetnek fogyasztásukról és energetikai beruházásaikról.",
-        "A kormány tájékoztatása szerint a változásnak gyakorlati hatása csak a vállalatokra lesz, mivel a nagyfogyasztók alapdíja megfeleződik. A forrásokból nem derül ki, hogy a költségvetésnek mekkora összegbe kerül a díjak átvállalása, illetve hogy a kompenzáció meddig marad érvényben."
-      ],
-      "cav": "A rendelkezésre álló anyagokból nem derül ki, mekkora összegbe kerül a költségvetésnek az átvállalás, és mennyi ideig marad érvényben a 90 százalékos kompenzáció. A közlés ellentmondásosnak tűnik: az alapdíj-növekményt a minisztérium „teljes egészében” átvállalt tételként írja le, miközben a kompenzáció csak 90 százalékos. Az indoklás a minisztérium saját közlése, független forrás nem erősíti meg.",
-      "op": "Ha a háztartásoknak az alapdíj-emelést közpénzből kompenzálják, a számlát valakinek mindenképpen meg kell fizetnie, és ez a költségvetés. A kérdés az, hogy ezek a költségek nyilvánosan láthatók lesznek-e, vagy csak a kedvező számlakép marad meg a polgárok előtt. Addig a kompenzáció nem jelent átláthatóságot.",
-      "src": [
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/gazdasag/20261120/tisztazta-a-miniszterium-tizszeresere-no-a-haztartasok-rendszerhasznalati-dija-de-jar-melle-egy-90-szazalekos-kompenzacio-878148"
-        ]
-      ],
-      "img": "https://pcdn.hu/articles/images-lg/m/o/s/mostantol-tobb-millioan-fizethetik-a-villanyszamlat-a-dijneten-295925.jpg",
-      "imgs": "Portfolio",
-      "imgl": "https://www.portfolio.hu/gazdasag/20261120/tisztazta-a-miniszterium-tizszeresere-no-a-haztartasok-rendszerhasznalati-dija-de-jar-melle-egy-90-szazalekos-kompenzacio-878148",
-      "cred": "Kép: Portfolio – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-454954a92f9a289327",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T20:01:51+00:00",
-      "t": "Baló György lánya nem járult hozzá a névhasználathoz, a közmédia-jelölt átnevezési tervet vázolt",
-      "s": "Kert Attila, a közmédia vezérigazgatói posztjának egyik esélyese, a gyártóbázist Baló Györgyről nevezné el. Baló Vera közleménye szerint a pályázók egyike sem kérte a család hozzájárulását a névhasználathoz.",
-      "p": [
-        "Kert Attila, az Euronews magyarországi irodavezetője a Független Közmédia Testület előtti csütörtöki meghallgatásán tíz pontban vázolta, mit tenne, ha megválasztanák. Az egyik elképzelése szerint a közmédia gyártóbázisát a 2019-ben elhunyt Baló Györgyről neveznék el. A Blikk és az Index is erről számolt be.",
-        "Baló György közel négy évtizedet töltött a közmédiánál, dolgozott szerkesztőként, műsorvezetőként, főszerkesztőként és csatornaigazgatóként. Több népszerű közéleti és rádiós műsor házigazdája volt, köztük a Napzárta, az A Hét és az Az Este. Az Index szerint Pulitzer- és Prima Primissima-díjas újságíró volt, az RTL Klub pedig 2020-ban a tiszteletére nevezte el hírstúdióját.",
-        "Baló Vera a 24.hu-nak eljuttatott közleményében azt írta, hogy a vezérigazgatói pályázók közül senki sem kérte ki a családtól a névhasználat engedélyét. Szerinte a közmédia jelenlegi állapota kétségessé teszi, hogy az újjáalakuló intézmény méltó-e édesapja emlékének ápolására. A család ugyanakkor fontosnak tartja az emlékezést, és szívesen egyeztetne a későbbi emlékállításról a megválasztott vezetővel.",
-        "Kert Attila az Indexnek azt mondta, hogy a gyártóbázis átnevezése egyelőre csak szimbolikus terv. Hozzátette, hogy megválasztása esetén a családdal egyeztetne, és kikérné a hozzátartozók hozzájárulását is. A családi közlemény Kert nevét nem említette, a két lap tehát a kapcsolatot a jelölt reakciója alapján értelmezi.",
-        "A testület csütörtökön és pénteken hallgatta meg a jelölteket. A két legesélyesebb pályázó, Kert Attila és Szabó Stein Imre kommunikációs szakember szombaton ismét összemérik terveiket, hogy a testület kiválaszthassa az új vezérigazgatót. A források szerint a névadás kérdése is előkerülhet a vitában, a részleteiről azonban nem írnak."
-      ],
-      "cav": "A család álláspontja Baló Vera közleményén alapul, amelyet a 24.hu juttatott el, így nem közvetlen nyilatkozat. A forrásokból nem derül ki, hogy a névhasználathoz jogszabály szerint kell-e hozzájárulás, vagy ez csupán illemkérdés. A szombati meghallgatás eredménye és a testület döntése még nem ismert.",
-      "op": "Egy közintézmény névadása nem lehet utólagos gondolat: aki a vezérigazgatói székért pályázik, a családdal előbb tisztázza a dolgot, nem a megválasztás után. A testületnek is ez lehet a mérce: mennyire komolyan veszik a jelöltek a tiszteletet és a konzultációt. Vajon a szombati vitában szóba kerül-e, hogyan döntenének egy ilyen vitás ügyben?„]",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/aktualis/belfold/kert-attila-balo-gyorgy-kozmedia-gyartobazis-csalad-reakcio/wewptz6"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/11/20/kert-attila-kozmedia-balo-gyorgy-balo-vera/"
-        ]
-      ],
-      "img": "https://kep.index.hu/1/0/7263/72633/726330/72633035_5351357_8692d37ab26ff164aa0160e4728947d2_wm.jpg",
-      "imgs": "Index",
-      "imgl": "https://index.hu/belfold/2026/11/20/kert-attila-kozmedia-balo-gyorgy-balo-vera/",
-      "cred": "Kép: Index – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-b7b83d7966855c2e8b",
-      "r": "Közélet",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T19:50:30+00:00",
-      "t": "Csalók a Heim Pál gyermekkórház nevével kérnek pénzt telefonon",
-      "s": "A Heim Pál Országos Gyermekgyógyászati Intézet figyelmeztetett, hogy ismeretlen csalók a kórház nevét használva karácsonyi adománygyűjtésre hivatkozva próbálnak telefonon pénzt kicsalni. Az intézmény szerint már érkezett lakossági megkeresés is a gyanús hívás ügyében.",
-      "p": [
-        "A kórház közleménye szerint nem folytat telefonos adománygyűjtést, és senkit nem kér arra, hogy telefonon utaljon pénzt, vagy megadja bankkártya-adatait és egyéb pénzügyi információit. Az intézmény a Blikk megkeresésére erősítette meg ezt.",
-        "A lakosságot arra kérik, hogy az ünnepek közeledtével fokozottan figyeljenek. Telefonos megkeresés alapján ne utaljanak pénzt, ne adjanak meg banki vagy személyes adatot, és ne fizessenek be készpénzt.",
-        "Aki valóban támogatni szeretné a kórházban gyógyuló gyermekeket vagy a karácsonyi programokat, az csak a kórház hivatalos honlapján, az „Adományozás” menüpontban megadott alapítványi bankszámlákra utaljon.",
-        "Aki hasonló gyanús hívást kap, jegyezze fel a hívó telefonszámát és a hívás részleteit, majd azonnal értesítse a rendőrséget."
-      ],
-      "cav": "A forrás csak a kórház közleményét idézi, a csalási kísérletek számáról, az érintettek köréről és az elvesztett összegekről nincs adat. Arról sem szól a cikk, hogy a rendőrség indított-e eljárást.",
-      "op": "A betegek nevében pénzt kérő csalás a legrosszabb fajta visszaélés, mert a jószándékot használja fel. Az intézménynek és a hatóságoknak nemcsak figyelmeztetniük kell, hanem tájékoztatniuk is arról, mit tesznek az ügyben.",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/aktualis/belfold/heim-pal-gyermekkorhaz-nevevel-elnek-vissza-a-csalok-telefonon/kml98v2"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/belfold/2026/11/20/csalok-heim-pal-gyermekkorhaz-penzgyujtes/"
-        ],
-        [
-          "444",
-          "https://444.hu/2026/11/20/csalok-gyujtenek-penzt-telefonon-a-heim-pal-gyermekkorhaz-neveben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/belfold/2026/11/21/csalok-gyujtenek-penzt-telefonon-a-heim-pal-gyermekkorhaz-neveben"
-        ]
-      ],
-      "img": "https://s.24.hu/app/uploads/2026/11/central-0521411641-e1795206040328-1024x577.jpg",
-      "imgs": "24.hu",
-      "imgl": "https://24.hu/belfold/2026/11/20/csalok-heim-pal-gyermekkorhaz-penzgyujtes/",
-      "cred": "Kép: 24.hu – eredeti cikk",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-a14cdc0d8cd06ddac1",
-      "r": "Külföld",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 20.",
-      "published_at": "2026-11-20T19:39:00+00:00",
-      "t": "A Financial Times szerint Washington 2027 eleji határidőt tűzött ki az orosz–ukrán békére",
-      "s": "Az amerikai kormányzat állítólag januári határidőt kért az európai és ukrán tisztviselőktől az orosz–ukrán béke megkötésére. A Financial Times névtelen forrásai szerint Kijevben egyre nagyobb a félelem, hogy kedvezőtlen megállapodásba kényszerítik Volodimir Zelenszkijt.",
-      "p": [
-        "A brit lap értesülése szerint a Trump-adminisztráció azt jelezte az európai és ukrán tisztviselőknek, hogy 2027 január elejéig szeretné tető alá hozni az orosz–ukrán békemegállapodást. A lap forrásai névtelenek, a tervekről szóló információk tehát nem ellenőrizhetők a cikk alapján.",
-        "Egy európai tisztviselő szerint az amerikaiak keményen nyomulnak, és aggodalomra ad okot, hogy a megállapodás közelébe kerüléshez rengeteg ukrán engedményre volna szükség. A kijelentés Jared Kushnerrel és Steve Witkoffal, Donald Trump küldötteivel folytatott találkozó után hangzott el.",
-        "Kijevben a lap szerint az a félelem erősödött, hogy Zelenszkijt Moszkva számára kedvező egyezségbe kényszeríthetik, még mielőtt a demokraták átvennék az irányítást a Kongresszusban. Egy magas rangú ukrán tisztviselő úgy látja, Oroszország jobb feltételekhez juthat, ha a megállapodás január előtt születik meg.",
-        "Ukrajnában egyes vélemények szerint Washington tudatosan gyengíti Kijev pozícióit. Ezt a lap a Patriot-elfogórakéták szállításainak késlésére és a SpaceX által biztosított katonai műholdas rendszer, a Starshield sebességének nemrég bevezetett korlátozására utaló jelekkel magyarázza, de ezek értelmezése nem igazolt tény.",
-        "Az orosz álláspontról a cikk szerint Putyin a sencseni csúcstalálkozó után azt mondta, Ukrajnának és nyugati szövetségeseinek el kell fogadniuk a valóság elismerését. Moszkva követelései között szerepel a donbászi területek átadása, az ukrán hadsereg létszámának korlátozása és Ukrajna NATO-csatlakozásának végleges tiltása, valamint a NATO keleti szárnyáról történő csapatkivonás. Washington hivatalosan nem követelt konkrét engedményeket Kijevtől. A Kreml-közeli forrásai szerint Oroszországnak nem sürgős a gyors megegyezés, és egy újabb légi hadjárattal erősítheti tárgyalási helyzetét.",
-        "Az európai országok hivatalos szerepet kérnek a tárgyalásokban, a tágabb biztonsági kérdések megvitatását azonban az azonnali tűzszünethez kötnék. Washington a jövő hónapra, a miami G20-csúcsra tette a folytatás lehetőségét, Putyint is meghívva, egy francia tisztviselő viszont kizárta ezt, mert Ukrajna nem kapott meghívót. Kushner Berlinben arról beszélt, hogy sikerült elfogadtatni az oroszokkal, Ukrajna a nyugati országoktól az Észak-atlanti szerződés 5. cikkéhez hasonló kollektív védelmi garanciákat kapjon. Szergej Rjabkov orosz külügyminiszter-helyettes az Interfax szerint elutasította ezt, és csak arra volt hajlandó, hogy garanciákról akkor lehet szó, ha Kijev véglegesen lemond a NATO-csatlakozásról."
-      ],
-      "cav": "A tudósítás névtelen forrásokra épül, a határidőről szóló értesülés és a Kijevben tapasztalt félelmek másodkézből származnak. Az amerikai késlekedésre utaló jeleket a cikk sem igazolja, és az orosz és amerikai álláspontok közötti különbségekről szóló információk is részlegesek.",
-      "op": "Egy háború békéjét nem naptári határidőkhöz kellene kötni, hanem ahhoz, hogy a megállapodás a helyszínen élő emberek biztonságát szolgálja. Ha Washington valóban sürgeti a megegyezést, nyilvánosan meg kell mondania, milyen engedményeket kér és kitől, különben a döntés a zárt ajtók mögött születik meg.„]",
-      "src": [
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/global/20261120/az-amerikaiak-sietnek-putyin-nem-kiderult-milyen-hataridovel-teremtene-beket-donald-trump-878138"
-        ]
-      ],
-      "img": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-katonak-donyeck-662543.jpg",
-      "imgs": "Portfolio",
-      "imgl": "https://www.portfolio.hu/global/20261120/az-amerikaiak-sietnek-putyin-nem-kiderult-milyen-hataridovel-teremtene-beket-donald-trump-878138",
-      "cred": "Kép: Portfolio – eredeti cikk",
-      "ai_edited": true
-    },
-    {
       "id": "rss-75b571435e8b685145",
       "r": "Sport",
       "c": "Hírpult",
@@ -12985,38 +12660,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-4b4a9107a9bc41717a",
-      "r": "Megyei",
-      "m": "Fejér",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "nov. 29.",
-      "published_at": "2026-11-29T14:04:55+00:00",
-      "t": "Szoboszlai rekordot döntött, de az Evertonnal csak 1-1 lett a Liverpool",
-      "s": "Szoboszlai Dominik góljával vezetést szerzett a Liverpool az Everton elleni városi rangadón, de a hazaiak még az első félidőben egyenlítettek. A mérkőzés végül döntetlenül zárult.",
-      "p": [
-        "A forrás szerint a Liverpool magyar középpályása már az ötödik percben betalált az Evertonnak az otthonában rendezett mérkőzésen. Florian Wirtz passzából kapásból, mintegy 16 méterről lőtt a jobb alsó sarokba.",
-        "A találat Szoboszlai Premier League-pályafutásának 18. gólja volt, amellyel a közlés szerint egyedüli magyar csúcstartó lett az angol élvonalban. Az eddigi rekordot Gera Zoltán tartotta 17 góllal, akit Szoboszlai egy héttel korábban utolért. A 26 éves játékos az idényben már harmadszor volt eredményes bajnoki mérkőzésen.",
-        "A vendégek vezetése a 25. percben megszűnt. Jack Grealish jobb oldali szabadrúgását Jeremie Frimpong próbálta menteni, de a holland védő a saját kapujába juttatta a labdát.",
-        "A Liverpool az egyenlítés után is támadott, Alexander Isak közelről is elhibázott egy nagy helyzetet. A csapat 63 százalékos labdabirtoklás mellett 19 kapura lövést adott le, mégsem szerzett újabb gólt, így az 1-1-es végeredménnyel két pontot hagyott el a városi riválisa ellen.",
-        "Szoboszlai számára a mérkőzés személyes sikert hozott, csapata számára viszont csalódást. A lefújás után a Liverpool a döntetlen miatt a bajnoki pontversenyben kieső helyzetbe került, ami a forrás szerint a küzdelem egyik fontos állomása lehet."
-      ],
-      "cav": "A történet egyetlen forrásra, a feol.hu beszámolójára épül, a rekordra vonatkozó állítások sem más forrásból ellenőrzöttek. A pontversenyben elfoglalt helyzetről a forrás nem ad egyértelmű adatot, ezért azt nem tekintjük megerősítettnek.",
-      "op": "A sportteljesítmény nem vitatható, de egy csapat mérlegét nem egyetlen gól határozza meg. A 63 százalékos birtoklás és a 19 lövés azt mutatja, hogy a Liverpool helyzeteket teremtett, a befejezés viszont elmaradt. Az ilyen kihagyások a mérkőzés végén mindig többet nyomnak, mint egy szép találat.",
-      "src": [
-        [
-          "feol.hu",
-          "https://www.feol.hu/helyi-sport/2026/11/szoboszlai-dominik-everton-liverpool-gol-gera-zoltan-rekord"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
       "id": "rss-da2835a5f92981524c",
       "r": "Megyei",
       "m": "Baranya",
@@ -13329,6 +12972,10 @@
         [
           "Nemzeti Sport",
           "https://nemzetisport.hu/angol-labdarugas/2026/11/premier-league-everton-liverpool-4"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/helyi-sport/2026/11/szoboszlai-dominik-everton-liverpool-gol-gera-zoltan-rekord"
         ]
       ],
       "img": "",
@@ -14563,6 +14210,14 @@
         [
           "24.hu",
           "https://24.hu/belfold/2026/11/30/nagy-ervin-allamtitkar-tamogatas-lemondas/"
+        ],
+        [
+          "Index",
+          "https://index.hu/velemeny/2026/12/01/nagy-ervin-kultura-allamtitkar-magyar-peter/"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/parlament-csata-magyar-peter-megvedte-nagy-ervin-jon-a-fidesz"
         ]
       ],
       "img": "",
@@ -14640,6 +14295,563 @@
         [
           "Index",
           "https://index.hu/belfold/2026/11/30/vitezy-david-mav-testkamera-jegyvizsgalok/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-e59852d6279711db43",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T07:41:00+00:00",
+      "t": "Visszaadta az ajándékba kapott karórát Szűcs Gábor, miután bejelentést tettek ellene",
+      "s": "A fideszes Szűcs Gábor szerint már visszaadta az ajándékba kapott, Orbán Viktor rajzaival díszített karórát. A TISZA országgyűlési képviselője, Tóth Norbert ettől függetlenül hivatalos bejelentést tett, és az ügy a Mentelmi Bizottság elé került.",
+      "p": [
+        "Tóth Norbert, a TISZA szombathelyi országgyűlési képviselője hivatalos bejelentést tett Szűcs Gábor fideszes képviselő ellen. Az ugytudjuk.hu beszámolója szerint egy novemberben készült videón látható, hogy Szűcs egy sorszámozott órát fogad el ajándékként. A lap a TISZA-frakció szerkesztőségüknek küldött közleményére hivatkozva 230–250 ezer forint közötti értéket említ.",
+        "Tóth szerint az Országgyűlésről szóló törvény 87. §-a tiltja a nagy értékű ajándékok elfogadását. A kivétel az udvariassági szokásoknak megfelelő, a képviselői tiszteletdíj 5 százalékát meg nem haladó ajándék, ami jelenleg körülbelül 65 ezer forint. Tóth álláspontja szerint a videón látható óra értéke ennél jelentősen magasabb.",
+        "Tóth a bejelentést a házelnöknek, Forsthoffer Ágnesnek adta át a parlamenti ülés előtt, és kérte, hogy azt juttassák el a Mentelmi Bizottság elnökéhez. Felszólalásában a mentelmi jog felfüggesztését is kezdeményezte.",
+        "Szűcs Gábor kedd reggel videóban reagált az ügyre. A Telex beszámolója szerint azt mondta, az órát kedves ajándéknak tartotta, de nem bontotta ki. Állítása szerint a bejelentés után visszaadta az ajándékozónak, a visszamenőleges hatályú szerződést pedig elküldte a Mentelmi Bizottságnak.",
+        "A Telex szerint az óra Nemzet Óra néven jelenleg 229 ezer forintért vásárolható meg. Ez az ár nem egyezik meg pontosan az ugytudjuk.hu által említett 230–250 ezres sávval, a két beszámoló tehát eltérően közelíti meg az ajándék értékét.",
+        "Tóth azt is felhozta, hogy Szűcs az előző kormány idején egyszerre öt helyről vett fel fizetést, ami szerinte 60 millió forint megtakarítást eredményezett. Ezt a parlamentben állította; a rendelkezésre álló beszámolók nem hivatkoznak olyan dokumentumra vagy vizsgálatra, amely ezt igazolná.",
+        "A Magyar Hang összefoglalója szerint Szűcs visszaadta az órát, és a bejelentést egy tiszás képviselő tette. Az ügy kimenetele azonban a Mentelmi Bizottság eljárásától függ, amelyről a források még nem számolnak be."
+      ],
+      "cav": "Az állítások nagy része a TISZA-frakció közleményéből és Tóth Norbert parlamenti felszólalásából származik, az ajándék értékére vonatkozó adatok pedig eltérnek a forrásokban. A 60 millió forintos megtakarításról szóló állítás nincs igazolva, a Mentelmi Bizottság döntéséről pedig a források nem tudnak.",
+      "op": "Az ajándékelfogadási szabály nem azért létezik, hogy a visszaadás után el lehessen felejteni az ügyet. Ha egy képviselő csak a bejelentés után adja vissza az ajándékot, az nem zárja le a kérdést. A Mentelmi Bizottságnak nyilvánosan kell megmutatnia, hogy ugyanazt a mércét alkalmazza-e a fideszes képviselőre, mint bármelyik másikra.",
+      "src": [
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/visszaadta-a-fideszes-szucs-gabor-a-draga-ajandek-orat-194298"
+        ],
+        [
+          "ugytudjuk.hu",
+          "https://ugytudjuk.hu/cikk/2026-11-30_negyedmillios-orat-fogadott-el-a-fideszes-szucs-gabor-a-szombathelyi-toth-norbert-bejelentest-tett-a-mentelmi-bizottsagnak"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/01/szucs-gabor-visszaadta-az-ajandekba-kapott-draga-karorat-amely-miatt-vizsgalatot-kezdemenyeztek-ellene"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/01/toth-norbert-tisza-szucs-gabor-karora-orban-viktor-firka-visszaadas/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261201_szucs-gabor-visszaadta-az-orban-viktor-firkajaval-diszitett-orajat"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/11/30/toth-norbert-szucs-gabor-ora-ajandek-bejelentes"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-654770ae2511dc525b",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T07:37:03+00:00",
+      "t": "Molnár Áron szerint Magyar Pétert félretájékoztatják a kulturális támogatások ügyében",
+      "s": "Molnár Áron színész a miniszterelnök hétfő esti bejegyzésére válaszolva azt állítja, hogy Magyar Péter hibás képet kapott a Nagy Ervin nevéhez köthető hárommilliárd forintos kulturális támogatásról. Szerinte a kialakult zavar elkerülhető lett volna.",
+      "p": [
+        "A miniszterelnök a hétfő esti közösségi oldali bejegyzésében a Nagy Ervin által biztosított hárommilliárd forintos kulturális támogatás leállítása miatt tiltakozó színházi szervezeteket bírálta. Korábban a támogatási eljárás átláthatóságát kifogásolták, most pedig szerinte arra kell időt szánni, hogy egy áttekinthető rendszer készüljön el. Bejegyzését gúnyos záró mondattal fejezte be.",
+        "Molnár a bejegyzés alatti kommentben reagált, majd korlátozott ideig látható Instagram-történetében is kifejtette álláspontját. Szerinte a miniszterelnök rosszul értelmezi a helyzetet, és a szakmával is érdemes lenne egyeztetni arról, hogyan lehet rendezni a kialakult helyzetet úgy, hogy a kulturális területet ne a minisztérium mulasztásai sújtsák.",
+        "A színész szerint a nyilvános pályázat már október végén kiírható lett volna, ha az előkészületek időben elindulnak. Ennek elmaradása miatt jelenleg egyedi kérelmeket lehet benyújtani, amelyek csak akkor lennének átláthatók, ha a feltételeket előre közzéteszik.",
+        "Állítása szerint a szervezeteket nem az zavarja, hogy a pénzt év végén nem egy hosszabb beadási határidejű nyílt kiírás keretében osztják szét. Inkább az a gond, hogy a jogosultak körét nem térképezték fel kellően, és nem a megfelelő kérdéseket tették fel. Véleménye szerint a helyzet most is szabályosan és átláthatóan rendezhető.",
+        "Molnár kétségbe vonta a döntéshozatal menetét is. Szerinte a miniszterelnök parlamenti állítása, miszerint szakmai bizottságok hoztak döntést, még nem bizonyított tény. Ha ez igaz, a jegyzőkönyv megismerését kéri, mert úgy véli, a miniszterelnököt valaki félretájékoztatja. Felvetette azt is: ha a minisztérium munkatársai már a pályázás előtt telefonon megkeresték a szervezeteket az igényelhető összeg miatt, az egy korábban meghozott döntésre utalhat.",
+        "Molnár végül azt állítja, hogy éppen azok kerülnek nehéz helyzetbe, akiknek a támogatás segítséget jelentett volna. Saját magát nem érinti a pályázat, nem is nyújt be kérelmet, ő a szakma azon részét képviseli, amely szerinte a Fidesz politikája miatt került a szélre."
+      ],
+      "cav": "Az írás a színész állításait és a miniszterelnök érveit közvetíti, a döntéshozatal részleteit a forrás nem igazolja. A szakmai bizottságok szerepéről szóló vitát a források nem tisztázzák, a jegyzőkönyvre vonatkozó kérés sem teljesült. A Molnár által említett telefonos megkeresésekről csak a színész beszámolt.",
+      "op": "Ha egy támogatási döntés körül ennyi a bizonytalanság, a közpénz sorsa a nyilvánosságon múlik, nem a jó szándékon. A kérdés nem az, ki kit tájékoztat félre, hanem az, hogy a minisztérium közzéteszi-e a feltételeket és a döntés indoklását. Ha nem, a jogállamra hivatkozás üres szólam marad.„]",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/kultura/2026/12/01/molnar-aron-magyar-peter-kulturalis-tamogatasok/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-50d304a15e22981bf9",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T07:31:10+00:00",
+      "t": "Autópályamatrica 2027: két út után már az éves vármegyei jogosultság is kifizetődő lehet",
+      "s": "A cikk szerint az autópálya-használati díjak az új év első napjától nőnek, a legolcsóbb megoldás azonban a használati szokásoktól függ. A jelenlegi matricák január 31-ig érvényesek.",
+      "p": [
+        "A forrásban szereplő tájékoztatás szerint a díjemelés a legtöbb matricatípust érinti, az M1 regionális autópálya-matrica ára viszont nem változik. A jelenlegi matricákkal január 31-ig lehet utazni, így a vásárlóknak nem kell azonnal dönteniük.",
+        "Az írás a tíznapos országos jogosultság árát 6990 forintban, az egész évre szóló vármegyei matricáét 7280 forintban adja meg. Az éves országos matrica 62 560 forintba kerül. Aki kilenc alkalommal vásárol tíznapos jogosultságot, az összesen 62 910 forintot fizet, így az éves országos matrica is olcsóbbá válik.",
+        "A szöveg szerint egy éves vármegyei jogosultság és az éves országos matrica között 55 280 forint a különbség. Ez a összehasonlítás természetesen csak akkor igaz, ha a vásárló a megvásárolt vármegyén belül közlekedik. Ezért a cikk javasolja, hogy a rendszeresen használt útvonalakat a hivatalos autópálya-matrica térképen ellenőrizzék.",
+        "A szerzők szerint a benzinkúti vásárlás már nem olcsóbb az internetnél, mivel 2025. szeptember 1-jétől megszűnt az elektronikus vásárláshoz kötődő kényelmi díj. Az online megvásárlás előnye, hogy a sorban állás elkerülhető. Figyelmeztetnek viszont, hogy nem minden webes értékesítő hivatalos partner, ezért érdemes megnézni, szerepel-e az adott felület a Nemzeti Mobilfizetési Zrt. hivatalos viszonteladói között, mert máskülönben más szolgáltatási díjakat is felszámíthatnak.",
+        "Akinek kimarad a matrica megvásárlása, vagy rossz jogosultságot vesz, pótdíjra számíthat, ennek összegét azonban a szöveg nem részletezi. Tévedésből a fizetős szakaszra hajtó autós a szabályozás szerint a felhajtástól számított 60 percen belül pótolhatja a hiányzó jogosultságot, így nem feltétlenül kell pótdíjat fizetnie. A cikk kifejezetten arra int, hogy az autópályán ne tolassunk vissza és ne forduljunk meg.",
+        "A tájékoztatás a Nemzeti Útdíjfizetési Szolgáltató hivatalos tájékoztatójára utal, a részletekhez ez a közlemény vezet."
+      ],
+      "cav": "A vizsgált források azonos szöveget közölnek, így a tudósítás nem független forrásokon alapul. Az emelt díjak új összegei nem szerepelnek a szövegben, csak a jelenlegi vagy említett árak, és nem derül ki egyértelműen, melyik évre vonatkoznak. A pótdíj összege sem szerepel.",
+      "op": "Az autópályadíjak emelése a hétköznapi autósok zsebét érinti, miközben a matricák árkülönbsége és a vásárlási csatornák bonyolultsága sokakat zavarhat. Az átláthatóság azt kívánná, hogy az új díjak és a pótdíjak összegei egy helyen, egyértelműen szerepeljenek. Miért kell a fogyasztónak újságcikkből kikövetkeztetnie, mibe kerül a hibája?",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/autopalya-matrica-arak-2027"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/autopalya-matrica-arak-2027-2"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/autopalya-matrica-arak-2027"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/autopalya-matrica-arak-2027-2"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/autopalya-matrica-arak-2027"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-96d04eafcf398e2b67",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T07:13:46+00:00",
+      "t": "Hűtlen kezelés gyanúja miatt nyomoz a rendőrség, a Sziget Fesztivál és a III. kerület is érintett",
+      "s": "A Budapesti Rendőr-főkapitányság különösen nagy vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt nyomoz, és az eljárásban a Sziget Fesztivál és a III. kerületi önkormányzat is érintettként szerepel. A HVG értesülése szerint eddig nem hallgattak ki gyanúsítottat.",
+      "p": [
+        "A HVG információi szerint a fővárosi rendőrség nagy értékű vagyoni kárt okozó hűtlen kezelés bűntett gyanújával indított eljárást. A vizsgálatba a Sziget Fesztivál szervezőcége és a III. kerületi önkormányzat is bekerült. A rendőrség megerősítette a lapnak, hogy az ügyben nyomozás folyik, azt viszont elmondta, hogy hétfőig senkit nem hallgattak ki gyanúsítottként.",
+        "A Sziget Kft. egyik tulajdonosa, Kádár Tamás szerint a cég nem kapott megkeresést a hatóságoktól. Elmondása szerint a fesztivál és a kerület között évente mindössze két megállapodás születik: az egyik a helyszínként szolgáló terület bérletéről, a másik egy mosdók telepítéséről szól. Kádár úgy fogalmazott, hogy a bérleti szerződés szabályosan jött létre, és hasonló ahhoz, amelyet a fővárossal kötöttek.",
+        "A kerületi önkormányzat a rendőrségtől kapott tájékoztatást. Közlésük szerint a vitatott szerződést a korábbi alpolgármester, Czeglédy Gergő írta alá, és az ahhoz kapcsolódó előterjesztést is ő készítette el a testület illetékes bizottsága számára. Az önkormányzat azt is hangsúlyozta, hogy nem tudja, melyik korábbi kerületi döntéshozó ellen folyik az eljárás, a nyomozás részleteiről pedig nincs érdemi információja. A szerződés szerintük is összhangban áll a főváros hasonló megállapodásával.",
+        "Czeglédy Gergő 2019-es önkormányzati választást követően lett alpolgármester Kiss László polgármester mellett. Mindketten szerepelnek abban az óbudai korrupciós ügyben, amelyben már több mint negyven embert gyanúsítottak meg. Az Index azt írta, hogy Czeglédy egyezséget kötött a hatóságokkal, és főként a III. kerületet érintő ügyekben tett terhelő vallomást. Ezt az állítást a többi forrás nem erősíti meg, így csak az Index közlésére támaszkodhatunk.",
+        "A nyomozás pontos tárgya továbbra sem ismert, mert a rendőrség a nyomozás érdekeire hivatkozva nem adott részletesebb tájékoztatást. Hangsúlyozni kell, hogy a gyanúsítottak személyéről nincs megerősített adat, és a vád önmagában nem jelent bűnösséget."
+      ],
+      "cav": "A nyomozás tárgyáról és a gyanúsítottak köréről a források nem adnak megbízható képet. A szerződésekkel kapcsolatos állítások a Sziget Kft. tulajdonosának és a kerületi önkormányzatnak a közlésén alapulnak. Az Index egyezségről szóló állítását más forrás nem erősíti meg, és a névírás is eltér: a HVG és az Index Czeglédy, a másik forrás Ceglédy alakot használ.",
+      "op": "Egy önkormányzati szerződés aláírása önmagában nem bűncselekmény, de ha egy nagy fesztivál és egy kerület üzleti kapcsolatát hűtlen kezelés gyanúja övezi, a közpénz sorsa nem maradhat homályban. A III. kerületnek és a rendőrségnek is nyilvánosan el kellene számolnia azzal, mi áll a szerződésekben és ki döntött róluk.",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/12/01/hutlen-kezeles-miatt-indult-nyomozas-amiben-a-sziget-fesztival-es-a-iii-kerulet-is-erintett?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/01/a-sziget-fesztival-es-a-iii-kerulet-is-erintett-egy-hutlen-kezeles-miatti-nyomozasban"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/01/sziget-fesztival-iii-kerulet-hutlen-kezeles-nyomozas-czegledy-gergo/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261201_hutlen-kezeles-gyanuja-rendorseg-sziget-fesztival-iii-kerulet"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-27c9e5cd83aaa9dbf3",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T06:48:54+00:00",
+      "t": "Lukács Gábor lemond az albérleti támogatásról, és visszafizeti az eddig kapott összeget",
+      "s": "A Tisza Párt parlamenti képviselője, Lukács Gábor bejelentette, hogy azonnali hatállyal lemond az albérlet-támogatásáról, és visszafizeti az eddig igénybe vett összeget. Az Országgyűlés Hivatala szerint a képviselőnek nem járt volna a támogatás a tulajdonrészei miatt.",
+      "p": [
+        "A Reakció cikke szerint Lukács Gábor jogosulatlanul bérel lakást az Országgyűlés támogatásából. Az információ alapján a képviselő havi 462 500 forintért bérel egy újbudai ingatlant, miközben a lap szerint Budapesten két lakásban is van tulajdonrésze, és egyet ki is ad. A Telex és a HVG egyaráng erre a forrásra hivatkozik.",
+        "A törvény főszabály szerint kizárja a támogatásból azokat a képviselőket, akiknek saját budapesti lakástulajdonuk van. A lapok beszámolója szerint ez a szabály a hétfő esti bejelentés előtt került nyilvánosságra.",
+        "Lukács a Facebook-oldalán azt írta, hogy megválasztását követően az Országgyűlés Hivatalát kérdezte meg a támogatás szabályairól, és a hivatal jóváhagyásával járt el. Azt állította, hogy „Jóhiszeműen és legjobb tudásomnak megfelelően cselekedtem.”",
+        "Kérésére a hivatal újra megvizsgálta az ügyet. Álláspontjuk szerint az, hogy a képviselő több mint két évtizeddel ezelőtt adásvétel útján került tulajdonrészhez édesapja lakásában, nem teszi lehetővé az albérleti támogatás igénybevételét. Lukács szerint az ingatlan csak ez a 25 százalékos tulajdonrész volt, a többi ingatlanjáról nem tett említést.",
+        "Lukács ezért bejelentette, hogy lemond a támogatásról, és az eddig felvett összes összeget visszafizeti az Országgyűlés Hivatalának. A forrásokból nem derül ki, hogy a visszafizetés pontos összege mekkora, illetve hogy a hivatal további eljárást indít-e az ügyben."
+      ],
+      "cav": "A szabálytalanság megállapítása a hivatal álláspontján alapul, és a források nem közlik a döntés írásos szövegét. A tulajdoni viszonyokról szóló információk a Reakció cikkéből származnak, így másodkézből származnak, és az ingatlanok pontos számáról a képviselő saját közlése is eltér.",
+      "op": "Ha egy képviselő a saját lakhatási támogatásáról dönt, az nem magánügy, hanem közpénz felhasználása. Lukács lemondása helyes lépés, de a kérdés az, hogy miért csak egy újságcikk után derült ki a tulajdonrészek egész köre. Az átláthatóság azt kívánja, hogy a hivatal nyilvánosan is közölje a teljes vizsgálat eredményét.„}]",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/gazdasag/20261201_tisza-lukacs-gabor-alberlet-lakas"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/11/30/lukacs-gabor-orszaggyules-tisza-part-kepviselo-alberlet-lakhatas-penz"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-babd061bbdeb3baf5d",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T06:35:04+00:00",
+      "t": "Magyar Péter a színházi érdekvédők kérésére: „Na jó… ebből elég” – a 3 milliárdos támogatás sorsa bizonytalan",
+      "s": "Magyar Péter miniszterelnök kommentben és Facebook-oldalán is reagált a Magyar Színházi Társaság és a Független Előadó-művészeti Szövetség közös közleményére. A kulturális tárca leállította a 3 milliárd forintos támogatás szétosztását, az érdekvédők pedig gyors megoldást sürgetnek.",
+      "p": [
+        "A kulturális tárca november végén jelentette be, hogy hárommilliárd forint támogatást kapnak a színházi és táncművészeti szervezetek. A bejelentést Nagy Ervin államtitkár tette, a források szempontjairól és a kedvezményezettek köréről azonban a közlés alapján nem derült ki egyértelműen.",
+        "Később kiderült, hogy a minisztérium a két érdekvédő szervezetet is megkereste, és a saját tagságuk körében az idei forráshiány felmérését kérte. Az érdekvédők szerint a szándék jó volt, a támogatások szétosztása azonban ebben a formában nem volt helyes. Nagy Ervin ezt követően hibáját elismerte, és hétfőn felajánlotta lemondását.",
+        "Magyar Péter nem fogadta el a lemondást. A Telex cikke alá írt kommentjében arra mutatott rá, hogy aki bejelent valamit, annak a folytatást is vállalnia kell. Szerinte egy új rendszer kialakítása és a nyílt, átlátható pályáztatás hónapokat vesz igénybe. A Facebook-oldalán később azt is megjegyezte, hogy a kritikusok előbb a túl kevés átláthatóságot kifogásolták, majd az átláthatósághoz szükséges időt.",
+        "Tarr Zoltán minisztériuma hétfőn közölte, hogy leállítja a kulturális válságkezelési támogatás elosztásának folyamatát, és 2027-ben új pályázati rendszert hirdet meg. A tárca Nagy Ervin eljárását „példamutatónak és tisztességesnek” nevezte. Az érdekvédő szervezetek ezzel szemben a leállított kifizetések miatt a szakma nehéz helyzetére figyelmeztettek, és közös megoldást kértek a minisztertől.",
+        "A két forrás között van eltérés az időzítésben. A Telex szerint az érdekvédők még idén szeretnének megoldást, a HVG pedig a 2027-es pályázati rendszerről ír. Arról egyik beszámoló sem szól, hogy a leállított összeg mikor és milyen szabályok szerint juthat el a szereplőkhöz."
+      ],
+      "cav": "A beszámolók a miniszterelnöki kommentek pontos megfogalmazását idézik, a teljes szöveget nem ismerjük. Nem derül ki, mikor és milyen szempontok szerint lesz új pályázat, valamint az sem, hogy a leállított 3 milliárd forint sorsa hogyan alakul. A tárca állítását a „példamutató” eljárásról csak a minisztérium közleményére hivatkozva ismerjük.",
+      "op": "A támogatás körül kialakult vita lényege nem a gyorsaság, hanem az, hogy a pénzosztás szabályai előre ismertek legyenek. Ha a kormány most a transzparenciát hozza fel érvként, akkor a színházi szakmának nem az a dolga, hogy türelemmel várjon, hanem az, hogy lássa a pályázati kritériumokat. Mikor kerül nyilvánosságra a teljes szempontrendszer, és ki felel azért, hogy a szakma ne maradjon bizonytalanságban?",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261201_na-jo-ebbol-eleg-uzente-magyar-peter-az-eloado-muveszeti-erdekvedelmi-szervezeteknek"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/11/30/na-jo-ebbol-eleg-magyar-peter-reagalt-szinhaz-kultura-tamogatas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-1c59e3cea1c7c20c48",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T06:30:00+00:00",
+      "t": "Erősödött a forint kedd reggel az euróval, a dollárral és a svájci frankkal szemben",
+      "s": "Kedd reggel hét órakor a forint erősödött a főbb devizákkal szemben a hétfő esti jegyzéshez képest. Az euró, a dollár és a svájci frank is olcsóbb lett forintban kifejezve.",
+      "p": [
+        "A Pénzcentrum és az Economx beszámolója szerint a magyar fizetőeszköz kedden reggel a nemzetközi devizakereskedelemben erősödött. Az eurót hét órakor 369,09 forinton jegyezték, szemben a hétfő esti 369,79 forintos árfolyammal.",
+        "A dollár jegyzése 340,35 forintról 339,03 forintra csökkent, a svájci frankért fizetendő összeg pedig 403,86 forintról 402,97 forintra mérséklődött. Mindkét forrás ugyanezeket az adatokat közölte, így a reggeli mozgás a két cikk alapján egybeesik.",
+        "A Pénzcentrum külön kitért arra is, hogy az euró a dollárral szemben is erősödött. Az egy euróért adott dollárok száma a hétfő esti 1,0866-ról kedd reggelre 1,0886-ra emelkedett.",
+        "A hétfői nap is csendesen zárult: a Pénzcentrum szerint kora estére alig változott a forint euróval szembeni árfolyama a reggeli jegyzéshez képest. A kedd reggeli erősödés tehát egy nyugodt nap után jött, de a beszámolók nem írják le, hogy a mozgás a nap későbbi részében is megmaradt-e.",
+        "A Pénzcentrum ugyanazon az oldalon több gazdasági hírt is közölt, például arról, hogy a magyar gazdaság 2026 harmadik negyedévében 1,5 százalékkal nőtt az előző év azonos időszakához képest. Az októberi ipari termelői árak éves összevetésben 7,8 százalékkal emelkedtek, az októberi termék-külkereskedelmi egyenleg pedig 215 millió eurós hiánnyal zárult. Ezek a számok a forint reggeli mozgásával közvetlenül nem függnek össze, de a gazdasági környezet képét adják.",
+        "A cikkek rövid, reggeli pillanatfelvételt adnak. Nem derül ki belőlük, mi állt a mozgás hátterében, és arról sincs szó, hogy a forint napközben hogyan alakult. Egy-két forintos változás önmagában nem jelent trendfordulót, ezért a reggeli számokból hosszabb távú következtetést nehéz levonni."
+      ],
+      "cav": "A források nem magyarázzák meg, mi okozta a reggeli erősödést, és nem közölnek adatot a nap további alakulásáról. Az Economx a dollár jegyzésére azt írja, hogy az gyengült, ami félrevezető lehet, hiszen a kisebb forintösszeg a forint erősödését jelenti, nem a dollár gyengülését.",
+      "op": "Néhány forintos reggeli elmozdulásból nem szabad nagy következtetést levonni, de az sem mindegy, kinek a zsebét érinti. A bérből élő családok számára a tartós árfolyamstabilitás többet ér, mint egy kedvező napindulás. A kérdés az, hogy a gazdaságpolitika ezt a stabilitást meg tudja-e teremteni, vagy csak a pillanatnyi szerencsére épít.„]",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/gazdasag/20261201/erosodessel-kezdte-a-kedd-reggelt-a-forint-igy-all-most-a-dollar-az-euroval-szemben-1209975"
+        ],
+        [
+          "Economx",
+          "https://www.economx.hu/gazdasag/erosodik-a-forint-friss-arfolyamok/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-33185a6d5ba95756a1",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 1.",
+      "published_at": "2026-12-01T05:35:19+00:00",
+      "t": "Kaposvár: gimnazisták lettek rosszul utcai árustól vett vape után, a hatóságok az okot vizsgálják",
+      "s": "Kaposváron több gimnazista rosszul lett, miután utcai árustól vásárolt, illegális elektromos cigarettát használt. A beszámoló szerint a folyadékban akár patkányméreg is lehetett, de a rosszullétek pontos okát a hatóságok még vizsgálják.",
+      "p": [
+        "A kaposvári esetről a SONLINE számolt be, a többi lap ezt a közlést vette át. A történet szerint több gimnazista rosszul lett, miután egy utcai árustól elektromos cigarettát vásároltak, amely illegális vape volt. Az összefoglaló szerint nyolc embert láttak el a kaposvári kórházban. A hatóságok a rosszullétek pontos okát vizsgálják.",
+        "A szöveg röviden elmagyarázza, hogyan működik a vape. Belsejében akkumulátor, folyadéktartály és fűtőelem található, a hevítés során pedig belélegezhető aeroszol keletkezik, amely apró részecskéket és vegyi anyagokat tartalmazhat. A folyadék alapja általában propilénglikol és növényi glicerin, ehhez nikotint és aromaanyagokat kevernek. Hevítéskor új vegyületek is keletkezhetnek.",
+        "A cikk szerint a nikotinmentesnek hirdetett készülékekben is találtak már nikotint, a nikotinmentes jelzés tehát nem garancia. Magyarországon csak ízesítés nélküli, előzetesen bejelentett és a jogszabályoknak megfelelő vape forgalmazható. Az ízesített változatok és a hozzájuk kapcsolódó töltőfolyadékok, köztük az Elf Bar-típusú termékek forgalmazását tiltják.",
+        "Az NNGYK figyelmeztetése szerint az ellenőrizetlen, utcai árusoktól vagy az internetről beszerzett készülékekben a feltüntetettnél több nikotin, nehézfém, oldószer és más káros anyag is lehet. A szöveg szerint szándékos mérgezés sem zárható ki az illegális gyártás és forgalmazás során. Ez a patkányméreg-feltételezést is ebbe a körbe sorolja, de konkrét vizsgálati eredményt nem közöl.",
+        "A tiltás a cikk szerint nem akadályozza meg, hogy a fiatalok hozzájussanak a termékekhez, mert ezek utcai árusoknál, piacokon és interneten is megjelennek. A színes, rajzfilmfigurákkal díszített, édességre emlékeztető külső vonzó lehet a gyerekek számára. A szerző felveti, hogy ellenőrzött keretek között, laboratóriumi vizsgálattal és pontos nikotinjelöléssel, felelős gyártókkal szabályozott piac lehet hatékonyabb védelem."
+      ],
+      "cav": "Az összes forrás ugyanazt a szöveget közli, a SONLINE-ra hivatkozva, ezért ezek nem független megerősítések. A patkányméreg csak feltételezés, a rosszullétek okáról a szöveg nem közöl hivatalos megállapítást. A nyolc ellátott személy számát csak az összefoglaló említi, a gyerekek állapotáról és a vizsgálat részleteiről nincs adat.",
+      "op": "A kaposvári eset azt mutatja, hogy a tiltás önmagában nem védi a fiatalokat, ha a termékek továbbra is az utcán és az interneten kelnek el. Ha az állam komolyan veszi a gyermekvédelmet, nem elég újabb tiltást hirdetni. Miért nincs nyilvános, ellenőrzött lista arról, mi kerül a diákok kezébe?",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/illegalis-vape-patkanymereg-lehetett-benne"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-e540220d12c325080f",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 30.",
+      "published_at": "2026-11-30T20:59:35+00:00",
+      "t": "Tóth Norbert Szűcs Gábor mentelmi jogának felfüggesztését kezdeményezte a közel negyedmilliós óra miatt",
+      "s": "A tiszás Tóth Norbert hivatalos bejelentést tett a fideszes Szűcs Gábor ellen, mert az ajándékba kapott karóra jóval meghaladja a törvényes értékhatárt. A képviselő mentelmi jogának felfüggesztését a Parlamentben kezdeményezte.",
+      "p": [
+        "Tóth Norbert szerint a Szűcs Gábor által elfogadott karóra messze túlmutat azon az értékhatáron, amelyen belül egy országgyűlési képviselő a törvény alapján ajándékot fogadhat el. A Telex beszámolója szerint a Nemzet Óra néven forgalmazott darab a gyártó honlapja alapján 230 ezer forintba kerül, a fekete változat pedig 250 ezer forintba. Az értékhatár jelenleg 65 ezer forint körül van.",
+        "Korábban egy videó került elő, amelyen Szűcs Gábor átveszi az ajándék karórát. Az óra számozott sorozat, amelyből 2026 darab készült. Az első példányt Orbán Viktor kapta, a gyártó pedig több fideszes politikusnak is ajándékozott belőle. A számlapon Orbán Viktor firkája látható, amelyet a Fidesz környezetében gyorsan kampányelemmé alakítottak.",
+        "Hétfőn Tóth a Parlamentben kezdeményezte Szűcs mentelmi jogának felfüggesztését, és azt is kérte, hogy az ügy kerüljön a mentelmi bizottság elé. Az órán túl azt is állította, hogy Szűcs az előző kormány alatt egyszerre öt helyről kapott fizetést, amiből 60 millió forint megtakarítás származott. Ezeket az állításokat a beszámoló Tóth szavaiként közli."
+      ],
+      "cav": "Az öt helyről érkező fizetés és a 60 milliós megtakarítás állítása Tóth Norbert nevéhez köthető, a cikk nem közöl hozzá dokumentumot. Szűcs Gábor reakciója nem szerepel a forrásokban, a mentelmi bizottság döntéséről pedig még nincs információ.",
+      "op": "Ha egy képviselő ennyire drága ajándékot fogad el, a kérdés nem csupán egy kampányvideó, hanem az, hogy a törvényes értékhatárt miért nem tartotta be. A közpénz és a politikai integritás ügyében a nyilvánosságnak joga van tudni, mit mond a mentelmi bizottság, és az érintett politikus mit felel.",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/11/30/az-orban-viktor-firkalasaval-diszitett-dizajnoraja-miatt-fuggesztenek-fel-a-fideszes-szucs-gabor-mentelmi-jogat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-089db0508200c5a1c3",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "nov. 30.",
+      "published_at": "2026-11-30T20:32:12+00:00",
+      "t": "Miskolcon megverték a tízemeletes panelház tetejéről lezuhant fiú legjobb barátját",
+      "s": "A 15 éves miskolci fiú barátját vasárnap este három fiatal bántalmazta, állítja az anya, miután a tragédia helyszínére gyertyát vitt. A rendőrség garázdaság gyanújával nyomozást indított ismeretlen tettesek ellen.",
+      "p": [
+        "Csütörtökön Miskolcon egy 15 éves fiú zuhant le egy tízemeletes panelház tetejéről. Az Origo és az Index egyaprólékosan foglalkozott az esettel, de a részletek több ponton eltérnek, és a beszámolók sok állításhoz csak az érintettek szavait tudják megnevezni.",
+        "Az elhunyt fiú legjobb barátja vasárnap este a panelház tövében akart gyertyát gyújtani, amikor a családja szerint három fiatal támadt rá. Az anya az RTL Híradónak beszélt arról, hogy az egyikük lefogta a fiát, a másik kettő pedig ököllel ütötte. Az Index szerint a tinédzser szája felrepedt, az orra megdagadt.",
+        "A támadók állítólag azt követelték, hogy a fiú ismerje be: ő is fent volt a tetőn a tragédia idején. Az anya ezt cáfolja, szerinte a fia nem volt ott, és hangsúlyozta, hogy a gyermeke a barátja elvesztése miatt amúgy is gyászol. Az Origo idézete szerint így fogalmazott: „nagyon-nagyon sajnáljuk”.",
+        "A kezdeti információk szerint többen voltak a tetőn, és az épületek között ugráltak. Az anya viszont úgy tudja, hogy elhunyt fiával csak a kisebbik gyermeke tartózkodott fent. A szemtanú, akinek a személyét a cikkek nem közlik, azt mondta, hogy fotózni mentek fel, a barátja pedig akkor csúszott meg, amikor át akart jutni a szomszédos épület tetejére.",
+        "A környéken élők megrendültek. A panelház tövében mécsesekből szív alakzat készült, és folyamatosan érkeznek fiatalok az emlékhelyre. Egy megemlékező szerint a fiúnak tériszonya volt, ezért nem érti, hogyan juthatott fel ilyen magasra. Az iskola közösségi oldalon búcsúzott tőle, és mindig segítőkész, kedves diákként emlékeztek rá.",
+        "A rendőrség közlése szerint közigazgatási eljárásban vizsgálják a fiú halálának körülményeit. A vasárnap esti támadás miatt garázdaság gyanújával indult nyomozás egyelőre ismeretlen tettes ellen. A cikkekből nem derül ki, hogy azonosították-e a bántalmazókat."
+      ],
+      "cav": "A támadásról és a követelésekről kizárólag az édesanya beszámolója ismert, függetlenül nem ellenőrzött állítás. A tetőn tartózkodók számáról a kezdeti információk és az anya szavai ellentmondanak egymásnak, a leesés pontos körülményei a források szerint sincsenek tisztázva.",
+      "op": "Két fiatal élete fordult meg egy napon belül, és a hatóságnak most kell megmutatnia, komolyan veszi-e a történteket. Ha a vasárnapi támadást csak garázdaságként kezelik, a családnak homályos „ismeretlen tettes” marad, a nyilvánosságnak pedig joga van tudni, ki vert meg egy gyászoló gyereket, és miért.„]",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/11/miskolc-lezuhant-tini"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/11/30/miskolc-halaleset-megemlekezes-bantalmazas-rendorseg/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261130_miskolc-panelhaz-lezuhant-fiu-baratok-veres"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-e137cef23e7ba2fa08",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 30.",
+      "published_at": "2026-11-30T20:10:56+00:00",
+      "t": "Leállítják a hárommilliárdos kulturális támogatást, a szakmai szervezetek tárgyalást kérnek",
+      "s": "A Magyar Színházi Társaság és a Független Előadó-művészeti Szövetség újabb egyeztetést sürget Tarr Zoltán kulturális minisztertől a rendkívüli előadó-művészeti támogatások ügyében. Az ügyben közben új fordulat is történt: Magyar Péter miniszterelnök nem fogadta el Nagy Ervin kultúráért felelős államtitkár lemondását.",
+      "p": [
+        "A két szervezet hétfőn közösen foglalt állást. Szerintük a támogatási eljárással kapcsolatos kifogásokat orvosolni kell, ugyanakkor a válsággal küzdő kulturális intézményeknek szánt hárommilliárd forintos keretet sem szabad elveszíteni. Ezért arra kérik a minisztert, hogy a tárgyalásokat folytassák.",
+        "A Magyar Színházi Társaság közösségi oldalán tett bejegyzése szerint a szakma több tagja is élesen bírálta a rendkívüli támogatások működését. A megszólalók szerint a döntéseknek átláthatónak, egyenlő esélyűnek és demokratikusan ellenőrizhetőnek kell lenniük. A kritikák néhol a szakmai érdekvédelmi szervezeteket is megcélozták. Az MSZT és a FESZ úgy látja, hogy a kormányzatnak és az érdekképviseleteknek egyaránt új alapokra kell építeniük az együttműködést.",
+        "A szervezetek szerint az eljárás szabályosságáról szóló vitát külön kell kezelni attól a kérdéstől, hogy valóban szükség van-e a rendkívüli segítségre. Véleményük szerint a színházak és a független előadó-művészek nehéz anyagi helyzete tény, a kormányzat éppen ezért szánta a keretet. Hozzátették: a kifizetések megállításával közpénz nem veszett el, a szektor viszont elveszítheti a neki ígért forrást, aminek következményei nehezen felmérhetők.",
+        "Kérdésük a minisztériumhoz is szól: vajon a döntés előtt minden lehetséges közigazgatási, jogi és költségvetési megoldást végigvizsgáltak-e, amellyel a keret átláthatósági szabályok mellett is felhasználható lett volna. A két szervezet szakértői csapatok bevonását ajánlotta fel. Úgy vélik, a hiányosságok pótlása és a támogatás megőrzése egyidejűleg is megvalósítható lenne.",
+        "A parlamentben hétfőn újabb fejlemény történt. Magyar Péter bejelentette, hogy nem fogadja el Nagy Ervin lemondását, az államtitkár ugyanis azzal indokolta távozását, hogy felelősséget vállal a válságkezelő támogatások eljárásának átláthatósági hiányosságaiért. A miniszterelnök elismerte, hogy hiba történt, de szerinte közpénzveszteség nem keletkezett. Elmondása szerint a minisztérium közel hárommilliárd forintot biztosított a sürgős segítségre szoruló szervezeteknek, a beérkezett pályázatokat pedig a politikai vezetéstől független szakmai bizottságok értékelték. Az államtitkárság 14 szakmai szervezettel tárgyalt.",
+        "A program végül megszűnik, a pénz visszakerül a költségvetésbe, a kormány pedig 2027 elején nyilvános pályázatot tervez kiírni. A Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium hétfői közleménye szerint a belső vizsgálat nem talált jogsértést, és támogatást sem fizettek ki. A tárca célként az átlátható, kiszámítható rendszer kialakítását jelölte meg. Az MSZT és a FESZ most azt kéri, hogy az új eljárás előkészítése idején ne vesszen el az eredetileg válsághelyzetre szánt forrás."
+      ],
+      "cav": "A források nem részletezik, pontosan mely hiányosságok és jogi problémák merültek fel az eljárásban, a belső vizsgálat megállapításai pedig csak a minisztérium tájékoztatásából ismertek. A kormány szerint nem keletkezett közpénzveszteség, a szakmai szervezetek pedig csak annyit mondanak, hogy közpénz nem veszett el, de az ágazat elveszítheti a támogatást. A lemondás indoklása a miniszterelnöki beszámolóból származik.",
+      "op": "Ha a közpénz felhasználása körül hiba történt, annak tisztázása nem alku tárgya, és nem hárítható a szakmára. Az átláthatóság nem akadálya a segítségnek, hanem annak feltétele. Azt kell látnunk, hogy a 2027-es pályázat valóban nyilvános és ellenőrizhető lesz-e, vagy csak újabb homályos döntés.",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/kozelet/2026/11/szinhaz-szovetseg-nagy-ervin-ugy-tarr-zoltan-tamogatas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-fc17e17d5cab93d10f",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 30.",
+      "published_at": "2026-11-30T20:06:00+00:00",
+      "t": "Nagy Ervin lemondását nem fogadta el Magyar Péter, a szakma szerint az ügy nincs lezárva",
+      "s": "Magyar Péter hétfő délután a parlamentben jelentette be, hogy nem fogadja el Nagy Ervin kulturális államtitkár lemondását. A Magyar Színházi Társaság és a Független Előadó-művészeti Szövetség szerint a válságkezelés ügye továbbra is nyitott.",
+      "p": [
+        "A két szakmai szervezet közös közleményben méltatta, hogy Nagy Ervin elismerte a hibáját, bocsánatot kért, és felajánlotta lemondását. Ugyanakkor a helyzetet nem tekinti megoldottnak, és Tarr Zoltán minisztertől a tárgyalások folytatását kéri.",
+        "A Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium közleménye szerint Nagy Ervin célja a nehéz helyzetbe került kulturális szervezetek mielőbbi megsegítése volt. A tárca tájékoztatása alapján a támogatási eljárás felülvizsgálata során jogsértést nem állapítottak meg, és közpénz kifizetésére sem került sor.",
+        "A minisztérium szerint az államtitkár az eljárás átláthatóságával kapcsolatos hiányosságokért vállalta a felelősséget. A kormány a 2027-re ígért, új pályázati rendszerrel szeretné elkerülni a hasonló problémákat, amelyet a szakmai érdekképviseletek üdvözöltek.",
+        "A szervezetek ugyanakkor továbbra is a jelenlegi finanszírozási gondok megoldását sürgetik. Hangsúlyozták, hogy a hárommilliárd forintos támogatási keret megőrzése érdekében kész folytatni az egyeztetéseket, és több kérdést is megfogalmaztak a keret sorsával kapcsolatban.",
+        "Magyar Péter közösségi oldalán reagált a kritikákra, és ellentmondásosnak nevezte, hogy a szakma korábban az átláthatóság hiányát kifogásolta, most pedig a támogatások késedelme miatt szólal fel. Bejegyzését ezzel zárta: „Üdv a jogállamban”. Ő maga a két szervezet közös közleményét is megosztotta, de a szakmai szervezetek szerint nem az átlátható rendszer ellen tiltakoznak, hanem azt keresik, hogyan lehet megőrizni a keretet úgy, hogy a hibák következményeit ne a nehéz helyzetben lévő szervezetek viseljék."
+      ],
+      "cav": "A minisztérium megállapításai, köztük a jogsértés hiánya és a 2027-es pályázati rendszer, a kormányzati közleményből származnak, függetlenül nem ellenőrizhetők. Az sem derül ki a forrásokból, mi lesz a hárommilliárd forintos keret sorsa, és hogy a tárgyalásokra sor kerül-e.",
+      "op": "Ha egy támogatási eljárásban hiányosságok merülnek fel, az első kérdés nem az, hogy ki marad a poszton, hanem hogy a hárommilliárd forint hová kerül és ki felel érte. A nyilvános számadás és a részletes válaszok nélkül a lemondás elutasítása is csak gesztus marad. Mikor kapnak a szakma és az adófizetők érdemi választ?",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/11/nagy-ervin-magyar-peter-magyar-szinhazi-tarsasag"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0d2fc50c8033524930",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "nov. 30.",
+      "published_at": "2026-11-30T19:52:04+00:00",
+      "t": "Szentkirályi Alexandra szerint Tarr Zoltán felelőssége is felmerül a kulturális támogatások körüli botrányban",
+      "s": "A fideszes Szentkirályi Alexandra az Origónak adott interjúban úgy látja, hogy Nagy Ervin lemondásfelajánlása nem jelent valódi számadást. Szerinte a botrány a területért felelős minisztert is érinti.",
+      "p": [
+        "Nagy Ervin kulturális államtitkár a hárommilliárd forintos, pályáztatás nélkül szétosztott támogatások miatt felajánlotta lemondását, amit Magyar Péter nem fogadott el. Szentkirályi Alexandra az Origónak adott beszélgetésében a gesztust színjátéknak nevezte, szerinte nem volt komolyan érthető.",
+        "A politikus szerint továbbra sincs világos, kik kaptak pénzt, mekkora összegben és milyen döntési eljárás alapján. A pályáztatás elmaradását korábban időszűkével indokolták, most viszont Tarr Zoltán hétfői bejelentése szerint az idei támogatásokat visszavonják, a jövő évi osztás pedig pályázati úton történik.",
+        "Szentkirályi Alexandra szerint nem az a gond, hogy a kulturális államtitkár pénzt oszt, hanem az, hogy ezt áttekinthetetlen módon teszi. Állítása szerint a titkolózás arra utal, hogy egyes, a választási kampányban a Tisza Pártot segítő szervezeteket akartak előnyhöz juttatni. Ezt az állítást független forrás a megadott anyagban nem erősíti meg.",
+        "A politikus a felelősségről két lehetőséget vázolt fel: a miniszter vagy tudott róla, hogyan osztja szét a támogatásokat a helyettese, és egyetértett vele, vagy nem látta, mi történik a tárcájánál a hárommilliárd forinttal. Mindkét esetet komoly problémának tartja. Említette Molnár Áron, azaz noÁr bírálatát is, és azt, hogy szerinte több baloldali művész és kulturális szereplő is kifogásolta a pénzosztás módját.",
+        "Magyar Péter hétfőn az Országgyűlésben közölte, hogy feljelentés megtétele folyamatban van Szentkirályi Alexandra és férje, Szalay-Bobrovniczky Kristóf volt honvédelmi miniszter ellen. Szentkirályi Alexandra személyes érintettségre hivatkozva kért szót, és azt állította, hogy a miniszterelnök rágalmazta őt és férjét. Attól tart, hogy a hétfői támadások ürügyül szolgálhatnak ahhoz, hogy Nagy Ervin ne jelenjen meg a szerdai művelődési bizottsági ülésen."
+      ],
+      "cav": "A történet egyetlen forrásra, a fideszes politikus interjújára épül. Nagy Ervin és Tarr Zoltán álláspontja a megadott szövegben nincs benne, így a vádak nem ellenőrzöttek. A feljelentésről szóló közlés és a Tisza-pártos támogatás gyanúja is a politikus állítása, illetve az általa adott értelmezés.",
+      "op": "A kérdés nem politikai hovatartozás, hanem az, hogy kik kapták a hárommilliárd forintot, és milyen szempontok alapján. Ha a közpénz elosztása nem nyilvános, az a bizalmat rombolja, függetlenül attól, ki a felelős. Tarr Zoltánnak és Nagy Ervinnek egyaránt meg kell mondania, ki döntött, és miért.„]",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/11/szentkiralyi-alexandra-nagy-ervin-botrany-tarr-zoltan"
         ]
       ],
       "img": "",
