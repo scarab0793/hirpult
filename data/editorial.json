@@ -18025,6 +18025,655 @@
       "imgl": "",
       "cred": "",
       "ai_edited": true
+    },
+    {
+      "id": "rss-b2865427de6188e932",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T16:55:00+00:00",
+      "t": "A Nemzeti Választási Bizottság nem engedte népszavazásra a POS-terminálos borravalókérés tilalmát",
+      "s": "A Nemzeti Választási Bizottság megtagadta a terminálon felugró borravalókérés betiltásáról szóló népszavazási kezdeményezés hitelesítését. Indoklása szerint a szabályozás uniós hatáskör, a kérdés pedig kétféleképpen értelmezhető.",
+      "p": [
+        "A Nemzeti Választási Bizottság (NVB) a Privátbankár szerint a mai ülésén úgy döntött, hogy nem hitelesíti azt a népszavazási kezdeményezést, amely a vendéglátóipari üzletekben a POS terminálon felugró borravalókérés betiltására irányult. A Menedzsment Fórum beszámolója ugyanezt a döntést közölte.",
+        "A tervezett kérdés arra kérdezett volna rá, hogy egyetért-e a polgár azzal, hogy elektronikus fizetésnél tilos legyen a fogyasztónak borravalót kérő felhívást megjeleníteni „külön képernyőn”. A bizottság tagjai szerint országos népszavazás csak az Országgyűlés feladat- és hatáskörébe tartozó kérdésről tartható, ez pedig ilyen nem volt.",
+        "A határozat szerint a kezdeményezett cél megvalósítása a hazai jogszabály módosításán túlmutat, mert az uniós szabályok megváltoztatását is igényelné. Az NVB álláspontja alapján a hatályos uniós jogszabályok módosítására kizárólag az uniós intézmények jogosultak.",
+        "A bizottság a kérdés egyértelműségét is kifogásolta. Szerintük a „külön képernyőn” kifejezés legalább kétféleképpen értelmezhető. Az egyik szerint a tilalom csak arra vonatkozna, ha a felhívás a fizetést lebonyolító kijelzőtől fizikailag elkülönülő, másik eszközön jelenne meg. A másik szerint a terminál saját kijelzőjén, a fizetési összegtől elkülönülő nézetben megjelenő felhívásra is kiterjedne a tilalom.",
+        "Az NVB szerint a két értelmezés nem a végrehajtás részleteiben tér el, hanem abban, hogy ugyanaz a fizetési gyakorlat az egyik olvasat szerint tiltott, a másik szerint megengedett lenne. A testület úgy látja, hogy az Országgyűlés így akár többféle, egymással ellentétes módon is teljesíthetné a kötelezettségét. Emiatt a választópolgár sem tudhatná egyértelműen, mire szavaz.",
+        "A határozat nem jogerős. Ellene 15 napon belül lehet jogorvoslatot kérni a Kúriától. A közlések nem tartalmazzák, hogy a döntés meghozatalakor hány tag szavazott és milyen volt a szavazati arány, és azt sem, hogy a kezdeményezők mit reagálnak a határozatra.",
+        "Mindkét forrás ugyanazt a szöveget idézi a bizottság indoklásából, így a leírás a határozat szövegét követi, a bizottság álláspontját nem tudjuk önálló forrásból ellenőrizni. Az is kérdéses, hogy az uniós szabályozás pontosan mit tesz lehetővé a tagállamoknak ezen a területen, erről a beszámolók nem írnak."
+      ],
+      "cav": "Mindkét beszámoló az NVB indoklásából dolgozik, nem a határozat teljes szövegéből, és egyikük sem közli a szavazati arányt vagy a kezdeményezők reakcióját. Az uniós jogi hivatkozás pontos tartalma a forrásokból nem derül ki.",
+      "op": "Ha egy népszavazási kérdés ennyire többféleképpen olvasható, a hiba nem a választópolgáré. A közvélemény joga, hogy világos kérdésre szavazhasson, és a hatóságnak is meg kell indokolnia, miért nem tud ezen segíteni a jogalkotó. Az uniós hatáskörre való hivatkozás csak akkor meggyőző, ha konkrét jogszabályhelyekkel is alátámasztják.„}]",
+      "src": [
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/szemelyes_penzugyek/a-borravalo-egy-tipusarol-csak-az-eu-donthet.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "Menedzsment Fórum",
+          "https://mfor.hu/cikkek/szemelyes_penzugyek/a-borravalo-egy-nem-kedvelt-tipusarol-nem-lehet-nepszavazast-tartani.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/uzlet/20261207/dontott-az-nvb-nem-lehet-nepszavazast-tartani-a-terminalon-felugro-borravalorol-881948"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0ff22931a4935c9538",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T16:45:00+00:00",
+      "t": "Magyar Péter a nemzetbiztonsági visszaélésekről beszélt, a csádi misszió és az Alkotmányvédelmi Hivatal jelentésének nyilvánosságát kérik",
+      "s": "A miniszterelnök szerint az Alkotmányvédelmi Hivatal átvilágítása eddigi legsúlyosabb nemzetbiztonsági visszaéléseket tár fel. A Tisza a jelentések titkosításának feloldását kéri, miközben a parlament a titkosszolgálatok jövő évi költségvetéséről is vitatkozott.",
+      "p": [
+        "Hétfőn az Országgyűlés rendkívüli ülésén Magyar Péter miniszterelnök napirend előtti felszólalásában arról számolt be, hogy a Tisza a nemzetbiztonsági bizottságtól két jelentés titkosításának feloldását kéri. Az egyik a csádi misszióról, a másik az Alkotmányvédelmi Hivatal átvilágításáról szól. A dokumentumot a bizottság csütörtökön tárgyalja.",
+        "A kormányfő szerint az átvilágítás során olyan visszaélések kerültek felszínre, amelyek a nemzetbiztonsági szolgálatok működésének eddigi legsúlyosabb hibái. Állítása szerint mintegy negyven ügyben merült fel bűncselekmény gyanúja. Azt is mondta, hogy a titkos információgyűjtés sok esetben törvénysértő módon és politikai utasításra zajlott.",
+        "Ezek az állítások egyelőre Magyar Péter szavai. A jelentés tartalmát a nyilvánosság nem ismeri, így a konkrét ügyekről, az érintett személyekről és a gyanú megalapozottságáról nincs önálló, ellenőrizhető információ. A gyanúsítottak felelősségéről csak az eljárások dönthetnek, a politikai felelősség megítélése pedig a nyilvános vita függvénye lehet.",
+        "A Tisza a dokumentumok nyilvánosságra hozatalát kezdeményezi, ami a titkosítás feloldása nélkül nem valósulhat meg. A bizottság döntéséről és arról, hogy a jelentésből mennyi kerülhet a nyilvánosságra, a rendelkezésre álló anyagokban nincs szó.",
+        "Ugyanezen a napon a parlamentben a titkosszolgálatok 2027-es költségvetése is terítékre került. Apáti István, a Mi Hazánk képviselője szerint a tervezet forráscsökkenést, bérbefagyasztást és a technológiai fejlesztések elhalasztását hozza a polgári szolgálatoknál. Véleménye szerint mindez éppen az ellenkezője annak, amit a szomszédos országban zajló háború idején tenni kellene.",
+        "Pósfai Gábor belügyminiszter válaszában azt mondta, hogy a korábbi, indokolatlannak ítélt beruházások áttekintése után végrehajtott racionalizálás nem jár szakmai képességvesztéssel. A képviselők a 2027-es költségvetés összegző módosító javaslatairól a beszámolók szerint ma döntenek. A két álláspont közötti vita tehát a nemzetbiztonsági visszaélések feltárásától a szolgálatok jövőbeli működéséig terjed, a mindkettőhöz szükséges számadatok azonban a forrásokból egyelőre hiányoznak."
+      ],
+      "cav": "A jelentés tartalmát a források nem ismertetik, így a bűncselekmény-gyanúról és a politikai utasításról szóló állítások a miniszterelnök szavai, nem ellenőrzött megállapítások. A költségvetési vitában Apáti István és Pósfai Gábor érvei ellentétesek, a költségcsökkentés mértékéről pedig a rendelkezésre álló anyagok nem adnak részletes képet.",
+      "op": "Ha a kormányfő rendszerszintű visszaélésekről beszél, a válasz nem újabb bejelentés, hanem a jelentés nyilvánossága. A parlament ellenőrzési joga és az adófizetők érdeke egyaránt ezt kívánja, ezért aki a titkosítást fenntartaná, bizonyítsa, hogy nem a kellemetlen igazságot védi. Miközben a szolgálatok költségvetése szűkül, a takarékosság csak akkor hihető, ha a pénzt elköltő intézmények átláthatók.",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261207/tisza-kormany-fontos-igeretet-tett-magyar-peter-2027-re-csuszhat-a-kormanydontes-paks-ii-rol-881784"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-abc391c542c07d5b2c",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T16:22:00+00:00",
+      "t": "Ruszin-Szendi Romulusz nevéhez köthető dokumentum szerint a honvédség harci jellegű missziók felé mozdulna el",
+      "s": "A Magyar Nemzet szerint egy Ruszin-Szendi Romulusz nevével ellátott, feltehetően 2021-es haderőfejlesztési dokumentum harci jellegű külföldi missziókat szorgalmazott. A honvédelmi miniszter vitatja, hogy ő kezdeményezte volna a csádi missziót.",
+      "p": [
+        "A lap beszámolója szerint a dokumentum ötödik pontja a magyar katonai külföldi szerepvállalás fokozatos átalakítását javasolta, mégpedig „a harci vagy harchoz hasonló missziós részvételek irányába”. A szerző alegységek küldését és az egyéni törzsbeosztások számának csökkentését is szorgalmazta. Az iratot a Magyar Nemzet a jelenlegi honvédelmi miniszter nevével hozza összefüggésbe, a keltezése azonban csak feltehetően 2021.",
+        "A háttérben a csádi misszió körüli vita áll. Magyar Péter miniszterelnök bejelentése szerint a kormány védelmi kabinetje két, az Alkotmányvédelmi Hivatal belső vizsgálatáról készült jelentést tárgyalt, ezek egyike a csádi missziót is felülvizsgálja. Havasi Bertalan, Orbán Viktor szóvivője azt állította, hogy a kormányfő saját miniszterétől kérdezze meg a történteket, mert szerinte Ruszin-Szendi vezérkari főnökként indította el és felügyelte a folyamatot.",
+        "A lap több korábbi felvételt is idéz. Egy 2024 áprilisi interjúban a miniszter a nemzeti érdekekkel és a katonai tapasztalatszerzéssel érvelt a csádi küldetés mellett. Egy ATV-interjúban arról beszélt, hogy Csádban Magyarország önálló szerepet vállalhatott volna. A lap összefoglalója szerint a miniszter szombat esti bejegyzésében továbbra is tagadta, hogy ő kezdeményezte volna a konkrét csádi missziót."
+      ],
+      "cav": "A dokumentum keltezése csak feltételezett, és a forrás nem közli, ki készítette a szöveget. A Magyar Nemzet konzervatív hetilap, a bemutatott iratok és a visszaemlékezések értelmezése tehát nem független. A ghánai együttműködésről szóló 2022-es és 2023-as levélváltásra csak az összefoglaló utal, a részleteit a cikk nem ismerteti.",
+      "op": "Ha egy katonai misszió célját és tervezőit csak iratok és egymásnak ellentmondó interjúk alapján lehet követni, az nem belső ügy, hanem közpénz- és felelősségkérdés. A katonák életét érintő döntések gazdái nyilvánosan vállaljanak felelősséget, és a vizsgálat eredményei is nyilvánosak legyenek.„]",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/itt-vannak-az-iratok-ruszin-szendi-romulusz-javasolta-a-magyar-katonak-afrikai-misszioit1"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-501a1e1a83f25cf085",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T16:04:45+00:00",
+      "t": "Iratok szerint már 2022-ben konkrét nigeri katonai terveket készített a Honvédség, Ruszin-Szendi Romulusz idején",
+      "s": "A Konfront birtokába került dokumentumok szerint a Magyar Honvédség vezetése már 2022-ben konkrét terveket dolgozott ki Nigerre, a jelenlegi honvédelmi miniszter pedig akkoriban maga is szorgalmazta a magyar katonák bevetését. A Világgazdaság a lap értesülését közvetíti, ezért az iratok hitelessége és teljessége még nem független ellenőrzés eredménye.",
+      "p": [
+        "A Világgazdaság a Konfront közlése alapján számol be arról, hogy újabb iratok kerültek elő a Magyar Honvédség afrikai szerepvállalásának előkészítéséről. Eszerint Ruszin-Szendi Romulusz vezérkari főnökként konkrét katonai felajánlást tett Nigerre, más afrikai országokkal kapcsolatban pedig szintén együttműködést kezdeményezett.",
+        "Az egyik dokumentum egy 2022. május 5-én Berlinben felvett tárgyalási jegyzőkönyv. Ebből az derül ki, hogy a miniszter egy hónappal korábban a német féllel arról beszélt, hogy hatvan különleges műveleti katonát ajánlana fel a nigeri GAZELLE-művelet támogatására. A jegyzőkönyv szerint a magyar katonák elsősorban közvetlen harci feladatokat láthattak volna el.",
+        "A német javaslat szerint Magyarország egyedül vagy partnerekkel együtt segíthetett volna az egyik nigeri partnerzászlóaljnak, illetve speciális kiképzőkkel támogathatta volna a helyi erők felkészítését. Az érintett források szerint Németország ebből a célból 45 millió eurót különített el egy zászlóalj és egy különleges műveleti iskola felállítására és felszerelésére. A jegyzőkönyv a későbbi közös akciók lehetőségét is felvetette, és arra hivatkozott, hogy a helyi alakulatok megerősítése a terrorizmus és a menekülthullámok visszaszorításában segíthetett volna.",
+        "A Konfront értesülése szerint egy hatoldalas honvédségi prezentáció már önálló magyar missziót vázolt fel. Ez eljutott Szalay-Bobrovniczky Kristóf akkori honvédelmi miniszterhez is, a felszerelést pedig a dokumentum szerint Magyarország finanszírozta volna. Az anyag Ghánát és a Takuba-művelet nigeri szálát is említette. Egy brit levél, amelyet Sir Tony Radakin brit vezérkari főnök írt 2023. február 15-én, köszönetet mond Ruszin-Szendi korábbi javaslatáért, ugyanakkor jelzi, hogy London nem tervez különleges erőkkel végrehajtott akciót Ghánában.",
+        "A lap bemutatott egy feltehetően 2021-ben készült stratégiai anyagot is, amelyben a külföldi szerepvállalás külön pontként szerepel. Ezek alapján a honvédség vezetése több éven át keresett lehetőséget magyar katonai jelenlétre több afrikai országban.",
+        "A jelenlegi miniszter szerint a mali misszió után valóban kutatott új lehetőségeket, ez azonban nem jelentette konkrét művelet elindítását. Állítása szerint később a nigeri felmérés leállítását javasolta, a további tervezés pedig a vezérkartól a Karmelitába került. Szalay-Bobrovniczky Kristóf ezzel szemben úgy fogalmaz, hogy az afrikai ötletet Ruszin-Szendi és csapata vetette fel szakmai javaslatként.",
+        "Korábbi megszólalásai sem illeszkednek könnyen a mostani érveléshez. A Magyar Nemzet által felidézett felvételek szerint Ruszin-Szendi 2021 decemberében személyesen látogatta meg a Maliban szolgáló katonákat, 2022 januárjában pedig a Száhel-övezeti részvételt magyar érdeknek nevezte. A 2024 áprilisában készült Ultrahang-interjúban, már a vezérkari főnöki posztjáról való felmentése után, a csádi lehetőséget „csodának” nevezte. Az iratok a nigeri és ghánai egyeztetésekben betöltött szerepét alátámasztják, de önmagukban nem bizonyítják, hogy a csádi misszió elindítása is az ő döntése volt."
+      ],
+      "cav": "A történet egy hírportál forrásán alapul, amely saját értesülésekre, valamint a Konfront és a Magyar Nemzet korábbi közléseire hivatkozik, így a dokumentumok eredetét és teljességét nem tudtuk közvetlenül ellenőrizni. A források nem mondják meg, ki és mikor juttatta el az iratokat, és az érintettek érvelése a csádi misszió kezdeményezéséről továbbra is ellentmond egymásnak.",
+      "op": "Ha egy katonai misszió előkészítése évekig zajlik, a közvéleménynek joga van tudni, ki mit javasolt és ki hozta a végső döntést. A Honvédség költségvetése közpénz, és a nigeri vagy csádi terv sorsát nem a politikai mentegetőzés, hanem a dokumentumok nyilvános ellenőrzése döntheti el. Mit takar valójában a kezdeményezés fogalma, és ki vállal ezért felelősséget?",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/kozelet/2026/12/ruszin-szendi-romulusz-honvedseg-afrika-misszio-niger"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0f78aead481eaa162d",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T15:58:27+00:00",
+      "t": "Borics Mihály bocsánatot kért a parlamentben elhangzott trágárságért",
+      "s": "A Tisza képviselője káromkodással fejezte be a felszólalását a hétfői Országgyűlési ülésen, majd a KDNP alelnökének felszólítására bocsánatot kért. A honvédelmi tárcával kapcsolatos kérdésére a minősített információk miatt nem kapott érdemi választ.",
+      "p": [
+        "A hétfői parlamenti ülésen Borics Mihály, a Honvédelmi és Rendvédelmi Bizottság alelnöke Ruszin-Szendi Romulusz honvédelmi miniszterhez intézett kérdéseket. Az általa említett témák között szerepelt a honvédelmi tárcánál végzett átvilágítás eredménye, az előző vezetés célja Csádban és Nigerben, Orbán Gáspár hatásköre, valamint az előkészítés során esetleg előforduló szabálytalanságok.",
+        "A kérdések után Borics egy trágár kifejezést használt, amelyet Havasi Balázs képviselőtársának címzett. Latorczai Csaba, az Országgyűlés KDNP-s alelnöke szóvá tette a szót, amely a szerint a mikrofonon keresztül is hallatszott, és bocsánatkérést kért az Országgyűlés tekintélyének védelmében.",
+        "Borics bocsánatot kért, és azt mondta, hogy a szóhasználat a saját időbeosztásával függött össze: a felszólalása kicsúszott az időkeretből, így az önkritika is része volt a megnyilvánulásnak.",
+        "Ruszin-Szendi a közlések szerint nem tudott érdemben válaszolni a kérdésekre, mivel azok minősített információkra vonatkoztak."
+      ],
+      "cav": "A cikk nem közli, mit tartalmazott az átvilágítás, és nem derül ki, milyen szabálytalanságokra utal Borics. Az ülés menetéről a beszámoló egyetlen forrásra támaszkodik, a bocsánatkérés magyarázata pedig Borics saját értelmezése.",
+      "op": "A parlamentben a kérdések tartalma nem lehet másodlagos a hangnem mögött. Ha egy honvédelmi átvilágítás eredménye titkosítás mögé kerül, a nyilvánosság ellenőrzési joga szenved, és a képviselőknek kötelességük ezt számon kérni.",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/elet/20261207_borics-mihaly-baszd-meg-felszolalas-kepviselo-parlament"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-8ad25d84fbe902f4cb",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T15:50:17+00:00",
+      "t": "Menesztették a Baleseti Központ főigazgatóját két héttel az ápolói felmondások után",
+      "s": "Dr. Viola Árpádot december 8-i hatállyal felmentették a Budapesti Dr. Manninger Jenő Baleseti Központ éléről. Az indokot nem közölték, a lépés azonban alig két héttel azután történt, hogy az intenzív osztály ápolóinak közel fele felmondását nyújtotta be.",
+      "p": [
+        "Hétfő délután Tótth Árpád országos kórház-főigazgató jelentette be, hogy Viola Árpád a Baleseti Központ főigazgatói posztjáról távozik. Az Economx beszámolója szerint hivatalos magyarázat nem hangzott el.",
+        "A háttérben a trauma-intenzív osztály ápolóinak november közepi lépése áll. Tizenhárom szakdolgozó nyújtotta be felmondását, akik a közvetlen betegellátásban dolgozók nagyjából felét tették ki. A 27–28 szakápolóból tehát közel a fele távozott volna.",
+        "Viola Árpád szerint a béremelés indokolt, ugyanakkor türelmet kért a végleges ágazati bérrendezés mértékének bejelentéséig. A Magyar Egészségügyi Szakdolgozói Kamara elnöke, Balogh Zoltán viszont nem tartja elegendőnek az emelést, és arra figyelmeztetett, hogy a havi 200–240 órát dolgozók a kiesők pótlását csak óriási terheléssel tudnák vállalni.",
+        "November 24-én megállapodás született. A kórház vezetése az OKFŐ bevonásával vállalta, hogy az intenzív osztály szakdolgozóinak bérét az általános ágazati emeléstől függetlenül is rendezi. A tizenhárom ápoló ennek nyomán maradt a munkahelyén.",
+        "Az ElitMed.hu december 6-i értesülése szerint újabb kilenc ápoló nyújtott be béremelési igényt, egységesen 20 százalékos emelést kérve a megnőtt feladatokra és a betegellátás átalakulására hivatkozva. Ez az információ másodkézből származik.",
+        "Az OKFŐ csupán a személyi változásról tájékoztatott. Eszerint Balázs Péter, az eddigi orvosigazgató kerül megbízott főigazgatóként a Baleseti Központ élére, a végleges főigazgatói posztra pedig rövidesen pályázatot írnak ki."
+      ],
+      "cav": "A menesztés hivatalos indoka nem ismert, így az összefüggés az ápolói tiltakozással csak időbeli egybeesés, nem igazolt ok-okozat. Az újabb kilenc ápoló béremelési igényéről szóló információ másodkézből, az ElitMed.hu közléséből származik.",
+      "op": "Egy vezetői menesztés indoka nélkül a gyanú könnyen ráárnyékol a tényekre. Az OKFŐ-nek nyilvánosan meg kell magyaráznia, miért távozik most a főigazgató, különben a betegek és az ápolók joggal kérdezik, mi áll a döntés hátterében.",
+      "src": [
+        [
+          "Economx",
+          "https://www.economx.hu/magyar-gazdasag/felmentettek-a-baleseti-intezet-foigazgatojat-obsi-okfo-egeszsegugy/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-bda73bd86ffd39b36f",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T15:49:36+00:00",
+      "t": "Dokumentumok szerint Ruszin-Szendi Romulusz több afrikai katonai missziót is szorgalmazott",
+      "s": "A Konfront birtokába jutott iratok alapján a volt vezérkari főnök Nigerben, Ghánában és a Száhel-övezetben is támogatott katonai együttműködéseket. A dokumentumok hitelességét és teljességét a források nem igazolják önállóan.",
+      "p": [
+        "A Magyar Honvédség afrikai szerepvállalása körüli politikai vitában újabb iratok kerültek nyilvánosságra. A Konfront szerint a dokumentumok azt mutatják, hogy Ruszin-Szendi Romulusz vezérkari főnökként több afrikai katonai együttműködési lehetőséget is támogatott. A lap szerint ezek nem általános külpolitikai kijelentések, hanem konkrét tárgyalásokról és tervekről szólnak.",
+        "Az egyik legfontosabb irat egy 2022. május 5-én kelt tárgyalási jegyzőkönyv, amely egy berlini egyeztetésről készült. A jegyzőkönyv szerint Ruszin-Szendi egy 2022 áprilisi berlini látogatásán 60 magyar különleges műveleti katona biztosítását ajánlotta fel a német vezetésű GAZELLE-művelet támogatására. A németek azonban inkább a nigeri hadsereg fejlesztésében láttak lehetőséget, és a magyar részvételt a helyi alakulatok kiképzésére és felszerelésére javasolták.",
+        "A Konfront egy hatoldalas, „Nem nyilvános!” jelölésű prezentációt is bemutatott. A lap információi szerint ez Ruszin-Szendi és helyettese, Sándor Zsolt elképzeléseit tartalmazta. Az anyag önálló magyar katonai szerepvállalást vázolt fel Nigerben, közvetlen együttműködéssel a nigeri féllel, a felszerelés magyar finanszírozásával.",
+        "Ghánával kapcsolatban a Konfront Sir Tony Radakin brit vezérkari főnök 2023. február 15-i levelét említi, amely Ruszin-Szendi egy korábbi, december 14-i levelére válaszolt. A brit admirális megköszönte a ghánai együttműködésre tett javaslatot, de a lap szerint a válaszából az derül ki, hogy London nem tervez ott különleges műveleti akciókat. A Mali és Csád körüli ügyekben a forrás Ruszin-Szendi 2021-es maliai látogatására, egy 2022-es szakmai beszélgetésre és egy 2024-es ATV-interjúra hivatkozik, amelyben a csádi misszióról is beszélt, és ezt mondta: „ott kell lenni”.",
+        "Az Origo ugyanerről a dokumentumcsomagról számolt be, de a részletei eltérnek a Konfront szövegétől. Az Origo szerint a berlini feljegyzés tizenkét partnerzászlóalj egyikének támogatását említette, és felvetette a Hungary Helps program igénybevételét is. Ugyancsak az Origo szerint a prezentáció Szalay-Bobrovniczky Kristóf honvédelmi miniszterhez is eljutott. Ezeket az állításokat a forrásokban más outlet nem erősíti meg.",
+        "A dokumentumok szerint Ruszin-Szendi vezérkari főnökként aktívan keresett afrikai együttműködési lehetőségeket, és ezekről német és brit partnerekkel is egyeztetett. Arról azonban a források nem szólnak, hogy Ruszin-Szendi hogyan reagált a vádakra, illetve hogy ezek a tervek végül mi módon kerültek végrehajtásra vagy elutasításra."
+      ],
+      "cav": "Az iratokat egyetlen lap, a Konfront mutatta be, a többi forrás ennek átvétele vagy átfogalmazása. Ruszin-Szendi vagy a honvédség álláspontja nem szerepel az anyagban, az Origo részletei pedig nem egyeznek a Konfront szövegével. A dokumentumok hitelességét és teljességét ezek alapján nem lehet ellenőrizni.",
+      "op": "Az ilyen iratok nem a politikai ellenfelek fegyverei, hanem a közvélemény eszközei. Ha egy vezérkari terv önálló magyar katonai misszióról szólt, az adófizetőknek joguk van tudni, mibe került volna és ki döntött róla. A kormánynak most saját korábbi ígéreteit kell mérnie: miért nem kerültek teljes egészében nyilvánosságra a dokumentumok?",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/ruszin-szendi-szorgalmazta-az-afrikai-missziot"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/ruszin-szendi-romulusz-niger-csadi-misszio"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/07/csad-niger-afrika-katonai-misszio-ruszin-szendi-romulusz-magyar-honvedseg/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-c101b0739be6dc8573",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T15:16:00+00:00",
+      "t": "Felmentették a Budapesti Dr. Manninger Jenő Baleseti Központ főigazgatóját a bérvita közepén",
+      "s": "Tótth Árpád országos kórház-főigazgató december 8-i hatállyal felmentette Viola Árpádot, a Budapesti Dr. Manninger Jenő Baleseti Központ főigazgatóját. A döntés a novemberi ápolói felmondási hullám után született, amely a bérezés körüli feszültségeket állította a figyelem középpontjába.",
+      "p": [
+        "Az Országos Kórházi Főigazgatóság közleménye szerint Tótth Árpád országos kórház-főigazgató 2026. december 8-i hatállyal felmentette főigazgatói tisztségéből dr. Viola Árpádot, a Budapesti Dr. Manninger Jenő Baleseti Központ vezetőjét. A központot korábban Országos Baleseti és Sürgősségi Intézetként, illetve Országos Baleseti Intézetként is emlegették. A megbízott főigazgatói feladatokat Balázs Péter, az intézmény eddigi orvosigazgatója veszi át, a főigazgatói állásra pedig rövidesen pályázatot írnak ki.",
+        "A leváltás előzményeként novemberben az intézmény intenzív osztályán 13 ápoló nyújtotta be felmondását. A HVG és az Index beszámolója szerint az érintettek azzal indokolták lépésüket, hogy más intézményekben ugyanazért a munkáért bruttó 180–260 ezer forinttal többet kaphatnak. Hegedűs Zsolt egészségügyi miniszter a bérjegyzékekre hivatkozva úgy fogalmazott, hogy a bérezési szabályok maguk is feszültséget kelthetnek, hiszen egy bérsávon belül nagy különbségek vannak az alsó és a felső határ között.",
+        "A helyzet ezzel nem zárult le. A HVG szerint a traumatológiai intenzív osztályon dolgozó ápolók közel fele adta be felmondását, és a hétfői egyeztetésen már egészségügyi államtitkár és az országos kórház-főigazgató is részt vett a megoldáskeresésben. Az Index szerint további kilenc fekvőbetegosztály ápolói és vezető ápolói 20 százalékos béremelést kértek, a munkaterhelésre, az átszervezésekre és a betegellátásban történt változásokra hivatkozva.",
+        "Viola Árpád korábban a HVG-nek azt mondta, hogy szeptember óta foglalkoznak a béremelési igénnyel, és türelmet kért az ágazati bérrendezés hivatalos bejelentéséig. Idézete szerint a kórház „minden rendelkezésére álló erőforrást” mozgósít a biztonságos betegellátás és a dolgozók megtartása érdekében.",
+        "A hivatalos közlemény nem nevezte meg a felmentés pontos okát. A Menedzsment Fórum a felmondásokat lehetséges indokként említi, ez azonban értelmezés, nem megerősített tény. Ugyanez a portál arról is beszámolt, hogy a kórház egy héttel a felmondási hír után azt közölte: a 13 szakápoló mégis marad, bérüket pedig felzárkóztatták a más budapesti intézetekben azonos beosztásban dolgozók béréhez."
+      ],
+      "cav": "A kórház későbbi megállapodásáról és a 13 ápoló maradásáról csak a Menedzsment Fórum számolt be, a többi forrás ugyanerről nem ír, a HVG pedig még bizonytalan helyzetről tudósított. A felmentés okát a közlemény nem rögzíti, a felmondásokat csak feltételezett indokként említik. A forrásokban a felmondók száma is eltér: 13 ápoló szerepel egy intenzív osztályon, míg a HVG szerint a traumatológiai intenzív osztályon az ápolók közel fele mondott fel.",
+      "op": "Egy főigazgató távozása önmagában nem oldja meg a bérrendszer igazságtalanságát. Közpénzből működő kórházban az átláthatóság azt kívánja, hogy a leváltás valódi okát a fenntartó nyíltan kimondja, és ne csak sejtetésekre hagyatkozzunk.",
+      "src": [
+        [
+          "Menedzsment Fórum",
+          "https://mfor.hu/cikkek/egeszsegugy/elkultek-az-orszagos-baleseti-intezet-foigazgatojat.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261207_orszagos-baleseti-intezet-viola-arpad-igazgato-felmentes"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/07/orszagos-baleseti-intezet-balazs-peter-foigazgato-palyazat-viola-arpad-felmentes/"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/baleseti-kozpont-foigazgatovaltas/33khsjz"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/baleseti-kozpont-viola-arpad-felmentese"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/07/felmentette-az-okfo-igazgatoja-a"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/07/kirugtak-a-baleseti-kozpont-foigazgatojat-miutan-tobb-mint-20-apolo-majdnem-felmondott-berfeszultsegek-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ],
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/felmentettek-a-baleseti-kozpont-foigazgatojat-194468"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-96dc7d71d4799c8ecb",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T14:46:05+00:00",
+      "t": "Sugárfelderítő repülőgépet vezényelt Európába az USA a szarovi robbanás után",
+      "s": "Az Egyesült Államok a Boeing WC-135R Constant Phoenix típusú sugárfelderítő gépet küldte Európába, egy nappal azután, hogy Oroszországban a szarovi nukleáris központban halálos balesetet jelentettek be. A repülés összefüggését egyelőre senki sem igazolta.",
+      "p": [
+        "Az Egyesült Államok Európába vezényelte a Boeing WC-135R Constant Phoenix típusú sugárfelderítő repülőgépét. A Meduza a Flightradar24 repüléskövető adatai alapján arról számolt be, hogy a gép a nebraskai Offutt légibázisról indult, és december 6-án, vasárnap reggel a nagy-britanniai Mildenhall légibázison landolt, amelyet az amerikai légierő is használ.",
+        "A gép útnak indulása időben egybeesik a Nyizsnyij Novgorod-i területen található szarovi nukleáris központban történt eseménnyel. Az Origo szerint az intézmény sajtószolgálata egy lőportöltet felrobbanásáról és az azt követő tűzről számolt be, az incidensben öt ember meghalt. A központ közlése alapján a nukleáris anyagokat tároló területeket nem érintette az eset.",
+        "A HVG beszámolója szerint az Oroszországi Szövetségi Nukleáris Központ hagyományos lőportöltet robbanásáról beszélt, és azt állította, hogy az eset a lakosságra és a környezetre nem jelentett veszélyt, sugárzási következményei sincsenek. Az orosz álláspont szerint a baleset hagyományos lőszereket gyártó üzemben történt, és semmi köze nincs a nukleáris fegyverekhez. Ezeket az állításokat a források nem tudták függetlenül ellenőrizni.",
+        "A HVG idézte Hamish de Bretton-Gordont, a brit hadsereg nukleáris erőinek korábbi parancsnokát, aki óvatosságra intett a moszkvai közlésekkel szemben. A Nyugat a csernobili katasztrófa óta nem feltétlenül hisz az orosz hatóságoknak, írta a lap.",
+        "A WC-135 Constant Phoenix gépeket arra tervezték, hogy levegőmintákkal mutassák ki a radioaktív anyagokat. Elsősorban nukleáris kísérleteket figyelnek velük, de a csernobili és a fukusimai atomerőmű-baleset következményeinek vizsgálatában is használták őket. A HVG szerint az amerikai légierőnek három ilyen gépe van, és a most Európába érkezett ezek egyike.",
+        "Az Origo szerint egyelőre nem ismert, hogy a repülőgép Európába vezénylése összefügg-e a szarovi történtekkel. A források nem közölték, pontosan milyen feladattal érkezett a gép, és arra sem tértek ki, hogy a hivatalos oroszországi tájékoztatás milyen mértékben egyezik a valósággal."
+      ],
+      "cav": "A repülés célját egyik forrás sem erősítette meg, a repülési adatokat a Meduza közvetítette. Az orosz hatóságok magyarázata független megerősítés nélkül szerepel, a forrásai pedig a baleset leírásában is eltérnek: az egyik halálos incidensről, a másik súlyos üzemi balesetről ír.",
+      "op": "Öt halott mellett az a kérdés, mennyire ellenőrizhető a hivatalos tájékoztatás. Ha egy nukleáris központ és a moszkvai hatóságok állításait senki nem tudja függetlenül megvizsgálni, a bizonytalanságot nem a külföldi repülőgép, hanem az átláthatatlanság táplálja.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/nagyvilag/2026/12/sugarfelderito-repulogep-szarov-robbanas"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/vilag/20261207_sugarfelderito-gep-szarovi-nuklearis-kozpont-baleset"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-3d88577355d5706764",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T14:03:00+00:00",
+      "t": "Paks II.: a kormány döntése csúszik, a tavaszi határidő lehet a legkorábbi",
+      "s": "A Paks II. beruházás jövőjéről szóló kormányzati döntés a korábban tervezettnél későbbre tolódhat. A Pénzcentrum a TASZSZ és a Forbes értesüléseire támaszkodva számolt be a csúszásról.",
+      "p": [
+        "Az orosz TASZSZ hírügynökség információi szerint a kabinet a tervezettnél később, a 2027-es év első harmadában dönthet a projekt sorsáról. Eredetileg az év végére számítottak a határozatra.",
+        "A tavasszal hivatalba lépett kormány átfogó felülvizsgálatot végez. Azt vizsgálja, valóban szükség van-e két új nagy teljesítményű reaktorra, és megtartsák-e az orosz Roszatomot kivitelezőként. Ugyanilyen kérdés, hogy csökkenthetők-e a költségek, vagy le lehet-e cserélni a fővállalkozót.",
+        "A Forbes szerint a Paks II. Zrt. új vezetése már közölte a késedelmet a fővállalkozó orosz Atomsztrojekszport munkatársaival. A legutóbbi egyeztetésen a megrendelő azt jelezte, hogy a munkák egyelőre mehetnek tovább, a jövő évi költségvetés pedig fedezi a szükséges összegeket. A csúszás okaként a lap a vezetés által elindított belső átvilágítást jelöli meg, amely a vártnál bonyolultabbnak és hosszabbnak bizonyult.",
+        "Alekszej Lihacsov, a Roszatom vezérigazgatója korábban panaszolta, hogy az orosz cégnek nincs közvetlen kapcsolata az új magyar kormánnyal. A Gazdasági és Energetikai Minisztérium diplomáciai úton azt üzente, hogy nyitottak a párbeszédre, de a valódi tárgyalások elkezdéséhez még időre van szükségük.",
+        "A végső döntést Magyar Péter miniszterelnök hozza meg, miután Kapitány István gazdasági és energetikai miniszter benyújtja a vizsgálat alapján készült javaslatokat. A forrásokban szereplő 2014-es szerződések felmondása súlyos kötbérfizetéssel járhat, ezt a kormánynak is figyelembe kell vennie.",
+        "A projekt eredeti célja a paksi atomerőmű kapacitásának közel megduplázása volt, 4400 megawattra, a 2030-as évek első felére."
+      ],
+      "cav": "A beszámoló túlnyomórészt a TASZSZ és a Forbes közléseire épül, a kormány álláspontja csak közvetett, diplomáciai csatornákon keresztül jelent meg. A kötbérek összegéről a források nem közölnek számot, a döntés pontos időpontja sem végleges.",
+      "op": "A Paks II.-t a 2027-es költségvetés finanszírozza, így a késlekedés és a szerződéses kockázatok az adófizetőket is érintik. A kormánynak nyilvánosan meg kell mutatnia az átvilágítás eredményeit és a kötbérek lehetséges mértékét, mert a döntés elhalasztása nem mentesíti a hatalmat a számadás alól.",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/gazdasag/20261207/ujabb-fordulat-paks-ii-ugyeben-a-vartnal-kesobb-donthet-a-kormany-a-beruhazas-sorsarol-1210340"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-cfcfb46eb3f7b4ef41",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T13:58:19+00:00",
+      "t": "Karácsonyi felmérés: a nők viselik a készülődés nagyobb részét, a magyarok saját magukat ritkán kényeztetik",
+      "s": "Egy több mint kétezer magyarországi válaszadóval készült kutatás szerint a megkérdezettek közel harmadának az ünnepi időszak stresszt vagy kimerültséget okoz. Az eredményeket a Femina karácsonyi összeállítása ismertette.",
+      "p": [
+        "Az ünnep előtti napokat a legtöbben a bevásárlás, a szervezés és a rokonok óhajainak teljesítése tölti ki. Ennek árnyékában sokan fáradtan igyekeznek megfelelni az elvárásoknak, miközben a saját szükségleteiket gyakran félreteszik. Ezt a képet rajzolja ki a Femina karácsonyi összeállításában bemutatott felmérés, amelyet reprezentatívnak neveznek, a mintavétel részleteit azonban a közlés nem fejti ki.",
+        "A válaszadók többsége szerint a teendők túlnyomó része rá marad. A különbség a nemek között szembetűnő: a nők 71 százaléka mondta, hogy ő viszi a feladatok nagyobbik részét, a férfiaknál ez az arány 31 százalék. Stresszesnek a nők 21, a férfiak 12 százaléka nevezte a karácsony előtti hetekben átélt érzéseit.",
+        "A leggyakrabban említett érzés az öröm és az izgatottság, 27 százalékkal. Mégis a megkérdezettek közel harmada inkább megterhelőnek találja ezt az időszakot. Szinte minden ötödik válaszadó úgy véli, hogy róla senki sem gondoskodik, miközben a legtöbben a párjukról, gyermekeikről, szüleikről vagy nagyszüleikről gondoskodnak. Csupán 7 százalék mondta, hogy senkiről sem visel gondot az ünnepek alatt.",
+        "A feltöltődést a közlés szerint nem a nagy kiadások hozzák meg. A legfontosabbnak a szeretteikkel töltött időt, a saját magukra fordított figyelmet és néhány teendő elengedését tartják. A megkérdezettek 82 százaléka azt szeretné, ha családtagjai és barátai jobban megbecsülnék, és több idő jutna a pihenésre. Vagyis mások számára kérnék azt a törődést, amelyet magukkal szemben ritkán gyakorolnak.",
+        "Az önajándékozás még nem vált általánossá. A magyarok 44 százaléka vett már magának karácsonyi ajándékot, de ez csupán 7 százaléknál lett évről évre visszatérő szokás. Mindössze 8 százalék gondolja úgy, hogy az ilyen ajándékozás ellentmond az ünnep szellemiségének.",
+        "A kapott meglepetések fogadtatása sem mindig felhőtlen. A megkérdezettek 35 százaléka időnként vagy minden évben kap olyan ajándékot, amely nem nyeri el a tetszését. A válaszadók fele inkább csak tettetett örömmel reagál, 12 százalék viszont nyíltan bevallotta már, hogy nem tetszik neki az, amit kapott.",
+        "Sokan a pontos útmutatásban találják meg a megnyugvást: 44 százalék mondta, hogy könnyebb így, és csupán 16 százalék félti a meglepetés élményét. Mégis a megkérdezettek fele kényelmetlenül érzi magát, ha a saját kívánságát kell kimondania, ezért inkább célozgatnak. Akik mégis meglepetésre vágynak, főként gyakorlati, valóban szükséges dolgokat várnak, de az érdeklődési körükhöz kapcsolódó vagy érzelmi értékű ajándékokat is szívesen fogadnak."
+      ],
+      "cav": "Az adatok egy női magazin karácsonyi összeállításából származnak. A megbízót, a kérdezés idejét és a mintavétel módszerét a szöveg nem részletezi, így a reprezentativitás állítása nem ellenőrizhető. Az eredmények a kutatást közvetítő összeállítás szerint szerepelnek, az eredeti felmérés nem áll rendelkezésre.",
+      "op": "A számok szerint a karácsonyi teher aránytalanul a nőknél csapódik le, és ez nem pusztán magánügy, hanem a háztartás egyenlőségének kérdése. A terhek ritkán látszanak, ezért senki sem tudja, mennyit visz a másik. Ideje ezt a számlát az ünnep előtt nyíltan megbeszélni, nem utólag, a kimerülés után.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/karacsonyi-vagyak-felmeres-a-magyarokrol"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ecc56e198c44ed7736",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T13:49:35+00:00",
+      "t": "Egy újabb felvétel szerint Ruszin-Szendi Romulusz elismerte, hogy részt vett a csádi misszió tervezésében",
+      "s": "Egy most előkerült felvételen a volt vezérkari főnök a csádi katonai misszió mellett érvelt, és elismerte, hogy részt vett a művelet előkészítésében. Az Origo a Patrióta által közzétett anyagra hivatkozva számolt be erről.",
+      "p": [
+        "A Patrióta felvételén Rónai Egon műsorvezető a csádi katonai missziótól kérdezte Ruszin-Szendi Romuluszt, aki maga is elismerte, hogy a művelet tervezésében szerepet vállalt. Az Origo szerint a volt vezérkari főnök hosszabb folyamatról beszélt, amelynek során olyan műveleti területeket kerestek, ahol szükség lehet magyar katonákra.",
+        "A cikk szerint a két évvel ezelőtti interjúban Ruszin-Szendi részletesen érvelt az afrikai katonai jelenlét mellett. Ezek között szerepelt a fiatalabb katonai generáció műveleti tapasztalatszerzése, valamint a migrációs válság helyben történő kezelése.",
+        "Indokként említette a szövetségesek támogatását és a magyar nemzeti érdekek érvényesítését is. A lap szerint a felvétel azért figyelemre méltó, mert Ruszin-Szendi itt már nem csupán nemzeti és gazdasági érdekekről beszélt, hanem a saját szerepéről is a misszió előkészítésében.",
+        "Az Origo közlése szerint a volt vezérkari főnök ezt a szerepvállalást később már tagadja. Hogy pontosan mit tagad és mikor, a cikk alapján nem derül ki."
+      ],
+      "cav": "Az Origo a Patrióta által közzétett felvételre hivatkozik, így az információ másodkézből származik, a teljes felvétel és annak hitelessége a cikkből nem ellenőrizhető. A tagadás részleteiről és a két évvel ezelőtti interjú pontos dátumáról a forrás nem közöl konkrétumot.",
+      "op": "A kérdés nem az, hogy a csádi misszió jó-e, hanem az, hogy a közpénzen és magyar katonák életén folytatott döntések mögött ki áll és mit ígért. Ha a felelős vezető később ellentmondani látszik korábbi szavainak, a közvéleménynek joga van tudni, melyik változat igaz. Erre nyílt, dokumentált magyarázat kell, nem hallgatás.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/ruszin-szendi-romulusz-szerepvallalas-felvetelafrika"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0ec645e1ead1687767",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T13:19:00+00:00",
+      "t": "Csütörtökön ülésezik a nemzetbiztonsági bizottság a csádi misszió és a titkosszolgálatok ügyében",
+      "s": "Az Országgyűlés nemzetbiztonsági bizottsága december 10-én tart ülést a csádi katonai misszióról és az Alkotmányvédelmi Hivatal esetleges visszaéléseiről. A Tisza Párt két korábbi nemzetbiztonsági jelentés titkosításának feloldását kezdeményezte.",
+      "p": [
+        "Az Országgyűlés nemzetbiztonsági bizottsága csütörtök reggel 9 órakor ülésezik. A napirenden a csádi katonai misszió körülményei és az Alkotmányvédelmi Hivatal működésével kapcsolatos esetleges visszaélések szerepelnek. Az információkat a Telex beszámolója szerint Apáti István, a bizottság Mi Hazánk által delegált elnöke ismertette sajtótájékoztatón.",
+        "Apáti István meghívta Tóth Pétert, Magyar Péter nemzetbiztonsági főtanácsadóját, és elvárja a KNBSZ és az AH főigazgatóinak részvételét is. Indoklása szerint mindkét napirendi pont érintheti a két szervezet tevékenységét.",
+        "A háttérben Magyar Péter miniszterelnök hétfői parlamenti felszólalása áll, amelyben bejelentette: a Tisza Párt két korábbi nemzetbiztonsági jelentés titkosításának feloldását kezdeményezi. Az egyik a magyar katonai jelenlétet és a tervezett csádi missziót, a másik az Alkotmányvédelmi Hivatal működését és esetleges politikai célú felhasználását vizsgálja.",
+        "A miniszterelnök ugyanakkor hangsúlyozta, hogy nemzetbiztonsági érdekre hivatkozva a dokumentumok teljes tartalma nem hozható automatikusan nyilvánosságra, egyes részekről a bizottság dönthet. Apáti István szerint csak azok az információk válhatnak nyilvánossá, amelyeknél a titokgazdák feloldják a titoktartási kötelezettséget. Az elnök kevésnek tartja annak esélyét, hogy az ülés után a résztvevők részletesen tájékoztatják a sajtót.",
+        "Magyar Péter Szalay-Bobrovniczky Kristóf állításaira reagálva is megszólalt, és a csádi misszióval kapcsolatos megjegyzést tett. A forrás ennek részleteit nem közli, így az ellentmondások tisztázása az ülés eredményétől függ."
+      ],
+      "cav": "A bizottsági ülés összehívásának kezdeményezőiről a források eltérnek: a HVG összefoglalója a Tisza-tagokat nevezi meg, a cikk szövege szerint az ülést Apáti István jelentette be. A Magyar Hang összefoglalója csak a főtanácsadó meghívását említi. A jelentések tartalmát egyik forrás sem ismerteti, a miniszterelnöki állításokat pedig nem ellenőrizték.",
+      "op": "Ha egy nemzetbiztonsági jelentés titkosítását a kormányoldal maga kéri feloldani, de a teljes tartalom mégsem lesz nyilvános, a polgárok joggal kérdezik, mit akar elrejteni. A bizottságnak ezért nyilvánosan meg kell indokolnia, mely részek maradnak titkosak és miért, különben a parlamenti ellenőrzés csak látszat marad.",
+      "src": [
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/osszehivtak-a-nemzetbiztonsagi-bizottsagot-csutortokre-194464"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261207_csutortok-nemzetbiztonsagi-bizottsag-csadi-misszio-titkosszolgalatok-mukodese-vizsgalat"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-d3524ed3bfaeff3f33",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 7.",
+      "published_at": "2026-12-07T16:45:00+00:00",
+      "t": "Baka András mérlegeli, hogy leváltja-e a Kúria elnökét, az OBT hat tagja és egy további bíró kérésére",
+      "s": "A Sándor-palota szerint Baka András köztársasági elnök alaposan megvizsgálja, kezdeményezi-e Varga Zs. András Kúria-elnök leváltását. A kérést az Országos Bírói Tanács hat tagja és egy másik bíró juttatta el az államfőhöz.",
+      "p": [
+        "Hétfői megkeresésünkre a Sándor-palota azt közölte, hogy Baka András államfő a Kúria elnökének ügyét körültekintően elemzi. Az ügyben született döntését a megfelelő időben nyilvánosságra hozza, konkrét határidőt azonban nem jelölt meg.",
+        "A kezdeményezés előzménye, hogy decemberben az Országos Bírói Tanács (OBT) tagjai közül többen fordultak az államfőhöz Varga Zs. András visszahívását kérve. A Sándor-palota válasza szerint hat OBT-tag közös beadvánnyal kereste meg Baka Andrást, egy további bíró pedig egyénileg, így összesen hét bíró szólalt meg az ügyben.",
+        "A bírák érvelése szerint a Kúria elnöke korábban törvénysértő módon nevezett ki bírósági vezetőket. Azzal is vádolják, hogy a szakmai irányítást az elnökhelyetteseire bízta, mindezt saját befolyása erősítése érdekében. Ezek az állítások a beadványt benyújtó bírák álláspontját tükrözik, a forrásokban nincs olyan megerősítés, amely őket igazolná.",
+        "Az elmozdítás eljárási rendje szerint csak a köztársasági elnök kezdeményezhet, a végső döntést pedig az Országgyűlés hozza meg, kétharmados többséggel. Magyar Péter miniszterelnök a tavaszi kormányváltás óta több, a Fidesz által kinevezett közjogi tisztségviselő távozását várja, a Kúria elnökét is beleértve.",
+        "A kormányfő a múlt pénteki tájékoztatóján alkalmatlannak minősítette a főbírót, és januárra vagy februárra jelezte a távozását. A Kúria ezzel kapcsolatban azt rögzítette, hogy elnöke a miniszterelnöki megnyilatkozásokat soha nem kommentálta, és a tisztsége miatt erre nincs is lehetősége.",
+        "A helyzetet tovább bonyolítja, hogy a testület közelmúltban három tanácselnöke is távozott. A Kúria szerint a lemondások mögött a tanácselnöki kinevezések gyakorlatának eltérő értelmezése áll. Az intézmény szerint a kúriai bírák kinevezései minden esetben törvényesek voltak.",
+        "A három tanácselnök távozásának valódi okairól így kizárólag a Kúria hivatalos magyarázata áll rendelkezésre. Az érintettek saját nyilatkozatai a forrásokban nem szerepelnek."
+      ],
+      "cav": "A törvénysértésre vonatkozó vádak az OBT bíráinak állításai, nem megállapított tények. A három tanácselnök lemondásának okát csak a Kúria magyarázata ismerteti, az érintettek álláspontja nem szerepel. Az államfő döntésének időpontjáról nincs konkrét információ.",
+      "op": "A bírói függetlenség nem egy bírósági vezető magánügye, hanem a jogállam alapja. Baka Andrásnak akkor lesz hiteles a döntése, ha a mérlegelés szempontjait is nyilvánosan megindokolja, nem csak az eredményt közli. Miért kellene a bírák súlyos vádjait zárt ajtók mögött vizsgálni?",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/uzlet/20261207/egyre-nagyobb-a-nyomas-a-kuria-elnoken-baka-andras-merlegeli-a-levaltasat-881944"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/07/sandor-palota-baka-andras-alaposan-merlegeli-az-obt-birok-kereset-varga-zs-andras-levaltasarol"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
     }
   ]
 }
