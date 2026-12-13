@@ -1,0 +1,60 @@
+name: Build Hírpult site (static pages)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/editorial.json'
+      - 'data/news.json'
+      - 'data/legacy.json'
+      - 'scripts/build_site.py'
+      - 'scripts/site/**'
+      - '.github/workflows/build-site.yml'
+  workflow_run:
+    workflows:
+      - "Update Hírpult news (UK daytime, Claude API articles)"
+      - "Update 24.hu news"
+    types: [completed]
+  schedule:
+    # Fallback: ha egy adatfrissítés valamiért nem indította el az építést.
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hirpult-news
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate pages
+        run: python scripts/build_site.py
+      - name: Commit generated pages
+        run: |
+          git add -A -- index.html 404.html .nojekyll assets cikk cikkek rovat tech megyei idojaras kereses feed.xml sitemap.xml robots.txt search-index.json
+          if git diff --cached --quiet; then echo "Nincs változás."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Hírpult: oldalak újragenerálása"
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            if ! git rebase origin/main; then
+              # ütközés generált fájlokon: újraépítés a legfrissebb adatokból
+              git rebase --abort || true
+              git reset --hard origin/main
+              python scripts/build_site.py
+              git add -A -- index.html 404.html .nojekyll assets cikk cikkek rovat tech megyei idojaras kereses feed.xml sitemap.xml robots.txt search-index.json
+              git diff --cached --quiet && exit 0
+              git commit -m "Hírpult: oldalak újragenerálása"
+            fi
+            sleep 5
+          done
+          echo "A push nem sikerült."; exit 1
