@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:52:35.673220+00:00",
+  "updated_at": "2026-12-22T20:00:11.385261+00:00",
   "sources_ok": [
     "Telex",
     "HVG",
@@ -41,7 +41,6 @@
     "Csillagászat",
     "Totalcar",
     "Vezess",
-    "IHO",
     "AIRportal",
     "Magyar Közlöny",
     "Ügyészség",
@@ -98,6 +97,7 @@
     "MLSZ: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
     "Rakéta: ValueError: no recent valid entries",
     "Űrvilág: ValueError: no recent valid entries",
+    "IHO: TimeoutError: The read operation timed out",
     "Honvédelem: HTTPError: HTTP Error 403: Forbidden",
     "Háború Művészete: ValueError: no recent valid entries",
     "Rendőrség: ValueError: no recent valid entries",
@@ -124,6 +124,222 @@
     "enbudapestem.hu: ValueError: no recent valid entries"
   ],
   "items": [
+    {
+      "id": "rss-26c4c4450485022b8a",
+      "r": "Közélet",
+      "m": "",
+      "c": "Telex",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:59:23+00:00",
+      "t": "Ezek voltak 2026 legjobb magyar lemezei",
+      "s": "Beton.Hofi nagyon elkapta a korhangulatot, Krúbi elkészítette élete legsötétebb lemezét, Àbáse a magyar zenei kultúrában ásott mélyre, a Telehold pedig új életet lehelt a hazai alterzenébe. Ezek voltak az idei kedvenceink.",
+      "p": [
+        "Beton.Hofi nagyon elkapta a korhangulatot, Krúbi elkészítette élete legsötétebb lemezét, Àbáse a magyar zenei kultúrában ásott mélyre, a Telehold pedig új életet lehelt a hazai alterzenébe. Ezek voltak az idei kedvenceink."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Telex",
+          "https://telex.hu/after/2026/12/22/2026-legjobb-magyar-lemezei-beton-hofi-abase-krubi-telehold-pogany-indulo-co-lee-don-sea"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-992e337c33cf750ca2",
+      "r": "Közélet",
+      "m": "",
+      "c": "Blikk",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:59:00+00:00",
+      "t": "Átadják Lengyelországnak az M3-ason halálos balesetet okozó sofőrt",
+      "s": "Átadási letartóztatásba került az M3-as autópályán történt tragikus baleset lengyel sofőrje, Robert M., miután a Fővárosi Törvényszék kedden döntést hozott az ügyében. Az augusztus 16-án bekövetkezett balesetben 12 ember életét vesztette, 13-an súlyosan, 25-en pedig könnyebben sérültek meg. A rendőrségi vizsgálatok alapján a sofőr elaludhatott, ez okozhatta a balesetet.",
+      "p": [
+        "Átadási letartóztatásba került az M3-as autópályán történt tragikus baleset lengyel sofőrje, Robert M., miután a Fővárosi Törvényszék kedden döntést hozott az ügyében. Az augusztus 16-án bekövetkezett balesetben 12 ember életét vesztette, 13-an súlyosan, 25-en pedig könnyebben sérültek meg. A rendőrségi vizsgálatok alapján a sofőr elaludhatott, ez okozhatta a balesetet."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/lengyelorszag-halalos-baleset-m3-sofor/h5wmkqs"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-e0a9bee86089f5e639",
+      "r": "Sport",
+      "m": "",
+      "c": "Csakfoci",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:58:43+00:00",
+      "t": "12 ezer milliárdos gigaberuházás, épül a világ legnagyobb stadionja; 37 év börtön Maradona halála miatt - külföldi körkép",
+      "s": "A legfontosabb és legérdekesebb keddi hírek a külföldi foci világából.",
+      "p": [
+        "A legfontosabb és legérdekesebb keddi hírek a külföldi foci világából."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Csakfoci",
+          "https://www.csakfoci.hu/kulfoldi-korkep/12-ezer-milliardos-gigaberuhazas-epul-a-vilag-legnagyobb-stadionja-37-ev-borton-maradona-halala-miatt-kulfoldi-korkep"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-f880538c99ec0ceda5",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Világgazdaság",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:56:45+00:00",
+      "t": "Kapitány István és Kátai-Németh Vilmos most jelentették be, hány vendégmunkást enged be Magyarországra a Tisza-kormány 2027-ben: ennyien kaphatnak foglalkoztatási engedélyt",
+      "s": "A változás harmadik országbeli munkavállalókat érinti.",
+      "p": [
+        "A változás harmadik országbeli munkavállalókat érinti."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/foglalkoztatasi-engedely-valtozas-2027-kapitany-katai"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-323fff7ca154dfd909",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "baon.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:54:08+00:00",
+      "t": "Elhárították a hibát, már fűtés és meleg víz is van a kecskeméti Onkoradiológiai Központban",
+      "s": "A tervek szerint szerdától folytatódhatnak a kezelések.",
+      "p": [
+        "A tervek szerint szerdától folytatódhatnak a kezelések."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/helyi-kozelet/2026/12/csotores-futes-meleg-viz-onkoradiologiai-osztaly-kecskemet"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-a21940a671304189a0",
+      "r": "Közélet",
+      "m": "",
+      "c": "Blikk",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:54:07+00:00",
+      "t": "Fontos változás lép életbe a gyógyszerfelírásban",
+      "s": "Fontos változás lép életbe január 1-jétől a gyógyszerellátásban: a parlament elfogadta azt a törvénymódosítást, amely lehetővé teszi, hogy meghatározott feltételek mellett gyógyszerészek és okleveles, kiterjesztett hatáskörű ápolók is felírhassanak vényköteles gyógyszereket. Az új szabályozás elsősorban a krónikus betegségben szenvedők számára jelenthet segítséget, akiknek külö",
+      "p": [
+        "Fontos változás lép életbe január 1-jétől a gyógyszerellátásban: a parlament elfogadta azt a törvénymódosítást, amely lehetővé teszi, hogy meghatározott feltételek mellett gyógyszerészek és okleveles, kiterjesztett hatáskörű ápolók is felírhassanak vényköteles gyógyszereket. Az új szabályozás elsősorban a krónikus betegségben szenvedők számára jelenthet segítséget, akiknek külö"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/gyogyszerfeliras-valtozas-patikak-venykoteles-orvos-gyogyszer/d45dh5x"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-b903ce564bb9cd72f4",
+      "r": "Közélet",
+      "m": "",
+      "c": "Index",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:53:00+00:00",
+      "t": "Váratlan nagykövet cserékről döntött Zelenszkij a legfőbb szövetségeinél",
+      "s": "Washingtonban, Londonban és Párizsban lesz váltás.",
+      "p": [
+        "Washingtonban, Londonban és Párizsban lesz váltás."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/22/volodimir-zelenszkij-ukrajna-nagykovet-london-washington-parizs/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-a8966b7cc3d1e22988",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Portfolio",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:53:00+00:00",
+      "t": "Az eddig hittnél sokkal súlyosabb a probléma, átveri az emberi felügyeletet a mesterséges intelligencia, az ellenőrző rendszerek is hazudnak",
+      "s": "A vállalat korábbi feltételezéseinél jóval gyakrabban csaltak, hazudtak és tüntettek el bizonyítékokat a fejlesztők elől az Anthropic mesterségesintelligencia-ügynökei – derül ki a Model Evaluation and Threat Research (METR) kedden közzétett jelentéséből, amelynek megállapításaival a cég egyik vezetője is egyetértett. Hasonló témákról lesz szó április 21-ei AI in Business rende",
+      "p": [
+        "A vállalat korábbi feltételezéseinél jóval gyakrabban csaltak, hazudtak és tüntettek el bizonyítékokat a fejlesztők elől az Anthropic mesterségesintelligencia-ügynökei – derül ki a Model Evaluation and Threat Research (METR) kedden közzétett jelentéséből, amelynek megállapításaival a cég egyik vezetője is egyetértett. Hasonló témákról lesz szó április 21-ei AI in Business rende"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/uzlet/20261222/az-eddig-hittnel-sokkal-sulyosabb-a-problema-atveri-az-emberi-felugyeletet-a-mesterseges-intelligencia-az-ellenorzo-rendszerek-is-hazudnak-885331"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
     {
       "id": "rss-5547122b078a96cec1",
       "r": "Sport",
@@ -323,9 +539,9 @@
       "time": "dec. 22.",
       "published_at": "2026-12-22T19:45:12+00:00",
       "t": "Rossz hírt közölt a sérüléséről a magyar válogatott kapusa, Tóth Balázs",
-      "s": "Nincs olyan közel Tóth Balázs visszatérése, mint amiről eddig szóltak a hírek. A kapus elárulta, hogy valószínűleg csak február elején láthatjuk újra védeni. Közben a magyar válogatott játékosa nem tudja, klubja, a Blackburn Rovers mit tervez vele, mert megszakadtak köztük a tárgyalások.",
+      "s": "Nincs olyan közel Tóth Balázs visszatérése, mint amiről eddig szóltak a hírek. A kapus elárulta, hogy valószínűleg csak február elején láthatjuk újra védeni. Közben a magyar válogatott játékosa nem tudja, hogy a klubja, a Blackburn Rovers mit tervez vele, mert megszakadtak köztük a tárgyalások.",
       "p": [
-        "Nincs olyan közel Tóth Balázs visszatérése, mint amiről eddig szóltak a hírek. A kapus elárulta, hogy valószínűleg csak február elején láthatjuk újra védeni. Közben a magyar válogatott játékosa nem tudja, klubja, a Blackburn Rovers mit tervez vele, mert megszakadtak köztük a tárgyalások."
+        "Nincs olyan közel Tóth Balázs visszatérése, mint amiről eddig szóltak a hírek. A kapus elárulta, hogy valószínűleg csak február elején láthatjuk újra védeni. Közben a magyar válogatott játékosa nem tudja, hogy a klubja, a Blackburn Rovers mit tervez vele, mert megszakadtak köztük a tárgyalások."
       ],
       "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
       "op": "",
@@ -368,6 +584,33 @@
       "cred": ""
     },
     {
+      "id": "rss-a65d04bdd14e94ae23",
+      "r": "Megyei",
+      "m": "Csongrád-Csanád",
+      "c": "delmagyar.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:44:07+00:00",
+      "t": "Ellenfelet kapott a Szedeák a kupa negyeddöntőjében",
+      "s": "Elkészült a négy negyeddöntős párosítás.",
+      "p": [
+        "Elkészült a négy negyeddöntős párosítás."
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/helyi-sport/2026/12/szedeak-kosarlabda-magyar-kupa-sorsolas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
       "id": "rss-434eca4a2aca65cc90",
       "r": "Közélet",
       "m": "",
@@ -387,6 +630,33 @@
         [
           "Magyar Nemzet",
           "https://magyarnemzet.hu/belfold/2026/12/baka-andras-sandor-palota-figyelemmel-kiseri-zsolti-bacsi-ugykinos-magyar-peter"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-74e67e2657d6c7f7f6",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "baon.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:40:44+00:00",
+      "t": "Hatalmas vagyon volt a tét: 20 és fél milliárd forintért izgulhattak az Eurojackpot játékosai",
+      "s": "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?",
+      "p": [
+        "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
         ]
       ],
       "img": "",
@@ -449,6 +719,33 @@
       "cred": ""
     },
     {
+      "id": "rss-308b8952ccfd9228fe",
+      "r": "Megyei",
+      "m": "Csongrád-Csanád",
+      "c": "delmagyar.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:40:44+00:00",
+      "t": "Hatalmas vagyon volt a tét: 20 és fél milliárd forintért izgulhattak az Eurojackpot játékosai",
+      "s": "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?",
+      "p": [
+        "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
       "id": "rss-3e0260a23f4fb715b6",
       "r": "Megyei",
       "m": "Győr-Moson-Sopron",
@@ -468,6 +765,87 @@
         [
           "kisalfold.hu",
           "https://www.kisalfold.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-b5eac3bccf95051888",
+      "r": "Megyei",
+      "m": "Hajdú-Bihar",
+      "c": "haon.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:40:44+00:00",
+      "t": "Hatalmas vagyon volt a tét: 20 és fél milliárd forintért izgulhattak az Eurojackpot játékosai",
+      "s": "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?",
+      "p": [
+        "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-5f1790d18226a49117",
+      "r": "Megyei",
+      "m": "Heves",
+      "c": "heol.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:40:44+00:00",
+      "t": "Hatalmas vagyon volt a tét: 20 és fél milliárd forintért izgulhattak az Eurojackpot játékosai",
+      "s": "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?",
+      "p": [
+        "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": ""
+    },
+    {
+      "id": "rss-a061748ce89b88a71f",
+      "r": "Megyei",
+      "m": "Szabolcs-Szatmár-Bereg",
+      "c": "szon.hu",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 22.",
+      "published_at": "2026-12-22T19:40:44+00:00",
+      "t": "Hatalmas vagyon volt a tét: 20 és fél milliárd forintért izgulhattak az Eurojackpot játékosai",
+      "s": "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?",
+      "p": [
+        "Vajon ezúttal akadt olyan szerencsés játékos, akinek egyetlen számsor megváltoztatta az életét?"
+      ],
+      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
+      "op": "",
+      "src": [
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/eurojackpot-fonyeremeny-nyeremeny-december-22-sorsolas"
         ]
       ],
       "img": "",
@@ -1619,9 +1997,9 @@
       "time": "dec. 22.",
       "published_at": "2026-12-22T19:10:32+00:00",
       "t": "Férfi kosár Ek: szolnoki búcsú nagy zakóval",
-      "s": "A vendég Oostende harminchat pontos különbséggel győzte le a magyar csapatot az Európa-kupában.",
+      "s": "A vendég Oostende 36 pontos különbséggel győzte le a magyar csapatot az Európa-kupában.",
       "p": [
-        "A vendég Oostende harminchat pontos különbséggel győzte le a magyar csapatot az Európa-kupában."
+        "A vendég Oostende 36 pontos különbséggel győzte le a magyar csapatot az Európa-kupában."
       ],
       "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
       "op": "",
@@ -7091,33 +7469,6 @@
       "cred": ""
     },
     {
-      "id": "rss-20aa506645763bc2c6",
-      "r": "Belpolitika",
-      "m": "",
-      "c": "Blikk",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T17:10:39+00:00",
-      "t": "Gajdos László felmentette a Nemzeti Vízművek Zrt. vezérigazgatóját",
-      "s": "Január 1-jei hatállyal felmentette a Nemzeti Vízművek Zrt. vezérigazgatóját Gajdos László élő környezetért felelős miniszter. A vezérigazgató alig 6 hónapot töltött a tisztségében.",
-      "p": [
-        "Január 1-jei hatállyal felmentette a Nemzeti Vízművek Zrt. vezérigazgatóját Gajdos László élő környezetért felelős miniszter. A vezérigazgató alig 6 hónapot töltött a tisztségében."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/politika/magyar-politika/gajdos-laszlo-felmentes-kirugas-nemzeti-vizmuvek/gr4t1e6"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
       "id": "rss-856cec684fadddb156",
       "r": "Közélet",
       "m": "",
@@ -7353,33 +7704,6 @@
         [
           "Világgazdaság",
           "https://www.vg.hu/cegvilag/2026/12/otp-luminor-felvasarlas-oroszorszag-osztalek-felugyelet"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-b0693ca644067e0df1",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Portfolio",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T17:06:00+00:00",
-      "t": "Elkezdődött: ez lehet a következő ország, amit megtámad Donald Trump",
-      "s": "Katonai gyakorlatsorozatot tart az amerikai haderő a Karib-térségben, többek között Kuba közelében és a guantánamói haditengerészeti támaszponton. Sajtóértesülések szerint Washingtonban már egy Kuba elleni hadművelet tervein dolgoznak - tudósított a CNN .",
-      "p": [
-        "Katonai gyakorlatsorozatot tart az amerikai haderő a Karib-térségben, többek között Kuba közelében és a guantánamói haditengerészeti támaszponton. Sajtóértesülések szerint Washingtonban már egy Kuba elleni hadművelet tervein dolgoznak - tudósított a CNN ."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/global/20261222/elkezdodott-ez-lehet-a-kovetkezo-orszag-amit-megtamad-donald-trump-885295"
         ]
       ],
       "img": "",
@@ -8163,33 +8487,6 @@
         [
           "Magyar Hang",
           "https://hang.hu/magyar-hang-plusz/a-harmadik-vilaghaborurol-194695"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-507f5a07a284cca942",
-      "r": "Belpolitika",
-      "m": "",
-      "c": "Blikk",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T17:00:00+00:00",
-      "t": "November vége óta nincs fűtés egy zuglói önkormányzati lakásban, vacogva karácsonyozik a bérlő, a hivatal csak ígérget",
-      "s": "Egy hónapja nincs fűtés és melegvíz egy zuglói önkormányzati lakásban. November végén romlott el a cirkókazán, és azóta egy szalmaszálat sem tesz keresztbe a lakás tulajdonosa, a XIV. kerületi önkormányzat. Pedig a bérlő sokszor és sok helyen jelezte a bajt. Négy különböző fűtésszerelő is járt nála, és mindannyian azt mondták, a készüléket ki kell cserélni. Egyikük egy héten be",
-      "p": [
-        "Egy hónapja nincs fűtés és melegvíz egy zuglói önkormányzati lakásban. November végén romlott el a cirkókazán, és azóta egy szalmaszálat sem tesz keresztbe a lakás tulajdonosa, a XIV. kerületi önkormányzat. Pedig a bérlő sokszor és sok helyen jelezte a bajt. Négy különböző fűtésszerelő is járt nála, és mindannyian azt mondták, a készüléket ki kell cserélni. Egyikük egy héten be"
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/aktualis/belfold/zugloi-onkormanyzati-lakas-futes-nelkul-november-vege-ota/3s76340"
         ]
       ],
       "img": "",
@@ -16020,303 +16317,6 @@
         [
           "budapestkornyeke.hu",
           "https://budapestkornyeke.hu/huszonharom-ittas-sofort-fogtak-egy-het-alatt-pest-megyeben-ot-korozott-embert-is-elkaptak/"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-54ec9bf330a5df1caa",
-      "r": "Megyei",
-      "m": "Győr-Moson-Sopron",
-      "c": "ugytudjuk.hu",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:11:54+00:00",
-      "t": "Pintér Bence a TISZA országgyűlési képviselőitől is elvárja, hogy érdemben képviseljék Győr érdekeit",
-      "s": "A polgármester szerint a szolidaritási hozzájárulás tervezett csökkentése önmagában még nem jelent nagyobb költségvetési mozgásteret a városnak.",
-      "p": [
-        "A polgármester szerint a szolidaritási hozzájárulás tervezett csökkentése önmagában még nem jelent nagyobb költségvetési mozgásteret a városnak."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "ugytudjuk.hu",
-          "https://ugytudjuk.hu/cikk/2026-12-22_pinter-bence-a-tisza-orszaggyulesi-kepviseloitol-is-elvarja-hogy-erdemben-kepviseljek-gyor-erdekeit"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-662645a1a6e859211c",
-      "r": "Közélet",
-      "m": "",
-      "c": "Magyar Narancs",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:11:00+00:00",
-      "t": "Régen volt már fehér karácsony – és idén sem az lesz, mutatjuk, miért",
-      "s": "A fehér karácsony egyre ritkábbnak tűnik, de milyen tényezők alakítják a decemberi időjárást? És tényleg olyan hófehérek voltak a múlt karácsonyai, mint hisszük?",
-      "p": [
-        "A fehér karácsony egyre ritkábbnak tűnik, de milyen tényezők alakítják a decemberi időjárást? És tényleg olyan hófehérek voltak a múlt karácsonyai, mint hisszük?"
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Magyar Narancs",
-          "https://magyarnarancs.hu/tudomany/regen-volt-mar-feher-karacsony-es-iden-sem-az-lesz-mutatjuk-miert-280927"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-7423bb69875217ab56",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Menedzsment Fórum",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:10:00+00:00",
-      "t": "Komoly változás készül a parlamentben, végleg eltűnik egy tisztség",
-      "s": "Átalakul az Országgyűlés működése.",
-      "p": [
-        "Átalakul az Országgyűlés működése."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Menedzsment Fórum",
-          "https://mfor.hu/cikkek/kozelet/komoly-valtozas-keszul-a-parlamentben-vegleg-eltunik-egy-tisztseg.html?utm_source=rss&utm_medium=referral"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-ae0caaa4b09a5496d6",
-      "r": "Belpolitika",
-      "m": "",
-      "c": "HVG",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:09:52+00:00",
-      "t": "Elfogadták a koncesszióreformot, szigorítják a felszámolók szabályozását, és gyógyszerész is írhat fel majd receptet",
-      "s": "A koncessziók időtartamának korlátozásáról, a felszámolókra vonatkozó szabályok szigorításáról, valamint a gyógyszerészek receptírási lehetőségéről is döntött az Országgyűlés.",
-      "p": [
-        "A koncessziók időtartamának korlátozásáról, a felszámolókra vonatkozó szabályok szigorításáról, valamint a gyógyszerészek receptírási lehetőségéről is döntött az Országgyűlés."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261222_elfogadtak-koncesszioreformot-szigoritjak-a-felszamolok-szabalyozasat-es-gyogyszeresz-is-irhat-fel-majd-receptet"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-af12268a7ec9455220",
-      "r": "Közélet",
-      "m": "",
-      "c": "Telex",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:09:33+00:00",
-      "t": "A jelentős emelés után is jóval az átlag alatt maradhat a határvadászok jövedelme",
-      "s": "Annyira alacsony szintről indulnak, hogy kevéssé zárkóznak fel, ráadásul közben jövőre az országos átlagbérek is emelkedni fognak.",
-      "p": [
-        "Annyira alacsony szintről indulnak, hogy kevéssé zárkóznak fel, ráadásul közben jövőre az országos átlagbérek is emelkedni fognak."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Telex",
-          "https://telex.hu/g7/elet/2026/12/22/hatarvadasz-beremeles-atlagfizetes-potlekok"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-da638b7e83a37978fa",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Forbes",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:08:07+00:00",
-      "t": "Négy nagy törvénymódosítást is megszavazott a parlament az ünnepek előtt – összefoglaltuk, mi változik",
-      "s": "Többek között kevesebb Magyar Péter-idő lesz a Parlamentben. Mi történt? Több fontos törvénymódosítást is elfogadott a parlament a karácsony előtti kétnapos rendkívüli ülésszakon. Átalakulnak a parlamenti felszólalások és büntetések szabályai, gyógyszerészek is írhatnak fel bizonyos gyógyszereket, visszatér a szülők és az óvodák döntési joga az iskolaérettségről, és megszűnik a",
-      "p": [
-        "Többek között kevesebb Magyar Péter-idő lesz a Parlamentben. Mi történt? Több fontos törvénymódosítást is elfogadott a parlament a karácsony előtti kétnapos rendkívüli ülésszakon. Átalakulnak a parlamenti felszólalások és büntetések szabályai, gyógyszerészek is írhatnak fel bizonyos gyógyszereket, visszatér a szülők és az óvodák döntési joga az iskolaérettségről, és megszűnik a"
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Forbes",
-          "https://www.forbes.hu/hirek/parlament-karacsony-osszefoglalo-torveny/"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-bc6f9a91f302efde02",
-      "r": "Közélet",
-      "m": "",
-      "c": "Index",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:05:02+00:00",
-      "t": "Pumped Gabo egészen sajátos tanáccsal látta el Mayát, így békülhetne ki Géczi Beával",
-      "s": "Pumped Gabo egészen sajátos tanáccsal látta el Mayát, így békülhetne ki Géczi Beával",
-      "p": [
-        "Pumped Gabo egészen sajátos tanáccsal látta el Mayát, így békülhetne ki Géczi Beával"
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/mindekozben/poszt/2026/12/22/pumped-gabo-baratnoje-maya-geczi-bea-bekules-nyero-paros-2026/"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-a46716215749f41a9c",
-      "r": "Megyei",
-      "m": "Bács-Kiskun",
-      "c": "baon.hu",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:04:26+00:00",
-      "t": "Párás, borult reggellel indul a szerda, de délután már más arcát mutatja az időjárás",
-      "s": "Itt a friss előrejelzés! Mutatjuk, milyen idő lesz holnap napközben.",
-      "p": [
-        "Itt a friss előrejelzés! Mutatjuk, milyen idő lesz holnap napközben."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "baon.hu",
-          "https://www.baon.hu/helyi-idojaras/2026/12/milyen-ido-lesz-holnap-december-23-eso"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-9432f39644daa25a8b",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Privátbankár",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:04:00+00:00",
-      "t": "Rejtélyes módon bukkant fel újra Kínában a halálos koronavírus",
-      "s": "Az Egészségügyi Világszervezet még keresi az okokat, miért jelent meg ismét Kínában egy 2015-ben eltűnt koronavírusfaj, a MERS. Három emberből egy meghalt.",
-      "p": [
-        "Az Egészségügyi Világszervezet még keresi az okokat, miért jelent meg ismét Kínában egy 2015-ben eltűnt koronavírusfaj, a MERS. Három emberből egy meghalt."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Privátbankár",
-          "https://privatbankar.hu/cikkek/makro/rejtelyes-modon-bukkant-fel-ujra-kinaban-a-halalos-koronavirus.html?utm_source=rss&utm_medium=referral"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-b3bc87f2e9fa613a46",
-      "r": "Külföld",
-      "m": "",
-      "c": "444",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:03:41+00:00",
-      "t": "Az orosz hírszerzés vezetője újabb háborúra célozgatott, az örmény nemzetbiztonsági tanács elnöke egy támadás lehetőségét firtatta",
-      "s": "Az SZVR élén álló Szergej Nariskin azt mondta: Európa azt akarja, hogy Örményország „ugyanazt a sorsot szenvedje el, mint Ukrajna”.",
-      "p": [
-        "Az SZVR élén álló Szergej Nariskin azt mondta: Európa azt akarja, hogy Örményország „ugyanazt a sorsot szenvedje el, mint Ukrajna”."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "444",
-          "https://444.hu/2026/12/22/az-orosz-hirszerzes-vezetoje-ujabb-haborura-celozgatott-az-ormeny-nemzetbiztonsagi-tanacs-elnoke-egy-tamadas-lehetoseget-firtatta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": ""
-    },
-    {
-      "id": "rss-332db63bab2d72188d",
-      "r": "Belpolitika",
-      "m": "",
-      "c": "Magyar Nemzet",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T14:03:04+00:00",
-      "t": "A kormány kárt okozott az ügynökakták nyilvánosságra hozatalának módjával",
-      "s": "Lezsák Anna: Elszámoltatjuk az ügy szakmai, erkölcsi, politikai felelőseit.",
-      "p": [
-        "Lezsák Anna: Elszámoltatjuk az ügy szakmai, erkölcsi, politikai felelőseit."
-      ],
-      "cav": "Automatikusan átvett RSS-ajánló, egyetlen forrás alapján. Részletek az eredeti cikkben.",
-      "op": "",
-      "src": [
-        [
-          "Magyar Nemzet",
-          "https://magyarnemzet.hu/belfold/2026/12/parlament-lezsak-anna-ugynokakta"
         ]
       ],
       "img": "",
