@@ -9729,274 +9729,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-7b0e8ac1be8e81b46f",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:51:00+00:00",
-      "t": "Magyar Péter naponta kér jelentést az egészségügyi adatokról, kórházlátogatások után",
-      "s": "Magyar Péter miniszterelnök vasárnap budapesti kórházakban és a mentőszolgálatnál járt, és bejelentette, hogy mostantól naponta kap jelentést az egészségügyi adatokról. A jövő héten a szereplőkkel a megoldási lehetőségeket is megbeszélik.",
-      "p": [
-        "Magyar Péter miniszterelnök vasárnap a Szent János Kórházba, majd az Országos Mentőszolgálathoz (OMSZ), végül a Budapesti Bajcsy-Zsilinszky Kórházba látogatott. A látogatásról a Facebook-oldalán közzétett videóban számolt be, a HVG a bejegyzés alapján írt az eseményről.",
-        "A miniszterelnök szerint mostantól naponta kap jelentést az egészségügyi adatokról, elsősorban a belgyógyászati osztályokról. A jövő héten pedig az összes érintettel megbeszélik a rövid, közép- és hosszú távú megoldási lehetőségeket.",
-        "A Szent János Kórházban a miniszterelnök szerint a „katasztrofális orbáni örökséget” mutatták meg neki. Elmondása szerint egy NER-es cég miatt egy ideig nem volt meleg víz a szülészeten. Állítása szerint a problémát decemberben jelezték, a cég mégsem bízta meg tíz napig az alvállalkozót. Magyar Péter 48 órán belül átfogó jelentést kért a kórházak állapotáról.",
-        "Az OMSZ fővárosi mentésirányítási központjában a fejlesztés lehetőségéről beszélt. Magyar Péter szerint a rendkívül túlterhelt budapesti és közép-magyarországi régióban mintegy 100 új ágyat állítottak be az elmúlt években. A belgyógyászati osztályok túlterheltségének egyik okát a szociális ellátórendszer kapacitáshiányában látja, mert sok beteg aktív ellátás nélkül is kórházban marad, szociális elhelyezése pedig nincs megoldva. A kormány ezért új szociális férőhelyek megnyitását kezdeményezte.",
-        "A Bajcsy-Zsilinszky Kórházban a belgyógyászati osztályokon a miniszterelnök szerint kedvező fejlesztéseket és súlyos hiányosságokat is tapasztaltak. Az egyik osztály állapotát rendkívül kedvezőtlennek nevezte, teljes felújítása januárban kezdődik. A kórház főigazgatójának tájékoztatása szerint a takarítási ellenőrzéseken korábban a megjelölt felületek mindössze egy százaléka volt megfelelően tiszta, ez az arány azóta 70 százalék fölé emelkedett.",
-        "Magyar Péter a szociális és az egészségügyi ellátás összehangolt munkáját tartja szükségesnek, és azt mondta, javult a különböző intézmények vezetőinek együttműködése. Ígérete szerint a kormány a szociális és az egészségügyi területen is kétszámjegyű béremelést biztosít.",
-        "Úgy értékelte, a nap tanulsága, hogy az előző kormány szerinte szétrabolta és tönkretette az egészségügyet, ezért szinte az alapoktól kell újjáépíteni. Az intézkedések részleteiről, költségeiről és határidejéről a beszámoló nem ad teljes képet."
-      ],
-      "cav": "Az állítások többsége a miniszterelnök saját Facebook-videójából származik, független forrásból nem ellenőrzött. A takarítási arányt a kórház főigazgatójának szavaira hivatkozva közölte, a cég és az alvállalkozó közti késedelemről pedig csak a miniszterelnök beszámol. Az „új ágyak” időpontja és a béremelés mértéke sem egyértelmű a forrásokból.",
-      "op": "Ha a miniszterelnök valóban naponta kap adatot a kórházakról, a nyilvánosságnak is joga van ugyanezekhez a számokhoz. Az ígéretek mellé közérthető, ellenőrizhető mutatókat kell tenni, különben a napi jelentés csak politikai üzenet marad.",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/2026/12/13/magyar-peter-egeszsegugy-jelentes-adatok-szent-janos-korhaz-orszagos-mentoszolgalat/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261213_magyar-peter-egeszsegugy-ellatas-korhaz-mento"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-644976fb50a8e60deb",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:39:00+00:00",
-      "t": "Szélerőmű-tender: a kiírt kapacitás kevesebb mint fele kelt el, a Greenergy-pályázatok nyertek",
-      "s": "A MEKH vasárnap közzétett eredménye szerint az eredetileg meghirdetett 702 MVA hálózati csatlakozási kapacitásnak mindössze 253,9 MVA-ját osztották ki. A Portfolio szerint a nyertesek között a Greenergy érdekeltségei tarolták le a pontokat, az állami MVM pedig üres kézzel maradt.",
-      "p": [
-        "A Magyar Energetikai és Közmű-szabályozási Hivatal (MEKH) közzétette a szélerőművi kapacitáspályázat eredményét. A beérkezett 46 pályázatból 26 bizonyult érvényesnek, ezek közül hét teljes egészében, három részben nyert kapacitást. Négy pályázat a hiánypótlás elmulasztása miatt esett ki, a BRK Wind Kft. pályázatát pedig adminisztratív okokból nyilvánították érvénytelennek.",
-        "A Portfolio beszámolója szerint a 20 helyszínből 15 a szombati módosítás miatt esett ki a versenyből. A megmaradt nyolc helyszín közül négyen a teljes meghirdetett kapacitás gazdára talált, kettőnél pedig csak elenyésző rész maradt kihasználatlanul. Az eredeti keretnek így a 63,8 százaléka gazdátlan maradt, a módosított keretnek pedig a 50,6 százalékát sikerült kiosztani.",
-        "A tenderre korábban 37 beruházó összesen 1834 MVA csatlakozási igényt jelzett, amely mögött 2289 MW tervezett szélerőmű és közel 1947 MWh energiatároló-kapacitás állt. A lap már korábban is arra figyelmeztetett, hogy a túljelentkezés ellenére jelentős kapacitás maradhat kihasználatlan, elsősorban az ócsai és a székesfehérvári helyszínek miatt. A szombathelyi csatlakozási pont kapacitásának törlése tovább szűkítette a kínálatot.",
-        "A nyertesek közül a legfeltűnőbb a Greenergy nevével induló négy projektcég szereplése: mindegyik az első helyen végzett, és egyaránt 90 pontot szerzett a 100-ból. A Portfolio szerint a Greenergy többségi tulajdonosa a KÉSZ Holding Zrt., amelynek 51 százalékos részesedése az építőiparból ismert Varga Mihály alapítására vezethető vissza. A négy társaság együttesen 71,6 MVA kapacitást nyert el.",
-        "Meglepetést okozott az MVM szereplése is. Az MVM Szélenergia Kft. öt pályázatot nyújtott be, ebből kettő a szombathelyi csomópont visszavonása miatt lett érvénytelen. A három érvényes pályázat az energiatárolóra, a csatlakozási kapacitáson felüli szélerőművi teljesítmény vállalására és a minimális teljesítési biztosítékon felüli pénzügyi vállalásra nulla pontot kapott. Az összefoglaló szerint a visszavont szombathelyi eljárás már meglehetősen előrehaladott állapotban volt, a december 7-i, közjegyző jelenlétében tartott sorsolások eredményét azonban már nem vették figyelembe.",
-        "Amit a források nem mondanak el: a Portfolio cikke a MEKH összefoglalóján alapul, a Greenergy és az MVM reakcióit nem ismerjük, és a tulajdonosi kapcsolatokat is a lap közlése alapján említjük. A 15 érvénytelen pályázat okát a rendelkezésünkre álló szöveg nem részletezi teljesen."
-      ],
-      "cav": "A cikk a Portfolio összefoglalóján és a MEKH közleményén alapul, a Greenergy és az MVM reakciója nem szerepel a forrásokban. A KÉSZ Holding-tulajdonlásra vonatkozó adat a lap közlése, amelyet önállóan nem ellenőriztünk.",
-      "op": "Közpénzről és nyilvános versenyről van szó, ezért a pontozási szempontoknak átláthatónak kell lenniük. Azt kell megmagyarázni, miért kaphat az állami MVM három érvényes pályázatára nulla pontot, miközben egy cégcsoport négy projektje mindenhol maximumot kap. Enélkül a tender hitelét nem lehet megőrizni.„], ”_note„: ”x",
-      "src": [
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/gazdasag/20261213/megvan-a-szeleromu-palyazat-eredmenye-negy-helyszinen-tarolt-egy-cegcsoport-az-mvm-ures-kezzel-tavozott-883356"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-b3ef67e3511e29b429",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:36:20+00:00",
-      "t": "Bangó Sándor szerint Magyar Márton 4 millió forintot adott az interjúért, a Kontroll visszautasítja a vádakat",
-      "s": "A Szőlő utcai ügy egyik sértettje, Bangó Sándor egy videóban azt állította, hogy Magyar Péter miniszterelnök testvérétől 4 millió forintot kapott egy áprilisi interjúért. A Kontroll határozottan visszautasítja az állításokat.",
-      "p": [
-        "Bangó Sándor, a Szőlő utcai javítóintézet egyik sértettje egy youtube-ra feltöltött videóban azt állította, hogy Magyar Márton, a miniszterelnök testvére 4 millió forintot adott neki az áprilisban megjelent, a Kontrollnak adott interjúért. A Világgazdaság cikke ezt az állítást a Bangóval készült interjú részleteire hivatkozva közölte.",
-        "Az interjút a műsorvezető még áprilisban úgy konferálta fel, hogy a csatorna tudja, ki az a Zsolti bácsi. Bangó ebben azt állította, hogy ismeri a keresett személy kilétét. A „Zsolti bácsi-ügy” egy éve foglalkoztatja a közéletet: az ügy egy 2025. szeptember 19-én közzétett videóból indult, amelyben Látó János egy magas rangú politikus gyermekotthoni visszaéléseiről beszélt. Az ügyben Semjén Zsolt, korábbi miniszterelnök-helyettes és Rogán Antal neve is felmerült, mindketten visszautasították a vádakat.",
-        "Bangó szerint Magyar Márton később azt kérte tőle, hogy adja vissza az interjúért kapott pénzt, és ő ebből két milliót vissza is adott. Állítása szerint nyomást gyakoroltak rá, hogy nevezze meg Zsolti bácsit, akinek kilétét saját bevallása szerint nem ismerte. Azt is mondja, hogy saját magát is hibásnak tartja, és emiatt öngyilkossági kísérlete is volt. Ezek a részletek kizárólag Bangó szavaiból ismertek.",
-        "Az ügyészség 2026 januárjában közölte, hogy 15 kiskorú sértettet azonosított, ugyanakkor akkor még nem talált bizonyítékot Zsolti bácsi létezésére. Szeptember 22-én a hatóság megszüntette az ügyben indított nyomozást, a határozat azonban nem érintette a Szőlő utcai intézetben történt egyéb feltételezett visszaélések miatt folyó eljárásokat.",
-        "Bangó december 10-én a KDNP közösségi oldalán közzétett videóban bocsánatot kért Semjén Zsolttól. Semjén elfogadta a bocsánatkérést, ugyanakkor hangsúlyozta, hogy az ügy súlyos megpróbáltatást jelentett számára és családja számára. Bangó a december 13-án megjelent videóban azt kéri Magyar Pétertől is, hogy kérjen tőle bocsánatot: „Ha gyermekvédelemmel kampányolt, igenis elvárom, hogy bocsánatot kérjen tőlem.”",
-        "A Kontroll egy vasárnap este kiadott közleményben utasította vissza a vádakat, amelyeket az Index is idézett. Szerintük Bangó az elmúlt fél évben sok esetben egymásnak ellentmondó nyilatkozatokat tett. A szerkesztőség állítása szerint az interjú után a felelős szerkesztő jelezte Bangónak, hogy egy része bizonyítékhiány és személyiségi jogok miatt nem kerül adásba. A támadássorozatot a tulajdonos és a miniszterelnök testvéri kapcsolatára vezetik vissza.",
-        "A Magyar Nemzet ugyanerről szóló, rövid összefoglalójából a rendelkezésre álló szövegben érdemi tényanyag nem olvasható, ezért a történet egyetlen megbízható forrásra támaszkodik."
-      ],
-      "cav": "Magyar Márton reakciója nem szerepel a forrásokban, így a 4 millió forintos összeg és a visszafizetés csak Bangó állításaként ismert. A Kontroll közleménye Index-en keresztül jutott el hozzánk, a Magyar Nemzet anyagában pedig nincs érdemi tartalom.",
-      "op": "Ha egy pénzösszeg áll a közéleti vita középpontjában, a bizonyíték nem lehet pusztán két fél szava. A tét a nyilvánosság hitele és az, hogy a hatóságok mennyire tudják tisztázni az ilyen ügyeket. Amíg a pénzmozgást senki nem dokumentálja nyilvánosan, a vádak és a cáfolatok egyaránt csak szavak maradnak.",
-      "src": [
-        [
-          "Világgazdaság",
-          "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bango-sandor-magyar-peter-semjen-zsolt"
-        ],
-        [
-          "Magyar Nemzet",
-          "https://magyarnemzet.hu/belfold/2026/12/bango-sandor-zsolti-bacsi-magyar-peter-tisza-semjen"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/belfold/2026/12/13/kontroll-kozlemeny-bango-sandor/"
-        ],
-        [
-          "Kontroll",
-          "https://kontroll.hu/belfold/a-kontroll-szerkesztosegenek-allaspontja-a-bango-sandorral-keszult-interju-es-annak-utoelete-kapcsan/"
-        ],
-        [
-          "Index",
-          "https://index.hu/belfold/2026/12/13/kontroll-kozlemeny-bango-sandor-vad-tamadas-interju/"
-        ],
-        [
-          "Origo",
-          "https://www.origo.hu/belpol/2026/12/bango-sandor-zsolti-bacsi-ugy-magyar-marton-interju"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-6a8cddbe3c7f200220",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:36:00+00:00",
-      "t": "Kórházlátogatás advent harmadik vasárnapján: meleg víz, B+N-szerződések és új mentőpótlék",
-      "s": "Magyar Péter miniszterelnök és Hegedűs Zsolt egészségügyi miniszter a főváros kórházait és az Országos Mentőszolgálatot kereste fel vasárnap. A látogatáson a Szent János Kórház melegvíz-kiesése, a B+N-szerződések felbontása és egy új budapesti mentőpótlék is szóba került.",
-      "p": [
-        "A kormány vasárnap is a betegellátás helyzetére fókuszált. Magyar Péter a Szent János Kórházban tartott bejárást, ahol a látogatás részeként 48 órán belül tájékoztatást kért a kórházak állapotáról. Ezt követően az Országos Mentőszolgálat mentésirányítási központjában folytatódott a program, majd a belgyógyászati osztályok kapacitásbővítését is megtekintették. A beszámolók szerint Vitézy Dávid közlekedési és beruházási miniszter is részt vett a kórházi bejáráson.",
-        "A miniszterelnök elmondása szerint december 1-jén már jelezték a meghibásodást a Szent János Kórházban, a javítás mégis elmaradt. Magyar Péter azt állította, hogy az alvállalkozó nem kapta meg a megrendelést a B+N-től, amely a NER-hez köthető cég. Hozzátette, a közbeszerzési szabályok miatt hivatalos megrendelés nélkül nem lehetett elvégezni a munkát. Ezt a magyarázatot a közlés szerint a miniszterelnök adta, független ellenőrzésről a forrásokban nincs szó.",
-        "Magyar Péter a korábbi sajtóbeszámolókkal ellentétben azt mondta, nem egy hétig, hanem csak egy napig volt hideg a meleg víz az intézményben. A Telex vasárnap megerősítette, hogy a hibát szombat éjszaka kijavították, reggelre pedig visszaállt a hideg- és melegvíz-ellátás. Az egy hét és az egy nap közötti eltérés tehát a források között sem egyértelmű.",
-        "Hegedűs Zsolt szerint a helyzet néhány százezer forintos javítással megelőzhető lett volna. A kormány ugyanakkor a B+N központosított kórházüzemeltetési szerződéseit azonnali hatállyal felbontja. Az egészségügyi intézmények váratlan meghibásodásait fedező haváriaalapot pedig a jövőre több mint a négyszeresére, 12 milliárd forint fölé emelik, ahogy azt az Egészségügyi Minisztérium közölte.",
-        "A Bajcsy-Zsilinszky Kórházban a túlterheltség a közlés szerint kritikus méreteket öltött: míg az országos átlag 32 lakos egy betegágyra, addig itt 46. Trentin Balázs tiszás országgyűlési képviselő Facebook-bejegyzése szerint az intézmény vezetése december 21-ig állapodik meg egy új ügyeleti rendről. Ezt a határidőt és az adatokat a képviselő közölte, független forrás nem erősíti meg.",
-        "A mentődolgozók terhelésének ellensúlyozására a 24.hu beszámolója szerint 2027-től új budapesti pótlékrendszert vezet be az Egészségügyi Minisztérium és az OMSZ. A részleteket a források nem részletezik, így nem tudni, mekkora összegről és mely munkakörökre lesz szó."
-      ],
-      "cav": "A melegvíz-kiesés időtartamáról és a B+N felelősségéről a miniszterelnök állításai és a korábbi sajtóbeszámolók ellentmondanak egymásnak, a független ellenőrzés hiányzik. A pótlék részleteiről csak másodkézből tájékozódhatunk, a bejegyzések közül több is csak állítás.",
-      "op": "Ha a kórházi vízellátás egy vízvezetéki hiba miatt napokig, az állam pedig csak a látogatás után nyilatkozik, az a betegek és a dolgozók bizalmát rombolja. A nyilvánosságnak tudnia kell, ki mit mulasztott, és mennyibe került a késedelem. Aki felelősséget kér az előző kormánytól, annak a saját döntéseit is dokumentálnia kell.„]",
-      "src": [
-        [
-          "Portfolio",
-          "https://www.portfolio.hu/gazdasag/20261213/tisza-kormany-magyar-peter-a-korhazak-utan-a-mentoszolgalatnal-is-fontos-bejelentest-tett-883280"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-f8f74b9e843504a5de",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:34:00+00:00",
-      "t": "Penészes, omladozó épületben tanulnak autista gyerekek Kecskeméten, februárig új helyszínt ígér a miniszter",
-      "s": "Penészes falak, omladozó vakolat és kültéri vécé várja az autizmussal élő gyerekeket a Kecskeméti Autizmus Centrum egyik épületében, az RTL Híradó beszámolója szerint. Lannert Judit oktatási és gyermekügyi miniszter szerint február végéig próbálnak másik helyszínt találni.",
-      "p": [
-        "A tévéstáb a centrum Szalag utcai épületét mutatta be, ahol 7 és 23 év közötti, autizmussal élő fiatalok tanulnak. A külső falon a vakolat hullik, a belső falak pedig több helyen derékmagasságig penészesek és salétromosak. A szülők és a pedagógusok szerint az állapot évek óta ismert, és régóta várják, hogy az intézmény másik épületbe költözhessen.",
-        "Az egyik gyógypedagógus, akinek nevét a források eltérően írják, körbevezette a stábot. Elmondása szerint már 2008-ban is hasonló állapotok uralkodtak itt. A falak nedvességtartalmát megmérték, az eredmény 25 és 40 százalék között volt, miközben az elfogadható szint mindössze 2 százalék.",
-        "Egy asztmás kolléganő rendszeresen rosszul lett a helyiségben, ezért mintegy két héttel ezelőtt az egyik csoportot a vezetői irodába költöztették. A veszélyeztetett teremet azóta nem használják.",
-        "A mosdóhelyzet is nehéz. Az udvarról nyíló tantermekhez kültéri vécé tartozik, amelyet télen is használniuk kell, ezért a gyerekeknek kabátot, kesztyűt és meleg cipőt kell magukra ölteniük.",
-        "Egy 15 éves, nem beszélő autista lány édesanyja szerint a lánya szeptemberben került ide a centrum Juhar utcai épületéből. Állítása szerint a problémát azonnal jelezte az önkormányzati képviselőknek, a tankerületnek és a minisztériumnak. Elmondása szerint a lánya napokig nem evett, mert nem értette a váltást.",
-        "Novemberben a tankerület és az oktatási minisztérium is megvizsgálta az épületet, és úgy döntöttek, másik ingatlant keresnek. A szülők és a pedagógusok azt is szeretnék, ha a jelenleg hat telephelyen működő intézmény egy helyen működhetne. Ez különösen a több autista gyereket nevelő családoknak jelentene könnyebbséget, akik most a város több pontja között ingáznak.",
-        "Lannert Judit szerint februárig átmeneti megoldást kell találni, a hosszabb távú rendezés azonban ennél több időt vesz igénybe. Hangsúlyozta, hogy olyan helyszínre van szükség, amely megfelel a sajátos nevelési igényű gyerekek szükségleteinek.",
-        "A Telex adatai szerint a 2025/2026-os tanévben már több mint 69 ezer sajátos nevelési igényű tanuló volt Magyarországon, akik többsége többségi általános iskolákban, integrált keretek között tanul. Ez az országos szám nem mond közvetlenül semmit a kecskeméti épület állapotáról, de azt mutatja, mekkora létszámról van szó."
-      ],
-      "cav": "A történet részletei, például a nedvességértékek, a vezetői iroda használata és az édesanya elbeszélése az RTL Híradó beszámolóján alapulnak, így másodkézből származnak. A gyógypedagógus nevét a források eltérően írják, a februári határidőt pedig az egyik forrás a következő tanévhez, a másik a költözéshez köti. Az országos 69 ezres létszám forrása a cikkben nincs külön megnevezve.",
-      "op": "Gyerekek nem tanulhatnak penészes falak között és kültéri vécével, különösen nem úgy, hogy a hatóságok évek óta tudnak a helyzetről. A február nem megoldás, csak határidő, és azt kell számon kérni, hogy a minisztérium a szavait tettekkel is alátámasztja-e, vagy a költözés megint a családok türelmén múlik.",
-      "src": [
-        [
-          "Index",
-          "https://index.hu/belfold/2026/12/13/kecskemet-kecskemeti-autizmus-centrum-penesz-fal-korulmenyek/"
-        ],
-        [
-          "Blikk",
-          "https://www.blikk.hu/politika/magyar-politika/kecskemeti-autista-centrum-penesz-koltozes-februar-lannert-judit/lc74pcl"
-        ],
-        [
-          "Telex",
-          "https://telex.hu/belfold/2026/12/13/peneszes-fal-autizmussal-elok-fiatalok-gyerekek-oktatas-lannert-judit"
-        ],
-        [
-          "444",
-          "https://444.hu/2026/12/13/fagyban-peneszes-falak-kozott-kenytelenek-tanulni-a-kecskemeti-autizmus-centrumban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-760090de179325270f",
-      "r": "Megyei",
-      "m": "Békés",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:32:33+00:00",
-      "t": "Megtelt Orosháza főtere advent harmadik vasárnapján, a gyertyagyújtás állt a középpontban",
-      "s": "Családok és baráti társaságok gyűltek össze vasárnap délután Orosháza főterén, ahol a közös gyertyagyújtás volt az este fő eseménye. A beol.hu beszámolója szerint a program az advent harmadik vasárnapján zajlott.",
-      "p": [
-        "Vasárnap délután ismét sokan látogattak el Orosháza főterére. A felnőttek a karácsonyi vásár hangulatát élvezték, a gyerekek a dodzsem körül nyüzsögtek. A beol.hu beszámolója szerint az Orosházi Advent harmadik vasárnapján a közös gyertyagyújtás volt a főszereplő.",
-        "Az ünnepi műsort az Orosházi Református Két Tanítási Nyelvű Általános Iskola növendékei adták. Ezt követően Szalkay Róbert református lelkipásztor beszélt a megjelentekhez. Jézus születésének bibliai története alapján a karácsony üzenetéről szólt, és arra kérte a hallgatóságot, hogy az adventi készülődésben a lelki találkozásra is szánjon időt.",
-        "A beszéd után az adventi koszorún meggyújtották a harmadik gyertyát. Utána lendületesebb programok következtek: a ReDance Hip-Hop Crew táncosai koreográfiákat mutattak be, majd a Zeng Együttes koncertje hozta el a karácsonyi hangulatot a városközpontba.",
-        "A szervezők szerint már csak egy hétvége van hátra az idei adventi programsorozatból. December 20-án, advent negyedik vasárnapján a Székács József Evangélikus Iskola műsora és a Harangos Néptáncegyüttes betlehemes játéka után a Csík Zenekar koncertje zárja az Orosházi Adventet. A fináléban retróbuli, táncbemutató és kórusfellépés is szerepel."
-      ],
-      "cav": "A beszámoló egyetlen forrásra, a beol.hu cikkére épül. A látogatók számáról nincs pontos adat, a „megtelt” kifejezés csak a cikk megfogalmazása. A program finanszírozásáról és szervezőiről a forrás nem ír részletesen.",
-      "op": "Az ilyen közösségi programok értéke vitathatatlan, de a nyilvánosság joga, hogy tudjuk, ki fizeti a színpadot és a koncerteket. A cikk erről hallgat. Egy városi ünnepségnél is az adófizetőnek jár a válasz.",
-      "src": [
-        [
-          "beol.hu",
-          "https://www.beol.hu/helyi-kultura/2026/12/oroshazi-advent-foter-karacsony"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-02f8b6b8541cf83bf0",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 13.",
-      "published_at": "2026-12-13T19:16:07+00:00",
-      "t": "Bangó Sándor újabb interjúban beszélt a Zsolti bácsi-ügyről, a pénzről és Magyar Péterről",
-      "s": "Újabb fordulatot vett a Zsolti bácsi-ügy: Bangó Sándor egy vasárnap este megjelent interjúban pénzről, kapcsolatokról és Magyar Péter bocsánatkéréséről beszélt.",
-      "p": [
-        "Bangó Sándor neve a Szőlő utcai javítóintézettel összefüggésben került a figyelem középpontjába, miután egy általa Zsolti bácsiként emlegetett személyről beszélt. A találgatások nyomán az ügy országos politikai vitává vált, mert Semjén Zsolt személyét is érintették.",
-        "A férfi december 10-én videóban kért bocsánatot Semjén Zsolttól korábbi kijelentései miatt. A KDNP politikusa a bocsánatkérést elfogadta.",
-        "Az interjú előzetesében Bangó azt közölte, hogy Magyar Pétertől is bocsánatkérést vár, mert szerinte a miniszterelnök tudott az interjúkészítésről és a riport elkészültéről. A beharangozóban felidézték Magyar Péter korábbi szavait a gyermekvédelemről, amelyekben a kormány távozását sürgette: „annak a kormánynak mennie kell”.",
-        "A vasárnap este közölt beszélgetésben Bangó többek között a Kontrollos interjúra utalt, és arról beszélt, kitől mennyi pénzt kapott. Állítása szerint a kapott összegekből mennyit fizetett vissza. A cím szerint ez sok millióról szól, a konkrét összegekről azonban a rendelkezésre álló szöveg nem ad pontos képet.",
-        "Mindezek egyelőre a férfi saját állításai. A források nem mutatják be, mi támasztja alá az összegeket és a kapcsolatokat, ezért az olvasó csak a beszélgetés elhangzott részleteire támaszkodhat."
-      ],
-      "cav": "A pénzösszegekről, a kapcsolatokról és a visszafizetésről szóló állítások Bangó Sándor saját szavai, ellenőrzött adatok nélkül. Az interjú részleteit csak a beharangozó és a cím alapján ismerjük, a teljes szöveget nem.",
-      "op": "A közpénz és a gyermekvédelem ügyében nem elég egy interjú, és a sértettség sem helyettesíti a bizonyítékot. Aki pénzről és kapcsolatokról beszél, annak dokumentumokkal kell számot adnia, nem a nyilvánosság előtt kell megismételnie a vádakat. Ideje lenne, hogy az illetékesek ellenőrizhető adatokat tegyenek le az asztalra.",
-      "src": [
-        [
-          "Blikk",
-          "https://www.blikk.hu/politika/magyar-politika/zsolti-bacsi-ugy-bango-sandor-reszletek-interju/9bd70vj"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
       "id": "rss-7856cc26e5f3c820ba",
       "r": "Gazdaság",
       "m": "",
@@ -11531,6 +11263,14 @@
         [
           "Pénzcentrum",
           "https://www.penzcentrum.hu/sport/20261222/megszuletett-az-itelet-diego-maradona-halala-ugyeben-sulyos-bortonbuntetest-kaptak-az-orvosok-1211236"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/sport/foci/2026/12/22/diego-maradona-halala-itelet-gondatlansagbol-elkovetett-emberoles/"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/22/10-ev-bortonre-iteltek-maradona-orvosat-a-legenda-halala-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         ]
       ],
       "img": "",
@@ -11907,43 +11647,6 @@
         [
           "zaol.hu",
           "https://www.zaol.hu/helyi-kozelet/2026/12/hazi-patika-gyogyszerek-karacsonyi-idoszak"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
-      "id": "rss-55a8ef5a3a94393cff",
-      "r": "Külföld",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "dec. 22.",
-      "published_at": "2026-12-22T17:49:32+00:00",
-      "t": "Tíz év börtönt kapott Maradona idegsebésze, a bíróság egészségügyi dolgozókat ítélt el",
-      "s": "Argentínában a San Isidro-i bíróság ítéletet hozott Diego Maradona halálának ügyében. A vádlottakat büntetésre ítélték, de a beszámolók eltérően írnak a vád minősítéséről és a büntetések jellegéről.",
-      "p": [
-        "Diego Maradona 2020. november 25-én halt meg otthonában, 60 éves korában. A boncolás szerint a halál közvetlen oka tüdőödéma és szívelégtelenség volt, de a vizsgálat több súlyos betegséget is feltárt, köztük veseproblémákat, májproblémákat és alkohol- és pszichotróp szerek függőségét. A gyerekei azóta is az igazságot keresik, és azt szeretnék tudni, hogy gondatlanságból vagy szándékosan okozták-e a halálát.",
-        "A nyomozás később az utolsó napok ellátását vizsgálta. Egy vérömleny miatt két héttel a halála előtt műtétre szorult, utána pedig a lakóparkban, otthoni ellátásban részesült. Az ügyészek szerint az orvosok nem reagáltak időben a romló állapotára, miközben bizonyos tünetek már előre jelezhették a szívelégtelenség kockázatát.",
-        "A per kedden zárult ítélettel. Az egyik beszámoló szerint a vádlottak összesen 37 év börtönbüntetést kaptak. Leopoldo Luque idegsebész, Maradona személyi orvosa 10 év börtönt és 10 év orvosi gyakorlattól való eltiltást kapott. Agustina Cosachov kilenc, Nancy Forlini nyolc, Carlos Díaz négy, Mariano Perroni és Ricardo Almirón három-három év büntetést kapott.",
-        "A másik beszámoló szerint Perroni és Almirón három év felfüggesztett büntetést kapott, nem letöltendőt. Ez az egyetlen pont, ahol a két forrás a büntetések jellegében közvetlenül ellentmond egymásnak.",
-        "A vádlottak a felelősséget tagadták, és azt állították, hogy Maradona nehezen kezelhető beteg volt, aki maga is ellenállt bizonyos egészségügyi javaslatoknak. Az egyik beszámoló szerint Pedro di Spagna orvost felmentették, Gisela Dahiana Madrid ápolónő pedig külön tárgyalást kért.",
-        "Maradona lánya, Dalma az ítélethirdetés előtt nyilatkozott. A bíróság az ítélet felolvasása után elutasította az azonnali őrizetbe vétel kérelmeit, az ítélet ellen pedig fellebbezni lehet."
-      ],
-      "cav": "A két beszámoló a vád minősítéséről is eltérően ír: az egyik gondatlanságból elkövetett emberölésről, a másik eshetőleges szándékkal elkövetett emberölésről szól. A büntetések jellegében is ellentmondás van, és a szövegekből nem derül ki egyértelműen, melyik leírás pontos.",
-      "op": "Egy ilyen ügyben az ítélet önmagában kevés, ha a minősítés és a büntetések körül ennyi a bizonytalanság. Az igazságszolgáltatás hitelét az adja, hogy a döntés pontosan érthető és ellenőrizhető legyen, nem pedig az, hogy a címlapok keménységet hirdetnek.",
-      "src": [
-        [
-          "24.hu",
-          "https://24.hu/sport/foci/2026/12/22/diego-maradona-halala-itelet-gondatlansagbol-elkovetett-emberoles/"
-        ],
-        [
-          "444",
-          "https://444.hu/2026/12/22/10-ev-bortonre-iteltek-maradona-orvosat-a-legenda-halala-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         ]
       ],
       "img": "",
@@ -12950,6 +12653,10 @@
         [
           "Magyar Nemzet",
           "https://magyarnemzet.hu/belfold/2026/12/elhunyt-papp-lajos-szivsebesz"
+        ],
+        [
+          "pecsma.hu",
+          "https://www.pecsma.hu/meghalt-papp-lajos/"
         ]
       ],
       "img": "",
@@ -13379,6 +13086,10 @@
         [
           "Telex",
           "https://telex.hu/belfold/2026/12/23/palinkas-szilveszter-nato-szolgalat"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/23/palinkas-szilveszter-uj-munka-ensz-allando-magyar-kepviselet/"
         ]
       ],
       "img": "",
@@ -13594,6 +13305,10 @@
         [
           "Portfolio",
           "https://www.portfolio.hu/gazdasag/20261223/bejelentette-vitezy-david-meg-iden-12-milliard-forintot-kap-budapest-885501"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/vitezy-david-budapest-allami-tamogatas"
         ]
       ],
       "img": "",
@@ -13822,6 +13537,538 @@
         [
           "delmagyar.hu",
           "https://www.delmagyar.hu/helyi-idojaras/2026/12/milyen-ido-lesz-holnap-december-24-eso"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-63331ec448c47007fe",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T21:24:00+00:00",
+      "t": "Engedély nélkül is készülnek autók a szegedi BYD-gyárban, a sorozatgyártás csúszik",
+      "s": "A Csongrád-Csanád Megyei Kormányhivatal szerint a szegedi BYD-gyárnak sem próbaüzemre, sem más gyártási tevékenységre nincs hatósági engedélye. Az RTL Híradó értesülése szerint ennek ellenére már 300-400 elektromos autót szereltek össze az üzemben.",
+      "p": [
+        "A Csongrád-Csanád Megyei Kormányhivatal az RTL Híradó megkeresésére azt közölte, hogy a szegedi BYD-gyár jelenleg sem próbaüzemre, sem más gyártási tevékenység végzésére nem rendelkezik hatósági engedéllyel. A hírt a Portfolio, az Index és a HVG is átvette, mindhárom a csatorna forrásaira hivatkozik.",
+        "Az RTL Híradó riportja szerint az üzem saját tesztpályáján már mozognak az elkészült autók, és a gyár több csarnoka mellett is láthatók voltak a neonzöld járművek. A csatorna úgy tudja, a dolgozók egy hepehupás szakaszon, kanyarokban, gyorsításban és erős fékezésben tesztelték az első példányokat. Az Index szerint az autók BYD Dolphin Surf típusúak.",
+        "A csatorna információi alapján nagyjából 300-400 darab autót szerelhettek össze, bár azt nem lehet pontosan tudni, milyen státuszúak, és milyen céllal készültek. Ezt a számot egyik cikk sem tudja független forrásból megerősíteni.",
+        "A Magyar Gyáripari Szakszervezet alelnöke, Radics Gábor a híradónak elmondta, hogy az egyik szakszervezeti tagjuk egy autó összeszerelése közben sérült meg. A szakszervezetnek szintén nincs információja arról, hogy az eddig elkészült járműveket milyen célból kellett összeszerelni. A HVG szerint ez arra utal, hogy a gyárban már folyt gyártási tevékenység, de ezt a közlés önmagában nem bizonyítja.",
+        "A gyár készültségi szintjéről sincsenek konkrét adatok, így nem derül ki, mely csarnokok készültek el teljesen, és mi hiányzik még a termelés indulásához. A BYD a HVG megkeresésére nem reagált. Az Index felidézte, hogy Stella Li, a BYD alelnöke októberben a Bloomberg TV-nek azt mondta, az év végén kezdődik a sorozatgyártás Szegeden. Ezt az időpontot most 2027 első negyedévére tűzték ki.",
+        "Az RTL egy másik riportjában a szegedi építkezésen dolgozó magyar munkások fűtetlen csarnokokra, hiányos szociális helyiségekre és kirúgással való fenyegetésre panaszkodtak, a HVG összefoglalója szerint. Ezek a panaszok a rendelkezésre álló anyagokban nincsenek ellenőrizve."
+      ],
+      "cav": "A 300-400 darabos autószám és a gyártási tevékenység jellege az RTL Híradó értesülésén alapul, hivatalos adat nincs róla. A BYD nem reagált a megkeresésekre, így a cégtől származó magyarázat hiányzik. A munkások panaszait az anyagok csak összefoglalják, azokat a cikkek nem ellenőrizték.",
+      "op": "Ha egy gyár engedély nélkül szerel össze autókat, az nem technikai részlet, hanem a jogbiztonság próbája. A dolgozóknak, a helyi közösségnek és a közpénzből támogatott beruházásnak egyaránt joga van tudni, ki felel azért, hogy a hatósági szabályok ilyen könnyen félreérthetővé válnak.„], ”lead_check„: null",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/uzlet/20261223/nincs-gyartasi-engedelye-a-szegedi-byd-gyarnak-885523"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/23/szegedi-byd-gyar-engedely-tesztautok/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/gazdasag/20261223_byd-szeged-gyar-kormanyhivatal-nincs-gyartasi-engedely"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-247bc543bed87a3314",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T21:14:46+00:00",
+      "t": "Természetes halállal hunyt el Clint Eastwood, a család megerősítette",
+      "s": "A 96 éves Clint Eastwood természetes halállal hunyt el, a családja erősítette meg a kaliforniai hatóságoknak. A forrásokból azonban nem derül ki pontosan, milyen betegség vagy egészségügyi ok állt a halál hátterében.",
+      "p": [
+        "Kilencvenhat éves korában, természetes halállal hunyt el Clint Eastwood, a hollywoodi legenda. A Blikk szerint a színész-rendező családja szerdán erősítette meg ezt a kaliforniai Monterey megyei halottkémi és seriffhivatalnak. A család szóvivőjének közleménye alapján Eastwood december 22-én, kedden halt meg.",
+        "A családi közlemény szerint a színész a kaliforniai Carmelben lévő farmján „békésen távozott”. A részleteket a család zártkörűen kívánja kezelni, a temetés időpontját és módját nem hozták nyilvánosságra. Az Index és egy másik hírportál is ezt a tájékoztatást idézi, utóbbi a PageSix nevű lapra hivatkozva.",
+        "Az ügy egyik érdekes eleme, hogy a halálhírről a helyi hatóságokhoz nem érkezett korábban bejelentés. A Monterey megyei halottkém a Page Six magazinnak azt mondta, a kaliforniai törvények szerint orvosi felügyelet mellett, természetes okból bekövetkezett halált általában nem kell jelenteni a halottkémi hivatalnak. Hozzátette, ez megfelel a jogszabályoknak, ezért a hivatalhoz nem jutott el értesítés.",
+        "Eastwood pályafutása az 1950-es években kezdődött, és a western a védjegyévé vált. Az 1959 és 1965 közötti Rawhide című CBS-sorozatban Rowdy Yates szerepét játszotta, majd Sergio Leone spagettiwestern-trilógiájával lett világhírű. A Piszkos Harry-filmekben 1971 és 1988 között Harry Callahan felügyelőt alakította.",
+        "Rendezőként is a legnagyobbak közé került. Színészként két Oscar-jelölést kapott a legjobb férfi főszereplő kategóriában, rendezőként és producerként pedig két-két Oscar-díjat nyert a legjobb film és a legjobb rendezés kategóriában, a Nincs bocsánat és a Millió dolláros bébi alkotásaival. Négy Golden Globe-díjat, a Cecil B. DeMille-életműdíjat 1988-ban, az Amerikai Filmintézet életműdíját pedig 1996-ban kapta meg.",
+        "Utolsó szerepét a 2021-es Cry Macho – A hazaút című filmben játszotta, amelyet maga rendezett. A 2024 decemberében a Metrograph-nak adott interjújában elmondta, hogy sosem aggódott a kritikusok véleménye miatt. Nyolc gyermeke – köztük Alison, Francesca és Scott – és kilenc unokája gyászolja, valamint nővére, Jeanne Bernhardt."
+      ],
+      "cav": "A források szerint természetes halál történt, de egyik sem nevez meg konkrét betegséget vagy halálokot, a „kiderült, mi okozta” jellegű címek ezért túlzóak. A családi közleményt a források második kézből, részben a Page Six közlésére hivatkozva adják tovább.",
+      "op": "Egy 96 éves ember természetes halála nem politikai ügy, és a hírt tisztelettel kell kezelni. Jó, hogy a jogszabályok átláthatóan rögzítik, mikor kell egy halálesetet bejelenteni. A közönségnek az igazolható tényekre van joga, nem a találgatásokra.",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/sztarvilag/nemzetkozi-sztarok/clint-eastwood-halala-oka/mr6ljy5"
+        ],
+        [
+          "Index",
+          "https://index.hu/kultur/2026/12/23/clint-eastwood-halal-oka-halottkem-seriff/"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/elet-stilus/2026/12/23/clint-eastwood-halalanak-oka/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-cc97cb257aa0db88da",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:48:00+00:00",
+      "t": "Baka András aláírta a törvényeket: átalakul a GVH, a BKK, a budapesti parkolás és a trafikpiac",
+      "s": "A köztársasági elnök a december 23-i Magyar Közlönyben megjelent törvények közül többet is aláírt, amelyek a versenyhivatal vezetését, a jegybank ellenőrzését, a fővárosi parkolást és a dohánykereskedelmet érintik. A Portfolio összefoglalása szerint a változások többsége január és június között lép életbe.",
+      "p": [
+        "Baka András köztársasági elnök aláírta a Gazdasági Versenyhivatal átalakításáról szóló törvényt, pedig a jogszabállyal kapcsolatban alkotmányossági kifogások is felmerültek. Az összefoglaló szerint a GVH élén álló Rigó Csaba Balázs és a Versenytanács vezetője, Tóth András január 1-jével elveszíti posztját. Rigó a forrás szerint eredetileg 2032-ig töltötte volna be tisztségét. Az új rend értelmében a hivatal irányításában háromtagú elnökség lesz meghatározó, a vezetők kinevezésének feltételei pedig szigorodnak.",
+        "A cikk emlékeztet arra is, hogy Baka Andrást 2011-ben egy intézményi reform nyomán mentesítették a Legfelsőbb Bíróság vezetése alól, a korábbi cikkrészlet azonban nem fejti ki, hogy ez mennyiben hat a mostani döntésre.",
+        "A kutatóhálózat átalakítását célzó törvényt szintén aláírta az államfő, miután az Akadémiai Dolgozók Fóruma december 17-én előzetes alkotmányossági vizsgálatot kért tőle. A jogszabály szerint január 1-jétől a HUN-REN hálózata az MTA irányítása alatt, új néven működik tovább, az alapítói jogokat pedig az Akadémia gyakorolja. A korábban az ELTE-hez került négy kutatóközpont február 1-jétől legkorábban térhet vissza a hálózatba, a vezetési struktúra is megváltozik.",
+        "A fővárosi parkolás átszervezését öt kerületi polgármester kifogásolta, akik december közepén azt kérték az elnöktől, hogy ne írja alá a törvényt. Szerintük a változás pótlás nélkül vonja el a kerületek bevételeit. A törvényt mégis kihirdették: április 1-jétől a közterületi parkolás szabályozása és a fizetős várakozóhelyek működtetése a fővárosi önkormányzathoz kerül.",
+        "A budapesti szálláskiadási piac egyelőre változatlan marad, mert a korábbi moratórium december 31-i lejárata helyett a most kihirdetett jogszabály 2027. március 31-ig tartja fenn a korlátozást. Ez alatt az időszak alatt az új magán- és egyéb szálláshelyek nyilvántartásba vétele főszabály szerint nem lehetséges.",
+        "A BKK tulajdonosi viszonyai is átrendeződnek: a törvény értelmében az Országos Közlekedési Központnak december 31-ig meg kell szereznie a társaság felét, tőkeemelés és névértéken történő részvényvásárlás formájában. A jegybankról szóló törvény módosítása szerint január 8-tól a Magyar Nemzeti Bank felügyelőbizottsága a többségi tulajdonú cégekre és az általa létrehozott alapítványokra is kiterjeszti ellenőrzését. A szabályozásról az Európai Központi Bank is észrevételt tett, ennek ellenére elfogadták, a felügyelőbizottsági tagok díjazása pedig csökken.",
+        "A kiegészítő bányajáradék visszafizetése is elindulhat, miután az Európai Unió Bíróságának döntése nyomán már korábban szóba került a befizetett összegek visszaadása. A kérelmeket december 24-től számítva 90 napon belül lehet benyújtani, a visszatérítés pedig a jegybanki alapkamat alapján számított kamattal együtt jár. A dohány-kiskereskedelem monopóliuma június 1-jével véget ér, a közszférában dolgozók nyugdíjának kötelező szüneteltetése pedig január 1-jétől megszűnik."
+      ],
+      "cav": "Az összefoglaló egy gazdasági portál rövid kivonata, a törvények pontos szövegét és a szakmai reakciókat nem ismerteti. Az alkotmányossági aggályokról és az Európai Központi Bank észrevételeiről szóló információk másodkézből származnak, a várható hatásukról nincs adat.",
+      "op": "Ha egy versenyhivatali vezetés megbízatását évekkel a lejárat előtt szünteti meg a törvényhozás, az nemcsak a személyekről szól, hanem a hivatal függetlenségéről is. A nyilvánosságnak joga van tudni, hogy ezek a döntések valóban a működést javítják-e, vagy csak a hatalom kezét erősítik.",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-a81a7437b3f5a44335",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:40:40+00:00",
+      "t": "Baka András aláírta a GVH vezetőinek elmozdítását lehetővé tevő törvényt",
+      "s": "A köztársasági elnök aláírta a Gazdasági Versenyhivatal átalakításáról szóló törvényt, így a hivatal elnökének és helyettesének távozása január 1-jén válhat esedékessé. Ugyanebben a Magyar Közlönyben a jövő évi költségvetés is megjelent.",
+      "p": [
+        "A szerda esti Magyar Közlönyben megjelent a Gazdasági Versenyhivatal átalakításáról szóló törvény, amelyet Baka András írt alá. A lapokban megjelent beszámolók szerint Rigó Csaba elnöknek és Tóth András elnökhelyettesnek el kell hagynia hivatalát, a HVG szerint január 1-jén.",
+        "Az aláírás azért kapott különös figyelmet, mert korábban többen kétségbe vonták, hogy az államfő elfogadja-e a vezetők idő előtti eltávolítását. A HVG tájékoztatása szerint Rigót az előző államfő 2032-ig nevezte ki, így megbízatása a törvény nélkül még évekig tartott volna.",
+        "Magyar Péter miniszterelnök a törvénytervezetet úgy jellemezte, hogy „újabb NER-bábuk távoznak”. A nyilatkozó szakértők többsége ugyanakkor kétségesnek tartotta, hogy a hivatal átszervezése elegendő jogalapot ad-e a vezetők mandátumának megszüntetésére, a HVG szerint pedig egyesek barbárnak nevezték a javaslatot.",
+        "A jogi vita ismerős a múltból. 2010-ben az Orbán-kormány is megpróbálta idő előtt leváltani a versenyhivatal két elnökhelyettesét, ezt azonban az Alkotmánybíróság Sólyom László köztársasági elnök kezdeményezésére megakadályozta. A cikkek szerint a mostani eset Baka Andrással kapcsolatos saját korábbi ügyére is emlékeztet, hiszen őt 2011-ben a Legfelsőbb Bíróság elnöki posztjáról távolították el, miután az intézmény nevét és működési keretét átalakították.",
+        "Sokan arra számítottak, hogy a köztársasági elnök megvétózza a törvényt, ez azonban nem történt. A Sándor-palota honlapján a beszámolók szerint nem jelent meg külön közlemény az aláírásról sem.",
+        "Az elnök ugyanazon a napon további törvényeket is kihirdetett. Ezek között van a 2027-es központi költségvetés és az azt megalapozó csomag, a tudományos kutatóhálózat Magyar Tudományos Akadémia keretei közé történő visszahelyezéséről szóló törvény, a Magyar Nemzeti Bankról szóló törvény módosítása, valamint az Európai Ügyészséghez való csatlakozást lehetővé tevő jogszabály. A beszámolók szerint a kutatóhálózat nem a korábbi szervezeti formájában kerül vissza az MTA-hoz. Összesen 16 törvény jelent meg, és további 21 vár kihirdetésre."
+      ],
+      "cav": "A szakértői kétségek és a barbárnak nevezés a HVG beszámolóján alapulnak, a források nem nevezik meg konkrétan a megszólalókat. A Rigó Csaba megbízatásának 2032-ig szóló időpontja és az eltávolítás pontos dátuma is csak a közölt beszámolókban szerepel, hivatalos forrással nem ellenőrizhető.",
+      "op": "Ha a független hivatal vezetőinek mandátuma a törvényhozás egyszeri döntésével megszűnhet, az a jogbiztonságot és a piacfelügyelet hitelét kérdőjelezi meg. Az államfő hallgatása nem helyettesíti az indoklást: a nyilvánosságnak joga van tudni, mi alapján lesz vége egy hosszú megbízatásnak.",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/12/23/baka-andras-gvh/"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/23/gazdasagi-versenyhivatal-gvh-vezeto-levaltas-baka-andras/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/gazdasag/20261223_a-koztarsasagi-elnok-kihirdette-a-versenyhivatal-atalakitasarol-szolo-torvenyt"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-de7491d07855eff237",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:30:00+00:00",
+      "t": "Megdőlt a fővárosi legmagasabb minimum-hőmérsékleti rekord, a HungaroMet szerint",
+      "s": "A HungaroMet közlése szerint kedden Budapesten a Lágymányoson mért éjszakai hőmérséklet nem süllyedt 7,9 Celsius-fok alá, ezzel közel négy évtizedes rekord dőlt meg. Az országban sehol nem fagyott.",
+      "p": [
+        "A meteorológiai szolgálat szerdán közzétett tájékoztatása szerint a kedd szokatlanul enyhe időt hozott Magyarországon. A HungaroMet Zrt. honlapján megjelent összefoglaló alapján a főváros legmagasabb minimum-hőmérsékleti rekordja dőlt meg.",
+        "Lágymányoson éjszaka a levegő hőmérséklete mindössze 7,9 Celsius-fokig csökkent. A korábbi csúcsot 1987-ben mérték Krisztinavárosban, akkor 7,1 fokot regisztráltak a legalacsonyabb értéknek. Az új rekord tehát 0,8 Celsius-fokkal múlta felül a régit.",
+        "A szolgálat beszámolója szerint az ország egészében magas maradt a minimum-hőmérséklet, és egyetlen pontján sem alakult ki fagy. A nagyrészt borongós, párás és többfelé esős idő miatt a napi hőingás is kicsi volt, vagyis a nappali és az éjszakai értékek között alig volt különbség.",
+        "A rekordot a közlés a helyi mérésre alapozza, az országos képről csak a HungaroMet összefoglalója alapján lehet képet kapni. Az, hogy a mért érték egyetlen állomás adata, nem jelenti automatikusan, hogy az egész fővárosban ennyire enyhe volt az éjszaka, ezt a forrás nem részletezi.",
+        "A szolgálat friss előrejelzése szerint szenteste napján több helyen csapadék várható, de a legtöbb helyen eső formájában. Az Északi-középhegység magasabb csúcsain havazás is előfordulhat, az ország nagy részén viszont elmaradhat a fehér karácsony.",
+        "A forrás szerint a december közepén is hasonló, enyhe időjárás jellemezte az időszakot, de a közlés nem ad átfogó összehasonlítást korábbi évek decemberi adataival. Így a rekord önmagában nem mond sokat az éghajlati tendenciákról, csak az adott napok helyzetét mutatja."
+      ],
+      "cav": "A cikk egy hírügynökségi jellegű összefoglaló alapján készült, az eredeti meteorológiai adatsor nem szerepelt a forrásban. A közölt rekord egyetlen budapesti mérőponthoz kötődik, a forrás nem írja le, mennyire reprezentatív ez a főváros egészére nézve. A hírfolyam több, nem kapcsolódó ajánlatot és címet is tartalmaz, ezekről a cikk nem ír.",
+      "op": "Egy rekord önmagában nem bizonyít semmit, és a lakosságnak joga van tudni, mire épül a közölt szám. A meteorológiai adatok nyilvánossága az ellenőrizhetőség alapja, ezért a jövőben is elvárható, hogy a HungaroMet részletes mérési adatsort tegyen közzé. Hol van az a hosszú idősor, amely megmutatja, hogy ez tényleg kivétel, nem pedig a következő évek új normálja?",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/utazas/20261223/ilyen-meg-nem-volt-budapesten-decemberben-megdolt-egy-kozel-40-eves-idojarasi-rekord-1211273"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-bb53969388766b4a27",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:15:00+00:00",
+      "t": "Felháborodást keltett a Sky News Clint Eastwood-megemlékezése",
+      "s": "A brit Sky News hétperces összeállítással emlékezett meg Clint Eastwoodról, akinek halálát követően a nézők egy része élesen bírálta a műsor egyik megjegyzését. A kritikusok szerint a méltatásba nem illett a mai társadalmi viták szempontja.",
+      "p": [
+        "Clint Eastwood december 22-én, 96 éves korában hunyt el családi otthonában, a kaliforniai Carmelben. A másnap bemutatott összeállítást Katie Spencer vezette, aki a színész filmes pályafutását és ikonikus szerepeit idézte fel. A műsorvezető az amerikai filmművészet meghatározó alakjaként, a kemény, szűkszavú férfihősök megtestesítőjeként beszélt róla, és említette a Piszkos Harry-filmeket, valamint a westernszerepeket is.",
+        "A vitát az a mondat váltotta ki, amelyben Spencer szerint Eastwood néhány filmjét ma már más szemmel néznek. A műsorvezető a Daily Star beszámolója szerint a bizonyos férfias vonásokat a „toxikus maszkulinitással” hozta összefüggésbe, és azt is megjegyezte, hogy a filmek gyakran színes bőrű szereplőket ábrázoltak ellenfélként. Hozzátette ugyanakkor, hogy a közönség annak idején rajongott a vadnyugati történetek erkölcsileg összetett világáért.",
+        "A nézők egy része az X-en fejezte ki felháborodását. Többen azt sérelmezték, hogy a megemlékezésben a színész örökségének felidézése mellett politikailag terhelt kérdések is előkerültek, és egyesek szerint a műsor a filmes pályafutásra kellett volna összpontosítson. Az egyik hozzászóló „szánalmasnak” nevezte az összeállítást.",
+        "A források nem közlik, hány néző reagált összesen, és a Sky News részéről nincs ismertetve válasz a kritikákra. A kifogásokat a Daily Star közvetítésében ismerjük, így a műsorvezető pontos szavait csak második kézből tudjuk."
+      ],
+      "cav": "A műsorvezető megjegyzéseiről szóló beszámoló második kézből, a Daily Star közvetítésében származik, az összeállítás eredeti szövegét nem láttuk. A források nem mondják meg, hány néző bírálta a műsort, és a csatorna sem reagált a kritikákra.",
+      "op": "Egy megemlékezésben joggal kérdezhetjük, a életmű vagy a mai viták kerüljenek-e középpontba. A kritika akkor ér valamit, ha érvekre épül, nem gúnyra. Hol húzódik a határ a történelmi kontextus és az utólagos ítélkezés között?",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/nagyvilag/2026/12/clint-eastwood-bucsuztatas-botrany"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-87074c0ef345a0600d",
+      "r": "Megyei",
+      "m": "Pest",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:12:00+00:00",
+      "t": "2027 közepére újranyílhat a népligeti Planetárium, 697 millió forintból újítják fel",
+      "s": "A népligeti Planetárium évek óta zárva van, a közlekedési és beruházási miniszter szerint 2027 első félévének végén újranyílhat. A felújítást 697 millió forintos támogatásból végzik.",
+      "p": [
+        "Vitézy Dávid közlekedési és beruházási miniszter Facebook-videójában jelentette be, hogy a Magyar Műszaki és Közlekedési Múzeum 697 millió forintos támogatásból újítja fel a népligeti Planetáriumot. A miniszter szerint a létesítmény 2027 első félévének végén nyithat újra. A tárcavezető a forrás biztosításáról szóló támogatási szerződést már alá is írta.",
+        "A beruházás előzménye, hogy az Országgyűlés idén ősszel döntött az évek óta zárva álló intézmény állami tulajdonba vételéről, a fenntartói feladatokat pedig a múzeumra bízta. A megítélt keretből a nyitáshoz szükséges épületgépészeti és belső munkákat végzik el. Korszerűsítik a fűtési rendszert, felújítják a mosdókat, és megújítják az audiovizuális eszközparkot.",
+        "Új projektorokat kapnak, a régi Zeiss-optikát pedig újra üzembe helyezik. A múzeum emellett új időszaki kiállítást is létesít. A támogatás a közvetlen újranyitáson túl az épület átfogó modernizációjának előkészítését is fedezi, így a teljes körű akadálymentesítés és az energetikai korszerűsítés tervezése is ebből a forrásból indul.",
+        "A rendelkezésre álló információk szerint a miniszteri bejelentés és a múzeumnak szóló fenntartói megbízás egybecseng, a közlekedési tárca és a múzeum közötti pontos munkamegosztás azonban a leírásokból nem derül ki teljes egészében."
+      ],
+      "cav": "A határidő és az összeg a miniszter bejelentésén alapul, a végleges költségekről és a munkák ütemezéséről a források nem nyilatkoznak. A másodlagos forrásként megjelenő tájékoztatások eltérő részletességgel írnak az újranyitás időpontjáról.",
+      "op": "Közpénzből újul meg egy állami intézmény, ezért a 697 milliós keret felhasználását és a 2027-es határidőt is nyilvánosan ellenőrizhetőnek kell látnia az adófizetőknek. A bejelentett dátum még nem teljesített ígéret, és a hitelességet az fogja eldönteni, hogy a költségek és a menetrend a végén is egyeznek-e a most közöltekkel.",
+      "src": [
+        [
+          "budapestkornyeke.hu",
+          "https://budapestkornyeke.hu/jovo-ev-kozepere-ujranyithat-a-nepligeti-planetarium-697-millio-forintbol-ujitjak-fel/"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/ingatlan/20261223/vitezy-david-2027-kozepere-ujra-megnyilhat-a-nepligeti-planetarium-885489"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-a6627665dfba91efa7",
+      "r": "Megyei",
+      "m": "Győr-Moson-Sopron",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T20:06:14+00:00",
+      "t": "Szenteste még nyitva a szlovák oldalon: eltérő boltzár Komáromban és Párkányban",
+      "s": "Míg a magyarországi nagy élelmiszerüzletek karácsonykor zárva tartanak, a Duna túloldalán szenteste délelőtt még lehet bevásárolni. A Kisalföld a szlovákiai nyitvatartási időket foglalta össze.",
+      "p": [
+        "Az ünnepi zár miatt a határ menti lakók gyakran csak a szomszédos országban juthatnak hozzá a hiányzó alapanyagokhoz. Szenteste reggelén Észak-Komáromban és Párkányban még a délelőtt folyamán lehet boltba menni, a magyar oldalon viszont erre már nem lesz lehetőség.",
+        "A szlovák szabályozás szerint december 24-én délig lehet nyitva tartani, a nagy láncok azonban többnyire 11 órakor zárnak. Az észak-komáromi Billa üzletekben már 10 órakor véget ér a vásárlás.",
+        "A Podnikajte.sk a láncok közlése alapján arról számolt be, hogy a dunaszerdahelyi, a nagymegyeri és a zselízi Billák is 10 órakor zárnak. Az ógyallai és a gútai Lidl eltérő nyitvatartással működhet, ezért indulás előtt érdemes ellenőrizni az adott üzlet időpontját.",
+        "Karácsony két napján a nagy élelmiszerüzletek Szlovákiában sem lesznek nyitva. Benzinkutas boltok, a COOP Jednota éjjel-nappal működő egységei és az ügyeletes patikák maradnak elérhetők. A Körkép.sk szerint a Metro december 26-án 10 és 20 óra között fogadja a vásárlókat.",
+        "Az év utolsó napján a Lidl, a Kaufland és a Biedronka jellemzően este 6 óráig, a Tesco egyes áruházai 7 óráig tartanak nyitva, a Billa pedig legkésőbb 5 órakor zár. Újév napján ismét zár lesz a határ túloldalán, vízkeresztkor viszont a Kemma szerint már kinyithatnak az üzletek.",
+        "Mivel az időpontok több, átvett forrásra épülnek, a cikk nem tudja ellenőrzött adatként kezelni őket. A boltok tényleges nyitvatartását indulás előtt mindenképp érdemes megerősíteni."
+      ],
+      "cav": "A cikk több szlovák portál és hírforrás közléseire támaszkodik, a nyitvatartási időkről nem saját ellenőrzés áll rendelkezésre. Az egyes üzletek eltérhetnek az általános időpontoktól, a források pedig nem mindenhol egyeznek, például a Billa zárási idejét egyes helyeken 10, másutt 11 órának említik.",
+      "op": "Az ünnepi zár a határ menti családokat kényszeríti arra, hogy órákat számoljanak és külföldi boltokat keressenek, miközben a döntés költségei a hétköznapi vásárlóknál csapódnak le. Kinek a kényelmét szolgálja egy ilyen szabályozás, ha a bevásárlást a határ túloldalán kell megoldani? A hatóságoknak meg kellene magyarázniuk, miért nincs rugalmasabb ünnepi nyitvatartás.",
+      "src": [
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/helyi-kozelet/2026/12/meg-is-kene-boltba-mennek-karacsonykor-mutatjuk-mely-uzletekbe-tudsz-meg-beszaladni-karacsonykor"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-aa2cc0218fc653bf2e",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T19:59:00+00:00",
+      "t": "Nem volt telitalálat a Skandináv lottón, a következő héten 490 millió a főnyeremény",
+      "s": "December 23-án este kihúzták a Skandináv lottó 2026/52. heti nyerőszámait. A Pénzcentrum szerint nem volt telitalálatos szelvény, ezért a következő játékhéten 490 millió forint keresi gazdáját.",
+      "p": [
+        "A Skandináv lottóban 35 számból kell hetet kiválasztani, ezért a hazai Ötöslottó és Hatoslottó mintájára Heteslottó néven is emlegetik a játékot. A számok hetente egy kézi és egy gépi sorsoláson vesznek részt, mindkettőn 7-7 számot húznak ki. A forrás szerint így a játék két külön sorsolásra épül, és mindkettő önálló esélyt ad a nyereményre.",
+        "Pénznyereménnyel az jár, akinek valamelyik vagy mindkét sorsoláson legalább 4 találata van. A főnyereményt az jelenti, aki egy sorsoláson mind a 7 számot eltalálja, vagyis az egy sorsoláson elért telitalálat. Ez a szabály a játékosok számára a legfontosabb információ, hiszen a kisebb találatok is hozhatnak nyereményt.",
+        "A 2026/52. héten a főnyeremény 400 millió forint volt. A Pénzcentrum összefoglalója szerint ezen a héten nem született telitalálatos szelvény, így a pénz nem talált gazdára, és a következő játékhétre átkerült.",
+        "Ennek következtében az 52. játékhéten 490 millió forint lesz a tét. A forrás ezt a játékhetet nevezi meg, ám a két, egymáshoz közeli összeg és a hétszámozás miatt az olvasónak érdemes a hivatalos közlésekkel összevetnie az adatokat, mielőtt döntést hoz.",
+        "A forrásban szereplő rövid hírek között az is szerepel, hogy karácsonykor több lottózó bezár, és egyes játékoknál a szelvényfeladás és a sorsolás időpontja is módosul. Hogy pontosan mely helyekről és mikor van szó, azt az összefoglaló nem részletezi, ezért ezeket az adatokat a szolgáltatótól érdemes megerősíttetni.",
+        "A kihúzott számokat az általunk látott szöveg nem tartalmazza, ezért azok nem szerepelnek az írásban. A teljes nyerőszámokat és a nyereménykategóriákat a játék hivatalos kiírásából lehet ellenőrizni, a pontos kifizetési feltételekkel együtt."
+      ],
+      "cav": "A forrás nem közli a kihúzott számokat, és nem részletezi a nyereménykategóriák kifizetési adatait. A 400 és a 490 millió forintos összeg a forrás állításán alapul, és a két összeg ugyanazon 52. játékhetet említi, ezért a pontos időzítés nem teljesen egyértelmű. A karácsonyi nyitvatartási változásokra vonatkozó információ is csak rövid utalás.",
+      "op": "Egy lottó főnyereménye sokak számára reménykeltő, de a rendszer működése mögött közpénzek és a játékosok pénze áll. Azt kellene látnunk, hogy a nyeremények, a sorsolások és a módosítások minden részlete nyilvános és ellenőrizhető legyen. Ha a szabályok csak a szelvénybeadók számára világosak, a bizalom gyorsan elfogy.",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/szorakozas/20261223/friss-a-skandinav-lotto-nyeroszamai-az-52-heten-1211288"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-1031fb0a233b4be7c2",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T19:56:39+00:00",
+      "t": "Skandináv lottó: 400 millió forintos várható főnyeremény volt a december 23-i sorsoláson",
+      "s": "A Skandináv lottó december 23-i, szerdai sorsolását különösen nagy érdeklődés kísérte, mert az előző héten nem született hét találatos szelvény. A főnyeremény ezért tovább nőtt, és a következő húzásra 400 millió forintos várható nyereményt hirdettek meg.",
+      "p": [
+        "A szerda esti sorsolás előtt sokan abban bíztak, hogy az általuk megjelölt számok között ott lesz mind a hét nyerőszám. A beszámolók szerint a játékosok figyelmét elsősorban a nagy összeg vonzotta, ezért a húzás a hét egyik legtöbbet figyelt eseménye lett.",
+        "A játék sajátossága, hogy egyetlen szelvénnyel két külön sorsoláson is részt vehettek a résztvevők. Először gépi, majd kézi húzás következett, és mindkettőnél hét-hét számot választottak ki az 1 és 35 közötti számtartományból. Így a játékosoknak két alkalommal is nyílt lehetőségük arra, hogy eltalálják a szerencsés számokat.",
+        "A december 23-i húzást azért övezte fokozott érdeklődés, mert a múlt heti sorsoláson nem született telitalálat. A hét találatot elérő szelvény hiányában a főnyeremény nem talált gazdára, ezért tovább növekedett, és a forrásokban szereplő tájékoztatás szerint erre a hétre már 400 millió forintos várható nyereményt hirdettek meg.",
+        "A Skandináv lottón a főnyeremény mellett kisebb találatokhoz is jártak nyeremények. A cikkek szerint már négy helyes szám eltalálásával is lehetett nyerni, a magasabb találatszám pedig természetesen nagyobb nyereményt jelentett. Ez azt jelenti, hogy a szelvények többsége is kaphatott valamilyen összeget, nem csupán a teljes találatot elérők.",
+        "A sorsolás után derült ki, hány szelvényen lett négyes, ötös vagy hatos találat, illetve hogy talált-e gazdára a több százmillió forintos főnyeremény. A közlések szerint a pontos nyereményösszegek és a nyertesek száma a Szerencsejáték Zrt. hivatalos eredményközlésében szerepelt, így az eredményre a szervező közlése a mérvadó forrás.",
+        "Ezek az írások azonban maguk nem részletezik a végeredményt. Nem szerepel bennük konkrét nyereményösszeg, nyertesek száma vagy annak megnevezése, hogy kinek jutott a főnyeremény, csupán a sorsolás menetét és a várható összeget ismertetik. Aki pontos adatokra kíváncsi, annak a hivatalos eredményközlésre kell támaszkodnia, nem ezekre a rövid beszámolókra."
+      ],
+      "cav": "A forrásokban nincs konkrét nyereményösszeg, nyertesszám vagy a főnyeremény nyertesének neve; a 400 millió forintos összeg a sorsolás előtti várható nyereményre vonatkozik. A szövegek szinte szó szerint egyeznek, így nem független forrásokból származnak, az eredményre pedig csak a Szerencsejáték Zrt. hivatalos közlésére hivatkoznak.",
+      "op": "A lottóban a remény könnyen eladható, ezért a nyilvános eredmény a játékosok egyetlen valódi védelme. Ha a főnyereményről csak „várható” összegeket és hivatkozásokat közölnek, a nyertesek és a szelvények számának nyílt közzététele nem lehet alku tárgya. Aki pénzt kér a szerencsétől, annak átláthatóságot is kell adnia.„]",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/skandinav-lotto-december-23-i-sorsolas-nyeremeny"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-65fd26d5f7b4c8262b",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T19:46:28+00:00",
+      "t": "Meghalt egy 47 éves nő a budapesti Bajcsy-Zsilinszky Kórházban, a családja mulasztást sejt",
+      "s": "Egy 47 éves, háromgyermekes nő a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán halt meg. A férje és szemtanúk szerint a nő legalább másfél órán át nem kapott ellátást, a kórház ugyanakkor nem tárt fel mulasztást.",
+      "p": [
+        "Az Index az RTL Híradó beszámolására hivatkozva írt arról, hogy a 47 éves nő kedd délután került a sürgősségi osztályra, miután a mentők szállították oda. Az asszony 47. születésnapját hétfőn ünnepelte. A beszámolók szerint háromgyermekes anya volt.",
+        "A férje, Kuti János elmondása szerint felesége két nappal korábban nyakfájásra panaszkodott. Az orvosi ügyeleten fájdalomcsillapítót kapott, majd hazaküldték, beutalót azonban nem tudtak érvényesíteni, mert a fül-orr-gégészeti osztályra nem jutottak el. Később a nő lába erősen fájt, és egyre nehezebben kapott levegőt. A betegirányítás a férj szerint azt tanácsolta, hogy emeljék fel a lábát, és ne mozgassák. A férfi úgy fogalmazott, a mentőorvos érdemben nem vizsgálta meg a feleségét, a család kérésére azonban mégis a mentőautóba ültették, és a kórházba vitték.",
+        "A férj állítása szerint a kórházban sem megfelelően ellátták az asszonyt: a váróterembe ültették, ahol egyedül maradt. A szemtanúk beszámolója szerint a váróban 25-30 ember tartózkodott, és a nő állapota az ott töltött idő alatt romlott. Az egyik szemtanú elmondta, hogy többször szóltak a kórházi dolgozóknak, akik azt válaszolták, hogy várja ki a sorát. A beszámolók szerint másfél óra alatt egészségügyi dolgozó nem ment oda hozzá. Ezek az állítások a szemtanúktól és a családtól származnak, független forrásból nem ellenőrizhetők.",
+        "A kórházi dolgozók a haláleset után újraélesztést kezdtek, amelyet információk szerint mintegy egy órán át folytattak korszerű eszközökkel, de nem tudták megmenteni a nő életét. Az intézmény előzetes vizsgálatot indított, amelybe az ügyben érintett valamennyi kórházi dolgozót bevonta. A kórház közlése szerint az ellenőrzés nem tárt fel mulasztást. Az eredményeket megküldték az Egészségügyi Minisztérium illetékes államtitkárságának.",
+        "A férj a történtek után felvette a kapcsolatot a kórház betegjogi képviselőjével, majd feljelentést tett a rendőrségen. Információk szerint a rendőrök már megjelentek az intézményben. A betegjogi képviselő tanácsa alapján a férj hatósági patológiai vizsgálat kezdeményezését is tervezi, amellyel azt akarják tisztázni, mi okozta a halált, és megmenthető lett volna-e az élet időben kapott ellátással. Az Országos Mentőszolgálat közölte, hogy vizsgálja az esetet, és megteszi a szükséges intézkedéseket.",
+        "Az Index és a Magyar Nemzet is a fenti elemekre épít, a részletek azonban nagyrészt a családtól és a szemtanúktól származnak. A Magyar Nemzet cikke szerint a férj feljelentést tett, a kórház és a mentőszolgálat vizsgálja az ügyet, de az eddig nyilvános információkból nem derül ki, hogy a rendőrség milyen eljárást indított, vagy a vizsgálatok mikorra zárulnak."
+      ],
+      "cav": "A szemtanúk és a férj beszámolója nem független megerősítés: a várakozási idő és az ellátás hiánya egyelőre nincs hivatalosan igazolva. Nem derül ki, hogy a mentőszolgálat, az ügyeleti orvos vagy a kórház mely lépése volt érdemi, és a halál okát csak a patológiai vizsgálat tisztázhatja.",
+      "op": "Egy család gyásza nem lehet a viták tárgya, de a kérdés túlmutat egy kórházon: legalább másfél óra várakozásról és egy hiányzó beutalóról van szó. Az átláthatóság nem kegy, hanem a betegek joga, ezért a vizsgálatok eredményét nyilvánosan kell megismerni. Addig a felelősség kérdését nem döntheti el sem a kórház hivatalos közleménye, sem a család dühe.",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/bajcsy-zsilinszky-korhaz-surgossegi-osztaly-meghalt-no"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/23/meghalt-haromgyerekes-anya-bajcsy-zsilinszky-korhaz-surgossegi-ellatas/"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261223/tragedia-a-bajcsy-zsilinszky-korhazban-kozlemenyt-adott-ki-a-miniszterium-megszolalt-hegedus-zsolt-is-885529"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/korhaz-meghalt-bajcsy-zsilinszky-edesanya"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-f06ca5552e6f4cfe60",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T19:10:51+00:00",
+      "t": "Ronaldo gólt szerzett az al-Ahli elleni győzelemben, az ezres gólhatár egyre közelebb került",
+      "s": "Cristiano Ronaldo az al-Nassr 3-1-es sikerével az al-Ahli ellen 41 évesen is eredményes volt, a 72. percben büntetőből talált be. Pályafutása ezredik góljához már csak kevés találat hiányzik, bár a pontos szám a statisztikai forrásonként eltér.",
+      "p": [
+        "Az al-Nassr 3-1-re nyert az al-Ahli ellen. A gólokat Toney (59., 11-esből), Al-Gamdi (9.), Ronaldo (72., szintén 11-esből) és Mané (88.) szerezte.",
+        "A 41 éves portugál négy évvel a Szaúd-Arábiába igazolása után is a hazai futball meghatározó alakja. Egy közzétett videó szerint a szélről több játékost is kicselezett, mielőtt a büntetőterületen elgáncsolták.",
+        "A szaúdi Ar-Rijadíja sportlap statisztikái szerint Ronaldo az első labdarúgó, aki a szaúdi Szuperkupa három egymást követő döntőjében is gólt szerzett.",
+        "A szaúdi liga gólszámítása alapján mindössze nyolc találat hiányzik az ezres határhoz. A Sky Sports ugyanakkor arra hívta fel a figyelmet, hogy egy októberi találatot az Opta öngólként könyvelt el. Az adatbázisok szerint így jelenleg 991 vagy 992 gólnál jár.",
+        "A spanyol AS értesülése szerint a játékost kisebb izompanaszok miatt cserélték le a mérkőzés hajrájában. Ez az információ egyelőre csak a lap forrására támaszkodik, hivatalos klubközlésről a rendelkezésre álló anyag nem szól.",
+        "A cikk szerzője szerint a gólrekord 2027-ben várhatóan megdőlhet, bármelyik számítási módszer is a helyes."
+      ],
+      "cav": "A pontos gólszám forrásonként eltér, mert az Opta egy októberi találatot öngólnak számolt. Az izompanaszokról szóló információ a spanyol AS értesülésén alapul, és nincs róla hivatalos klubközlés a forrásokban.",
+      "op": "Egy 41 éves játékos mérföldköve sportsiker, de a számolás körül már most vita van, és az egészségi állapotról is csak második kézből tudunk. Kíváncsi lennék, hogy a klub ugyanilyen nyíltan beszél-e majd a sérülésekről, amikor a rekord a tét.",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/sport/2026/12/cristiano-ronaldo-szaudi-szuperkupa-gyozelem-trofea"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-df814e8376d0365287",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 23.",
+      "published_at": "2026-12-23T19:04:00+00:00",
+      "t": "Ronaldo tizenegyesével nyert az al-Nasszr a Szaúdi Szuperkupán, de sérülten hagyta el a pályát",
+      "s": "Az al-Nasszr 3-1-re legyőzte az al-Ahlit a Szaúdi Szuperkupa döntőjében, a győztes gólokat Cristiano Ronaldo tizenegyesével és Sadio Mané lövésével szerezte. Ronaldo a 76. percben sérülten távozott a pályáról.",
+      "p": [
+        "Az al-Nasszr 3-1-es győzelemmel nyerte meg a Szaúdi Szuperkupát az al-Ahli ellen, ezzel a csapat a klub második hivatalos trófeáját szerezte meg. A beszámoló szerint Cristiano Ronaldo tizenegyesből szerzett kulcsfontosságú gólt, amellyel a cikk állítása szerint 992 találatnál tart pályafutása során.",
+        "Az első félidőben az al-Ahli volt az aktívabb fél, nagyobb intenzitással játszott és többet birtokolta a labdát. Az al-Nasszr azonban hamar veszélyes helyzetekhez jutott, és a 2. percben már a kapufát találta el, majd João Félix gólpasszából al-Ghamdi volt eredményes.",
+        "A fordulás után Ivan Toney tizenegyesből egyenlített az al-Ahlinak, akinek a cikk szerint 20 góljával a bajnokság góllövőlistáját vezeti. A gól után az al-Nasszr gyorsan reagált: Mané és João Félix is tiszta helyzetet dolgozott ki, majd Ronaldo kiharcolt és értékesített egy újabb büntetőt.",
+        "A mérkőzés végén Mané lapos lövéssel állította be a végeredményt. Ronaldo a 76. percben sérülten hagyta el a pályát, a cikk szerint vitrinjében már 37 trófea sorakozik. A sérülés súlyosságáról és a kihagyás hosszáról azonban a forrás nem nyújt pontos információt."
+      ],
+      "cav": "A források nem közlik Ronaldo sérülésének pontos jellegét és azt, hogy mennyi időt fog kihagyni. A gólszámokat és a trófeák számát a beszámoló állítja, független megerősítés nélkül. Az al-Ahli edzőjének nyilatkozatai sem szerepelnek az anyagban.",
+      "op": "Egy világsztár sérülése nem csupán sportszakmai kérdés, hiszen a szurkolók, a szponzorok és a sportfogadók is ebből döntenek. A klubnak és az illetékeseknek tisztán kell közölniük, mennyire súlyos a helyzet, mert a pontos tájékoztatás nem kegy, hanem a nyilvánosság joga.„]",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/sport/futball/2026/12/23/-szaudi-szuperkupa-gyoztes-cristiano-ronaldo-de-serulten-hagyta-el-a-palyat/"
         ]
       ],
       "img": "",
