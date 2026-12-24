@@ -10282,38 +10282,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-e5035a36b0ddfb005f",
-      "r": "Külföld",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 14.",
-      "published_at": "2026-12-14T19:15:03+00:00",
-      "t": "Trump tűzszünetet jelentett be az orosz–ukrán háborúban, Putyin videóhívással kapcsolódott be a G20-ra",
-      "s": "Donald Trump amerikai elnök a miami G20-as találkozón azt mondta, Oroszország az ünnepekre is tűzszünetet vállal az orosz–ukrán háborúban. Vlagyimir Putyin online jelenléttel vett részt a konferencián.",
-      "p": [
-        "A találkozó nyitóbeszédében Trump azt jelentette be, hogy Oroszország a szilveszteri, az ortodox és a nyugati karácsonyi időszakra is hajlandó tűzszünetet tartani. Szerinte mindkét fél békét akar, a háborút pedig „abszurd”nak nevezte.",
-        "Trump szerint Putyin és Volodimir Zelenszkij közötti gyűlölet akadályozza a megállapodást. Hozzátette, ilyen légkörben nehéz megegyezést kötni.",
-        "Putyin a konferencián Trump külön meghívására, csak online jelenléttel szólalt meg. Kijelentette, hogy Oroszország szerint nem inváziós célból, hanem a legitim Ukrajnáért harcol. Üdvözölte, hogy a békét többen sürgetik, ugyanakkor szerinte az ukrán hatalomnak igazolnia kell legitimitását.",
-        "Az orosz elnök szerint nem köthető békeszerződés az általa szabott feltételek nélkül. A jelen lévő európai vezetőknek címezve bírálta az Oroszország ellen bevezetett uniós szankciókat, amelyek szerinte inkább Európának ártanak.",
-        "A beszámoló szerint a tűzszünetre vonatkozó bejelentés Trump szavaira épül. A forrás nem mutatja be, hogy Moszkva vagy Kijev ezt megerősítette volna, és a konkrét feltételekről sem ír."
-      ],
-      "cav": "A tűzszünetről szóló bejelentés Trumptól származik, független megerősítés a cikkben nincs. A forrás egyetlen lapra támaszkodik, és a beszámoló egyes részei (például okostelefonok, mikulásvirág) nem kapcsolódnak a témához.",
-      "op": "Egy tűzszünet bejelentése még nem béke, és a szép szavak nem pótolják az ellenőrizhető lépéseket. Ha a felek komolyan tárgyalni akarnak, a vállalásokat nyilvánosan számon kell kérni. Ki vállalja a felelősséget, ha az ígéret az ünnepek után elmarad?",
-      "src": [
-        [
-          "HVG",
-          "https://hvg.hu/vilag/20261214_g20-donald-trump-vlagyimir-putyin-orosz-ukran-haboru"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
       "id": "rss-abbe4a4bc812b697ee",
       "r": "Közélet",
       "m": "",
@@ -13862,6 +13830,10 @@
         [
           "egerhirek.hu",
           "https://egerhirek.hu/2026/12/24/megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet/kozelet/egerhirek"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/24/megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         ]
       ],
       "img": "",
@@ -14122,38 +14094,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-32fc96007ef65f73de",
-      "r": "Gazdaság",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Jelentett",
-      "time": "dec. 24.",
-      "published_at": "2026-12-24T11:18:07+00:00",
-      "t": "Januártól 3 százalékkal emelkednek a nyugellátások, a vendégmunkás-keret 10 ezerre csökken",
-      "s": "Megjelent a Magyar Közlönyben a nyugellátások januári 3 százalékos emeléséről szóló kormányrendelet, amely mellett a kormány a harmadik országbeli munkavállalók foglalkoztatását is szigorítja. A munkaügyi változások a 2027-es évtől érvényesek.",
-      "p": [
-        "A Magyar Közlönyben szerdán este megjelent kormányrendelet szerint a nyugellátások és több más ellátás januártól 3 százalékkal emelkedik. Az emelés kiterjed az öregségi, az özvegyi és a szülői nyugdíjra, az árvaellátásra, a baleseti hozzátartozói nyugellátásra, a korhatár előtti ellátásra, a fogyatékossági támogatásra, valamint több kiegészítő támogatásra is. A rendelet rögzíti, hogy a rokkantsági járadék havi összege január 1-jétől 65 ezer 835 forint.",
-        "A jogszabály szerint a januárra járó, már megemelt összegeket kell folyósítani, és ha valakinek több, emelendő ellátása van, azok mindegyikét külön kell növelni. A rendelet a január 1-jén életbe lépő szabályokat tartalmazza.",
-        "A másik nagy változás a munkaerőpiacot érinti. A kormány 2027-ben a harmadik országbeli munkavállalók számára kiadható, elsősorban fizikai munkakörökre szóló foglalkoztatási engedélyek éves keretszámát 35 ezerről 10 ezerre csökkenti. A kvótába az új és a meghosszabbított engedélyek egyaránt beletartoznak. A Szociális és Családügyi Minisztérium szerint a cél, hogy az üres álláshelyek betöltésekor a magyar munkavállalók élvezzenek elsőbbséget.",
-        "A csomag részeként 15 napos érdemi munkaerőpiaci vizsgálatot írnak elő, kötelező bérvédelmi szabályokat vezetnek be, és szigorítják a párhuzamos leépítésekre vonatkozó előírásokat. A munkajogi vagy munkavédelmi szabályokat súlyosan megsértő munkáltatók kizárásra kerülnek az engedélyezési eljárásból. A minisztérium megszüntetné a kedvezményes foglalkoztatói kört és a minősített kölcsönbeadói jogállást is, mert szerinte nem indokolt a „kivételezett foglalkoztatói kategóriák” fenntartása.",
-        "A tárca hangsúlyozta, hogy a változtatás nem általános elzárkózást jelent. Kiszámíthatóbb lehetőségeket kapnának a magyar felsőoktatásban diplomát szerző külföldiek, valamint indokolt esetben a mérnöki, természettudományi és technológiai területen hiányzó, magasan képzett szakemberek. A közlönyben emellett megjelent az Országos Gyermekvédelmi Támogató Központ (OGYTK) létrehozásáról szóló rendelet, és pontosították az elektronikus közbeszerzési rendszer üzemeltetési feladatait is."
-      ],
-      "cav": "A forrásban szereplő indoklás a minisztérium saját közlése, a valós munkaerőpiaci hiányokról és a jelenlegi vendégmunkás-állományról a cikk nem ad adatot. A 2027-es kvótacsökkentés és a kedvezmények megszüntetése mellett a rendeletek hatályba lépési részletei és a szigorított ellenőrzések gyakorlati működése nem ismertek.",
-      "op": "A nyugdíjemelés üdvözlendő, de a munkaerőpiaci szigorítást nyilvános adatokkal kellene alátámasztani: mennyi a valódi hiány, és kik fizetik meg, ha a bérvédelem gyengébb lesz. A keretszám hirtelen csökkentése csak akkor állja meg a helyét, ha a kormány megmutatja a számokat is.",
-      "src": [
-        [
-          "444",
-          "https://444.hu/2026/12/24/megjelent-a-januari-nyugdijemelesrol-szolo-kormanyrendelet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
       "id": "rss-9167c094bf8ecbafcf",
       "r": "Gazdaság",
       "m": "",
@@ -14185,6 +14125,529 @@
         [
           "24.hu",
           "https://24.hu/belfold/2026/12/24/vendegmunkas-foglalkoztatas-rendelet/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-c88c56e6db90b66d83",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T19:16:41+00:00",
+      "t": "Gondatlan veszélyeztetés miatt nyomoznak a Bajcsy-Zsilinszky kórházban meghalt nő ügyében",
+      "s": "Gondatlan veszélyeztetés gyanújával nyomozást indított a rendőrség a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályának várójában meghalt 47 éves nő ügyében. Az egészségügyi miniszter szerint a mentésben és a kórházi ellátásban is történtek hibák.",
+      "p": [
+        "A rendőrség a család feljelentésére indított eljárást foglalkozás körében elkövetett gondatlan veszélyeztetés gyanújával, az RTL Híradó csütörtöki beszámolója szerint. A nő háromgyermekes édesanya volt. Az Origo szerint kedden került kórházba. Férje elmondása alapján a nő már reggel nyak- és lábfájdalmakra panaszkodott, ezért délelőtt mentőt hívtak. A férj szerint a diszpécser telefonon utasította a feleségét, de a mentő csak később érkezett meg.",
+        "A férj azt állítja, a mentősök lebeszélték arról, hogy kísérje a feleségét a kórházba, mondván, érkezéskor azonnal a műtőbe viszik majd. Ezt az RTL Híradónak mondta el. A mentős állítása szerint a férfinak telefont kellett adnia a nőnek, és azon keresztül tartják majd a kapcsolatot. Ezek az állítások egyelőre nem ellenőrzöttek.",
+        "A kórházi váróban tartózkodó szemtanú szerint a nő láthatóan súlyos fájdalmakkal küzdött, és legalább másfél órát várakozott. Közben egyre lejjebb csúszott a széken, míg egy mellette ülő nő észre nem vette, hogy már nem reagál. A szemtanú szavai szerint a nő néhány másodperccel korábban még vett levegőt. A kórház és az Országos Mentőszolgálat is vizsgálja az esetet.",
+        "Hegedűs Zsolt egészségügyi miniszter csütörtökön azt írta, az Országos Mentőszolgálat és a miniszteri biztos jelentése alapján a mentésirányítás, a helyszíni ellátás és a kórházi sürgősségi ellátás során is történtek hibák. A miniszter szerint a mentő kiérkezése is hosszú volt, két órát vett igénybe. Hozzátette, az ügy hátterében mélyebb, rendszerszintű problémák is állnak, és nem akar az egyéni felelősség vagy a folyamatban lévő eljárások mögé bújni.",
+        "A Magyar Orvosi Kamara teljes körű, átlátható és pártatlan vizsgálatot követel. Szerintük meg kell vizsgálni a mentőszolgálat szerepét, a triázs működését és a váróban lévő betegek állapotának követését. A kamara felvetette azt is, hol húzódik az egyéni felelősség és a rendszerszintű hiba határa. Egy sürgősségi szakorvos azt mondta, a kórházba érkező beteget 10 percen belül meg kell vizsgálni.",
+        "Tényi István szintén feljelentést tett. A Blikk szerint ő a halált okozó veszélyeztetés és a segítségnyújtás elmulasztásának gyanúját is felvetette. A rendőrség a kórházban nyomozókat is megjelentetett, de arra a kérdésre, milyen adatokat gyűjtöttek, nem válaszolt. Az ügy további részleteit a vizsgálatok eredménye fogja tisztázni."
+      ],
+      "cav": "A forrásokban eltér a mentő kiérkezésének és a kórházba érkezésnek az ideje: a férj szerint a mentő reggel, illetve délelőtt érkezett, az egyik beszámoló szerint dél körül került a kórházba a nő, a miniszter pedig két órás kiérkezésről beszélt. A mentősök állításait és a szemtanú elbeszélését a sajtó a családtól és a tanútól közvetve idézte, a jelentéseket a miniszter csak összefoglalta, maguk a dokumentumok nem nyilvánosak.",
+      "op": "Egy háromgyermekes anya halála ügyében a legfontosabb kérdés az, hogy a hatóságok valóban megtalálják-e, hol szakadt meg a segítségnyújtás lánca. A miniszter a rendszerszintű hibákra mutat, az orvosi kamara pedig a teljes körű nyilvánosságot kéri, és ez helyes. Ha a jelentések tartalma továbbra is zárt marad, a felelősség kérdése a család és a közvélemény előtt is kérdéses marad.„]",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261224_gondatlan-veszelyeztetes-miatt-indult-nyomozas-a-bajcsy-zsilinszky-korhazban-meghalt-no-ugyeben"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/gondatlan-veszelyeztetes-bajcsy-korhaz"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/12/24/bacsjy-edesanya-gondatlan-veszelyeztetes/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-014f85b910b34fa65f",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T19:16:28+00:00",
+      "t": "Nyilvánosságra került Krasznahorkai László és Orbán Viktor levélváltása",
+      "s": "A Konfront.hu szerint most került nyilvánosságra az a levélváltás, amely Krasznahorkai László irodalmi Nobel-díja után zajlott Orbán Viktor és az író között. A Blikk a portál közlését ismertette.",
+      "p": [
+        "Krasznahorkai László az irodalmi Nobel-díjat 2025-ben kapta a Svéd Akadémiától, a díjindoklás szerint „lebilincselő és vizionárius életművéért”. Korábban egy svéd közszolgálati televíziónak adott interjúban arra a kérdésre, hogyan reagált Orbán Viktor a díjra, úgy fogalmazott: formálisan fratulált, ő pedig formálisan megköszönte. Az író az orbáni politikával szemben régóta kritikus, ezért a kérdés többeket érdekelt.",
+        "Orbán Viktor akkor a közösségi oldalán annyit írt, hogy Magyarország büszkeséget érez a díj miatt, és gratulált. Most a Konfront.hu közölte azt a levélváltást, amely Orbán Viktor és Krasznahorkai László között zajlott. Orbán levelében többek között azt írja, hogy „ma minden magyar joggal érezhet büszkeséget”, és alkotásban gazdag éveket kíván az írónak.",
+        "Krasznahorkai válaszában a politikust a hétköznapi motívumokkal illeti, amelyeket Orbán gyakran oszt meg a követőivel: pálinkát, focimeccset és disznóölést említ. A válasz nagy része ugyanakkor a művészi szépségről és a magasságról szól, és az író a „jó itt a magasban” gondolattal zárja a fő mondanivalóját. Egy másik szövegrészben a harc, az érdekek és az ármány világát állítja szembe a művészet tisztaságával.",
+        "A forrás szerint a szöveg Krasznahorkai saját fogalmazása, de a cikk nem részletezi, hogyan jutott a portál a levelekhez, és azt sem, hogy a felek beleegyeztek-e a közlésbe. A Blikk a Konfront.hu értesülését ismerteti, a levelek valódiságát ő maga nem igazolta a rendelkezésére álló anyagban.",
+        "Az ügy politikai üzenete a felek hangnemében van. Az író levele nem nyíltan támadó, mégis határozottan elhatárolódik a politikától, a miniszterelnök úr megszólítása pedig iróniát hordoz. A nyilvánosságra kerülés azt is jelzi, hogy a közszereplők magánlevelezése könnyen válik közüggyé, ha valaki úgy dönt, hogy közzéteszi."
+      ],
+      "cav": "A levelek hitelessége és a közlés körülményei a Konfront.hu állításán alapulnak, amelyet a Blikk csak továbbad. Az Orbán Viktor vagy Krasznahorkai László részéről érkező reakció nem szerepel a forrásokban.",
+      "op": "Egy közszereplő levelezésének közzététele csak akkor szolgálja a nyilvánosságot, ha a források és a valódiság is ellenőrizhető. Addig a pletyka és a politikai színjáték határa elmosódik. Mit árul el ez az ügy a közszereplők kommunikációjáról, és ki felel azért, ha egy magánlevél politikai eszközzé válik?",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/sztarvilag/hazai-sztarok/krasznahorkai-laszlo-orban-viktor-levelezes/p7tgzmv"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/24/krasznahorkai-laszlo-nobel-dij-orban-viktor-gratulacio-levelezes/"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/12/24/krasznahorkai-orban-levelezes-nobel-dij/"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/krasznahorkai-laszlo-orban-viktor-levelezes-nobel-dij"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-8419f7ad48d0510ee1",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T18:56:00+00:00",
+      "t": "Egyéni hibákat és rendszerhibákat is látott a miniszter a Bajcsy-Zsilinszky Kórházi halálesetben",
+      "s": "Hegedűs Zsolt egészségügyi miniszter szerint a budapesti Bajcsy-Zsilinszky Kórházban kedden elhunyt 47 éves nő ügyében egyéni szakmai mulasztások és régóta fennálló működési gondok is szerepet játszottak. A megállapításokat egy Facebook-bejegyzésben közölte, a vizsgálatok viszont még folynak.",
+      "p": [
+        "A tárcavezető csütörtöki bejegyzésében arról számolt be, hogy kézhez kapta az Országos Mentőszolgálat és a miniszteri biztos jelentését. Telefonon az elhunyt férjével is beszélt, és részvétét fejezte ki neki, azzal a fogadalommal, hogy az ügyet nem zárja le pusztán egy együttérző szóval.",
+        "Hegedűs a Bognár Zsolt sürgősségi ellátásért felelős miniszteri biztossal közösen tett látogatást a kórházban. Az intézmény vezetőivel többórás egyeztetésen nézték át a dokumentációt és a sürgősségi váróban készült felvételeket. A látottak alapján szerinte egyértelműen történtek egyéni szakmai hibák, amelyek a belső és jogszabályi eljárásban tovább vizsgálandók.",
+        "A miniszter szerint a mentésirányításnál és a helyszíni ellátásnál több figyelmeztető jel ellenére sem végeztek el minden indokolt vizsgálatot, a mentő megérkezése pedig nagyjából két órát vett igénybe. A kórházi sürgősségin a protokolltól eltérő triázs gyengítette a beteg esélyeit, állítja.",
+        "Az Index ugyanakkor szemtanúkra hivatkozva másfél órát említ, amely alatt a nő súlyos fájdalmai és légzési nehézségei ellenére nem kapott segítséget. A férj feljelentést tett, az esetet a kórház és a mentőszolgálat is vizsgálja. Az idők tehát eltérnek egymástól, a jelentések pontos tartalma pedig nyilvánosan nem ismert.",
+        "Hegedűs szerint a rendszerszintű problémák miatt nem elég egy-egy dolgozót vagy intézményt megbélyegezni, mert ugyanazok a gyengeségek újabb bajhoz vezethetnek. Úgy fogalmazott, a személyi felelősség feltárása mellett a rendszert is javítani kell, és az országos protokoll- és működési korrekciók a vizsgálatok lezárásával párhuzamosan haladnak tovább. Konkrét lépéseket, határidőket és felelősöket nem nevezett meg.",
+        "A háziorvosoknak is üzent: ha szakrendelésre vagy további vizsgálatra küldik a beteget, azt komolyan kell venni. Bejegyzését azzal zárta, hogy a betegbiztonság nem lehet opcionális."
+      ],
+      "cav": "A miniszter állításai a jelentésekre hivatkoznak, de maga a jelentés nyilvánosan nem ismert, így az egyéni felelősségek és a rendszerhibák pontos köre nem ellenőrizhető. A két órás mentési időt a miniszter említi, a szemtanúk másfél órát mondtak, a nyomozás és a belső vizsgálat pedig még nem zárult le.",
+      "op": "Egy ember halála után a „rendszerhiba” szó nem lehet kibúvó, amely mindenkire és senkire sem mutat rá. A nyilvánosságnak joga van tudni, kik, milyen mulasztásért és milyen határidővel felelnek, és ezt nem nyilatkozatokból, hanem közzétett vizsgálati eredményekből kell megismernie.",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/egeszseg/20261224/all-a-bal-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-miatt-megszolalt-a-miniszter-ezek-a-hibak-vezettek-a-tragediahoz-1211313"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261224/megszolalt-hegedus-zsolt-a-bajcsy-zsilinszky-korhazban-tortent-tragediarol-egyertelmuen-voltak-egyeni-szakmai-hibak-es-mulasztasok-885579"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/bajcsy-zsilinszky-korhaz-halal-hegedus-zsolt-jelentes-vizsgalat/c4qny3w"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-5e33393be573356b96",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T18:30:00+00:00",
+      "t": "Száz év adatai alapján ritkább a fehér karácsony Magyarországon",
+      "s": "Öt magyar város 1901 és 2010 közötti állomási adatait vizsgálták a Légkör folyóiratban megjelent tanulmány szerzői. Eredményük szerint a fehér karácsony gyakorisága attól is függ, mit nevezünk fehér karácsonynak.",
+      "p": [
+        "A kutatók Budapest, Debrecen, Pécs, Szeged és Szombathely állomási adatait elemezték. A tanulmány szerint december 25-én Debrecenben fordult elő a legtöbbször havazás vagy havas eső, Budapesten és Pécsen 30-30 alkalommal, Szombathelyen 29-szer, Szegeden pedig mindössze 11-szer.",
+        "Más sorrend alakult ki, ha azt nézték, hogy december 25-én borította-e hó a talajt. Ebben a számításban Pécs került az élre 13 karácsonnyal, Szegeden pedig csak négy ilyen év fordult elő a 110 év alatt.",
+        "A hótakaró megléte nem közvetlen hóvastagság-mérésből derült ki. A szerzők a csapadék fajtája, mennyisége és a napi hőmérséklet alapján becsülték meg, megmaradhatott-e a hó. Ez a becslés szerint 1906-ban volt az egyetlen olyan év, amikor mind az öt állomáson hó borította a talajt karácsony első napján.",
+        "Ha a hóréteg legalább egy centiméter vastagságát is megkövetelték, a fehér karácsony még ritkábbnak bizonyult. Az első feltétel szerint már elég volt, ha az adott állomáson december 24-én vagy 25-én havazást észleltek, ezzel a feltétellel a 110 év alatt várostól függően 14 és 45 közötti fehér karácsonyt számoltak össze.",
+        "Az évtizedes összevetésben az 1930-as és az 1960-as években volt a leggyakoribb a fehér karácsony, a 2010-es évek vizsgált szakaszában pedig a legritkább. A szerzők a csökkenést elsősorban a téli hőmérséklet emelkedésével magyarázták. A forrás szerint a 2010-es évek adatait 2018-ig külön is megvizsgálták, a cikk nem részletezi, pontosan melyik időszakot fedte ez le.",
+        "A cikk arra is kitér, hogy a múltbeli adatok nem jelzik az idei ünnep időjárását. Az összeállítás szerint a magasabban fekvő területek kivételével az idei karácsony sem lesz csapadékos, a hétvégén többfelé kisüt a nap, vasárnap pedig nagy területen köd lehet."
+      ],
+      "cav": "A forrás a tanulmányt a Légkör folyóirat 2020-as számára hivatkozza, de a cikk saját dátuma 2026, és az egyik részben a 2010-es évek vizsgálatának időhatárát sem pontosítja. A hóvastagság becslés, nem mérés, a szerzők saját feltételrendszerén alapul, ezt az összefoglaló csak részben magyarázza el. Az időjárási előrejelzés a cikkben másodkézből, a lap korábbi híre alapján szerepel.",
+      "op": "A klímaváltozás hatása a hétköznapi ünnepeinkben is látszik, és ez többet mond egy statisztikánál. Ha a hivatalos adatok alapján ilyen tendencia rajzolódik ki, a döntéshozóknak nyilvánosan kellene elmondaniuk, mit tesznek a téli hőmérséklet emelkedésének kezelésére.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/feher-karacsony-magyarorszag-110-ev"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-db60b50c8e5d6fb4b4",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T18:20:00+00:00",
+      "t": "Kórházban tölti az ünnepet több gyermek, a dolgozók meglepetésekkel igyekeznek szebbé tenni a napot",
+      "s": "Az Origo összefoglalása szerint sok kisbeteg karácsonyát kórházi osztályon töltik. Az intézmények munkatársai ajándékokkal és közös programokkal próbálják ünnepivé tenni a napokat.",
+      "p": [
+        "A beszámoló egyik szereplője, a vakbélgyulladás miatt operált Milán a Heim Pál Országos Gyermekgyógyászati Intézet sebészeti osztályán töltötte az utóbbi napokat. Állapota már megengedi, hogy hazamenjen, és a fiú leginkább a családja körében szeretné eltölteni az ünnepet.",
+        "Nem minden kisbeteg számíthat erre. Akadnak olyanok, akik az ágyukat sem hagyhatják el, ezért számukra a kórház munkatársai filcekkel, matricákkal és személyre szóló üzenőkártyákkal igyekeznek örömöt okozni. Ezt az RTL Híradója idézte fel, a beszámoló szerint.",
+        "A Heim Pál Gyermekkórház főigazgatója, Nagy Anikó azt mondta, hogy minden olyan gyermeket hazaengednek az ünnepekre, akinek az egészségi állapota ezt lehetővé teszi. A többieket az osztályokon látogatják meg, és mindenkinek személyre szabott ajándékot, játékot és csokoládét készülnek adni.",
+        "A gyermekneurológiai osztály ápolója, Deák Klára szerint a családok is sokat tesznek azért, hogy meghittebb legyen a kórházi karácsony. Felidézte, hogy egy gyermek szülei karácsony estéjén zenével kedveskedtek az osztályon lévőknek, és közösen énekeltek.",
+        "A Dél-pesti Centrumkórház területén működő Démétér Házban csontvelő-átültetésen átesett gyermekek lábadoznak, szüleik pedig mellettük lehetnek. Az ablakokat fenyődíszek, harangok és angyalkák teszik otthonosabbá. A tízéves Gábor édesapjával tölti az ünnepet, estére pedig a testvérei is csatlakoznak hozzájuk.",
+        "A beszámoló végén két újszülött kislányról is szó esik, akiket a napokban kórházi babamentő inkubátorba helyeztek, az egyiket Miskolcon, a másikat Hatvanban. A csecsemők állapota jó, a kórházi dolgozók már nevet is választottak nekik."
+      ],
+      "cav": "A cikk nem közli pontosan, hány gyermek van most kórházban: a címben szereplő magasabb szám a szövegben nem szerepel megerősítve. A történetek és az idézetek második kézből, az RTL Híradójára és a kórházi vezetők nyilatkozataira épülnek.",
+      "op": "A kórházi dolgozók önzetlensége elismerést érdemel, de egy szép karácsonyi gesztus nem pótolja a rendszer felelősségét. Ha ennyi kisgyermek ünnepét kórházi ágyban tölti, a fenntartóknak kellene pontos, ellenőrizhető adatokat közölniük arról, hányan vannak érintettek, és mit tesznek ellene.„]",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/karacsony-gyermek-korhazban-unnep"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-abd05e6b7b2f498e6c",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T17:30:00+00:00",
+      "t": "Bangó Marika idén csendesebb karácsonyt tervez, kihagyja a nagy családi vacsorát",
+      "s": "A Bangó család idén eltér a megszokott karácsonyi hagyományoktól. Bangó Marika a nyilatkozata szerint a korábbi nagy főzések helyett pihenéssel és feltöltődéssel tölti az ünnepeket.",
+      "p": [
+        "Az Origo beszámolója szerint a Bangó családban idén is sok minden történt, és az év a családfő, Bangó Margit betegségével kezdődött. A lap közlése alapján Bangó Margit egész éven át küzdött betegsége ellen, és úgy tűnik, győztesen kerül ki a harcból.",
+        "Bangó Marika júniusi gerincműtétje és az azt követő szívinfarktusa miatt szintén címlapokra került. Ezért most nem szeretne részt venni a karácsonyi sürgés-forgásban, és a lap szerint nagy eséllyel a hagyományos, nagy családi vacsorát sem tudja elkészíteni.",
+        "Marika a cikk szerint így fogalmazott: „Már nem bírom.” Hozzátette, hogy magának továbbra is megfőzi a szokásos ételeket, de kisebb mennyiségben és kevesebb lelkesedéssel, és a családja megérti a helyzetet.",
+        "A tervek szerint itthon marad, pihen, és a napokat főzéssel tölti majd. Az Origo arról is ír, hogy a családtagjaival így is megünneplik a karácsonyt, és Marika különösen várta, hogy dédunokája először láthassa a karácsonyfát."
+      ],
+      "cav": "A történet egyetlen lap beszámolóján alapul, az egészségi állapotra vonatkozó részek Marika nyilatkozatán és a lap megfogalmazásán nyugszanak, független forrás nincs megjelölve. A gyógyulásról szóló állítás is csak a cikk megfogalmazása, ezt a források nem igazolják.",
+      "op": "Egy család egészségügyi nehézségei nem közügy, de a bulvármédia kíváncsisága ritkán áll meg a küszöbön. Jobb lenne, ha a címlapok a családnak szóló nyugalmat és a személyes döntések tiszteletét helyeznék előtérbe.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/teve/2026/12/bango-margit-bango-marika-karacsony-csalad"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-07feffb9f4ce998f22",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T17:03:00+00:00",
+      "t": "Karácsonyi hétvége: kevesebb felhő és csapadék, az ország nagy részén nem lesz általános fehér karácsony",
+      "s": "Az Agrárszektor előrejelzése szerint a karácsonyi hétvégén csökken a csapadék esélye, és több helyen kisüt a nap. Országosan fehér karácsonyra nem számíthatunk, egyes térségekben viszont szenteste hó eshet.",
+      "p": [
+        "Az Agrárszektor beszámolója szerint karácsony első napján, pénteken a felhők mellett többórányi napsütésre lehet számítani. Az ország keleti és északkeleti felén ugyanakkor nagyrészt borús marad az égbolt. Délután, késő délután északról fokozatosan ritkul a felhőzet, estére túlnyomórészt kitisztulhat.",
+        "A csapadék kisebb esőre vagy futó zporra korlátozódik, amely estére mindenhol abbamarad. Az északnyugati, északi szél főleg a Dunántúlon élénkülhet, helyenként erősebben fúj. Másutt a szél mérsékelt marad. A nappali maximum többnyire 5 és 10 fok közé esik, a szélcsendes északkeleti vidékeken ennél hűvösebb lehet.",
+        "Karácsony második napján, szombaton váltakozó felhőzet és napos időszakok várhatók, csapadék valószínűtlen. A Tiszántúlon élénk északkeleti szél fújhat. A hajnali hőmérséklet mínusz 3 és plusz 3 fok között, a délutáni pedig 4 és 9 fok között alakulhat.",
+        "A cikk szerint országos fehér karácsonyra nem kell számítani, ugyanakkor egyes területeken szenteste havazhat. A jövő hétre enyhülést jeleznek, karácsonyig pedig nem látszik télies fordulat. Az advent negyedik hétvégéjére tavaszias időt ígérnek, a hétvégi napokon több helyen eshet eső vagy havas eső.",
+        "Az összefoglaló nem nevezi meg, mely településeken havazhat, és a hőmérsékleti adatok tartományokban szerepelnek, pontos értékek nélkül. A forrás emellett nem közli, milyen mérések vagy modellek alapján készült az előrejelzés."
+      ],
+      "cav": "Az összefoglaló előrejelzésről szól, a tényleges időjárás eltérhet tőle. A havazás helyszínei nincsenek megnevezve, a hőmérsékleti értékek tartományok, és a forrás nem közli, milyen modell vagy mérés alapján készültek.",
+      "op": "Egy előrejelzés nem ígéret, de az emberek ünnepi terveiket ezek alapján szervezik. Ezért elvárható, hogy a hatóságok és a szolgáltatók világosan megmondják, mennyire megbízhatók az adataik, és mikor változtatják meg őket.",
+      "src": [
+        [
+          "Agrárszektor",
+          "https://www.agrarszektor.hu/noveny/20261224/itt-az-ujabb-csavar-nem-akarmilyen-idojaras-lesz-a-karacsonyi-hetvegen-66532"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ceaaa923b097a69f00",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T17:01:00+00:00",
+      "t": "Karácsonyi fenyőkvíz a Pénzcentrumnál: szórakoztató tartalom a fenyőfajtákról",
+      "s": "A Pénzcentrum karácsonyi kvízt közölt, amelynek témája a fenyőfajták és a tűlevelűek világa. A szerkesztőség összefoglalója szerint a játék az ünnepi növények érdekességeit járja körül.",
+      "p": [
+        "Karácsony előtt a fenyőfák hetekre a figyelem középpontjába kerülnek, hiszen sok otthonban ők adják az ünnepi díszt. A Pénzcentrum ezt az időszakot használta fel egy szórakoztató olvasói teszt megjelentetéséhez, amelynek célja, hogy kiderüljön, mennyit tudnak az olvasók ezekről a növényekről.",
+        "A közölt összefoglaló szerint a kvíz a fenyőfajták és a tűlevelűek érdekességeit veszi sorra. A bevezető szöveg felsorolja azokat a kérdéskörököt, amelyekkel az olvasó találkozhat: melyik fajta mennyire tartós, honnan származik, hol termesztik, és mely fajták élnek meg Magyarországon, illetve melyek őshonosak távoli tájakon.",
+        "A szöveg szerint az árusoknál és a cikkekben is sok fenyőfajta neve bukkan fel, az olvasó pedig gyakran nem tudja, mi marad meg ebből az információtömegből. A kvíz ezt a fajta emlékezetet teszteli, vagyis a játék inkább az ismeretek felidézéséről szól, mint új hírek közléséről.",
+        "A leírás nem közöl konkrét fajtanevet, származási országot, termesztési adatot vagy statisztikát. Így az állítások pontosságáról a közölt szövegből nem lehet képet alkotni, és a kvíz tényleges kérdéseit sem ismerjük.",
+        "Az oldalon ugyanakkor több más, egymástól független témájú kvíz is szerepel, többek között sütemény-, zenei, KRESZ- és divatkvíz, valamint technológiai és gazdasági rövid tartalmak. Ezek a közölt szöveg alapján nincsenek összefüggésben a fenyőfás összeállítással.",
+        "A karácsonyi időszakban a szerkesztőségek gyakran hasonló, könnyed tartalmakat közölnek, ezért a cikk önmagában nem ad okot arra, hogy a játékot bármilyen tényként kezeljük."
+      ],
+      "cav": "A forrás csak egy rövid összefoglalót és a kvíz bevezetőjét tartalmazza, a tényleges kérdések és a helyes válaszok nem ismertek. A fenyőfajtákról szóló állítások nem tartalmaznak konkrét adatot, ezért pontosságukat nem lehet ellenőrizni.",
+      "op": "Egy kvíz szórakoztat, de ha egy portál ugyanabban a felületen kínál tudást és reklámtartalmat, az olvasónak tudnia kell, mi a tájékoztatás és mi a szórakoztató csomagolás. A fenyőfa az ünnep közös szimbóluma, az állítások pontossága viszont nem kegy: aki ismeretekkel csábít, annak a forrásait is meg kell mutatnia. Hány olvasó tudja megkülönböztetni a játékot a szakmai tanácstól?",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/kviz/20261224/kviz-karacsonykor-a-fenyofak-a-sztarok-deritsd-ki-most-te-mennyit-tudsz-valojaban-a-fenyokrol-1210994"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-9624c7ba8ebd05865a",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T16:56:18+00:00",
+      "t": "Feljelentés került a BRFK-hoz a Bajcsy-Zsilinszky Kórházban elhunyt 47 éves édesanya ügyében",
+      "s": "Tényi István feljelentést tett a Budapesti Rendőr-főkapitánysághoz a Bajcsy-Zsilinszky Kórházban elhunyt 47 éves édesanya halála miatt. A feljelentés ismeretlen tettes vagy tettesek ellen készült.",
+      "p": [
+        "Egy 47 éves édesanya kórházi halála nyomán Tényi István a fővárosi rendőrségen tett bejelentést. Szerinte felmerülhet a foglalkozás körében elkövetett veszélyeztetés és a segítségnyújtás elmulasztásának gyanúja, az eljárást pedig ismeretlen elkövetők ellen kérte.",
+        "A kezdeményezést Tényi saját közleményéből ismerjük, amelyet a portálunknak is elküldött. Eszerint a büntetőeljárásról szóló törvényre hivatkozva azt kérte a rendőröktől, derítsék ki, történt-e más bűncselekmény is, és hogy több személy is felelőssé tehető-e.",
+        "Fontos rögzíteni, hogy egy feljelentés még nem állapítja meg a bűncselekmény tényét. Ezt a kérdést a hatóságoknak kell megvizsgálniuk.",
+        "A Bajcsy-Zsilinszky Kórház sürgősségi osztályának várótermében rosszullett az édesanya, később életét vesztette. Az ügyben indult vizsgálat egyéni szakmai hibákat és rendszerszintű problémákat is feltárt. Hegedűs Zsolt egészségügyi miniszter szerint a mentő mintegy két órát késett, a triázs pedig nem a szakmai protokoll szerint történt."
+      ],
+      "cav": "A mentő késéséről és a triázs szabálytalanságairól szóló információk az egészségügyi miniszter tájékoztatásából származnak, ezeket függetlenül nem ellenőrizhettük. A források nem mondják meg, hogy a rendőrség megkezdte-e már a nyomozást, illetve kiket vonhat felelősségre az eljárás.",
+      "op": "Egy anya halála után a legfontosabb kérdés az, hogy a felelősség kinek a nyakába kerül, és a betegek valóban biztonságban lesznek-e legközelebb. A nyilvános vizsgálatnak a számonkérést kell szolgálnia, nem a homályban maradást. Miért nem derül ki eddig egyértelműen, ki mulasztott, és mikor lesz ebből tanulság a kórházi ellátásban?",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/bajcsy-zsilinszky-korhaz-elhunyt-edesanya-feljelentes-brfk/v1qz29d"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-cd284e4775dc2ccfd1",
+      "r": "Megyei",
+      "m": "Zala",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T16:43:51+00:00",
+      "t": "Karácsonyi üzenetben köszönte meg olvasóinak a bizalmat a Zalai Hírlap és a zaol.hu",
+      "s": "A zaol.hu szenteste napján közzétett írásában a Zalai Hírlap és a zaol.hu szerkesztősége ünnepi üzenetben köszönte meg olvasóinak az egész éven át nyújtott bizalmat.",
+      "p": [
+        "Az írás szerint a szerkesztőség a karácsonyi ünnepek alkalmából békés, meghitt időszakot kíván az olvasóknak, és a családra, valamint a feltöltődésre helyezi a hangsúlyt.",
+        "A szöveg szerint a lapok az elmúlt évben örömökről, sikerekről és nehézségekről is beszámoltak. Állításuk szerint céljuk a hiteles és gyors tájékoztatás volt a szűkebb és tágabb környezetükben.",
+        "Az ünnepek alatt is megjelennek a legfontosabb hírekkel, ezt az üzenet ígéri. Az viszont nem derül ki, hogy ez pontosan milyen gyakorisággal történik.",
+        "A szerkesztőség a portfóliójáról is szót ejt. Ez szerintük minőségi tartalmat, országos lefedettséget és változatos megjelenési lehetőséget jelent, valamint azt, hogy új irányokat keresnek. Az írás ezekre az állításokra nem közöl konkrét adatot."
+      ],
+      "cav": "Ez nem hírközlés, hanem ünnepi köszöntő, ezért konkrét eseményről nincs benne információ. A portfólióval kapcsolatos állítások, így az országos lefedettség és a minőségi tartalom, a kiadó saját megfogalmazásai, függetlenül nem ellenőrizhetők a forrás alapján.",
+      "op": "Egy hírportál karácsonyi köszöntője jogos gesztus, de a bizalmat nem a szép szavak tartják meg. Az olvasó azt várja, hogy a „minőségi tartalom” ne csak ígéret legyen, hanem számon kérhető: mit, honnan és kinek a támogatásával publikálnak. Ezt a kérdést ünnepen is érdemes feltenni.",
+      "src": [
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/helyi-kozelet/2026/12/bekes-meghitt-unnepeket-kivanunk-minden-olvasonknak"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-f46a4efd0ded5d465c",
+      "r": "Megyei",
+      "m": "Győr-Moson-Sopron",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T16:23:29+00:00",
+      "t": "A GYHG munkatársai közös karácsonyi összejövetelen ünnepeltek Győrben",
+      "s": "A győri GYHG Hulladékgazdálkodási Nonprofit Kft. munkatársai közös karácsonyi összejövetelen vettek részt. Az ugytudjuk.hu beszámolója szerint az év végi köszöntő, az elismerés és a közös étkezés volt a program része.",
+      "p": [
+        "Az ugytudjuk.hu beszámolója szerint a GYHG Győri Hulladékgazdálkodási Nonprofit Kft. munkatársai egy közös karácsonyi összejövetelen vettek részt. A programon az év végi köszöntő és az elismerés mellett közös étkezésre is sor került, a kollégák pedig egymás társaságát is élvezhették.",
+        "A cikk hangsúlyozza, hogy a munkatársak az egész év során hajnalban kelnek, és a nyári hőségben, illetve a téli hidegben is dolgoznak. Az ünnepek idején sem állnak meg: a szerkesztőség szerint akkor is útnak indulnak, amikor a legtöbben az ünnepi asztal mellett ülnek.",
+        "Az írás szerint a rendezvény ezúttal arra adott időt, hogy a dolgozók a kukásautók és a mindennapi feladatok helyett a közösségre és az ünneplésre figyeljenek. A szerző karácsonyi jókívánságokat is küldött a cég valamennyi munkatársának és családtagjaiknak.",
+        "A forrás ugyanakkor nem közli, hány munkatárs vett részt az összejövetelen, és nem tartalmaz nyilatkozatot a vezetéstől vagy a dolgozóktól. A beszámoló önmagában nem mond semmit a munkakörülményekről, a bérekről vagy a szolgáltatás működéséről."
+      ],
+      "cav": "A beszámoló egyetlen forrásból származik, és nem tartalmaz sem létszámadatot, sem a vezetés vagy a dolgozók megszólalását. Az oldal az összejövetelen kívül több, nem kapcsolódó hirdetést és rövid hírt is tartalmaz, ezeket nem vettük figyelembe.",
+      "op": "Az elismerés szép gesztus, de a hulladékgyűjtők értékét nem a karácsonyi köszöntő méri. Ha a város és a cég komolyan gondolja a megbecsülést, a béreknek, a munkavédelemnek és a terheléseknek kell erről árulkodniuk. Kérdés, hogy a szép szavak mögött van-e ilyen változás.",
+      "src": [
+        [
+          "ugytudjuk.hu",
+          "https://ugytudjuk.hu/cikk/2026-12-24_akik-az-unnepek-alatt-is-gondoskodnak-rolunk-egyutt-karacsonyoztak-a-gyhg-munkatarsai"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-52c7b2d96f9fd28535",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T16:14:41+00:00",
+      "t": "Erdő Péter karácsonyi üzenete: Jézus híd Isten és ember között, az igazság nem csak az egyik oldalon van",
+      "s": "Erdő Péter bíboros karácsonyi üzenetében arról beszélt, hogy Jézus szeretete otthonossá teszi a világot, és arra hív, hogy az emberek legyenek hidak egymás között. A társadalmi indulatokról szólva figyelmeztetett a széthúzás veszélyeire.",
+      "p": [
+        "Erdő Péter, az Esztergom-budapesti érsek és bíboros szerint Jézus belépett az emberek életébe, „híd lett Isten és ember között”, és most a híveket arra hívja, hogy adják tovább a szeretetét. Ez a gondolat végigvonult karácsonyi megnyilatkozásán, amely több helyi portálon is megjelent.",
+        "A bíboros szerint karácsonykor mindenki jobban átérzi Isten szeretetét. A számos adománygyűjtő akció arra utal, hogy ilyenkor az emberek szívesebben fordulnak a nélkülözők felé. Hangsúlyozta, hogy a tárgyi és pénzadomány mellett az idő és a figyelem is ajándék lehet.",
+        "A társadalomban tapasztalható felfokozott indulatokról szólva Erdő Péter azt mondta, az egyházi vezetők feladata mindig az igazság keresése, és ehhez azt is hozzátette: „az igazság sosem csak az egyik oldalon van”. Szerinte a közbeszédben tapasztalható durvaság és gyűlölködés nem példátlan a magyar történelemben. Említette, hogy VII. Konstantin bizánci császár is úgy írt a magyarokról, hogy hajlamosak a széthúzásra, a mohácsi vészt pedig két párt viszálya közben veszítette el az ország.",
+        "A bíboros szerint a katolikusoknak különösen törekedniük kell arra, hogy hidak legyenek az egymással szembenálló csoportok között. Elismerte, hogy számos keresztény közösség megvalósítja a békés együttélést, ugyanakkor a politikai indulatok a plébániákon is megjelennek. Egy pap szerinte nem szólhat kifejezetten az egyik oldalhoz, mert mindenkihez kell szólnia.",
+        "A Magyar Katolikus Egyház elmúlt évének fontos eseménye volt, hogy a püspöki kar a 1996-os körlevele 30. évfordulóján új dokumentumot tett közzé. Erdő Péter szerint az újabb szöveg inkább a gyakorlati tapasztalatokra épül, például az oktatás és a szociális munka területén. Az élet védelmét, a mesterséges megtermékenyítést és a bioetikát bonyolult kérdésekként jellemezte, amelyeket nem szabad egyetlen szempontból vizsgálni.",
+        "A magyar püspökök novemberben tettek ad limina látogatást a Vatikánban, ahol a részegyház beszámolt szolgálatáról. Erdő Péter elmondta, hogy az egyházmegyei beszámolók között ez a legterjedelmesebb a 20. század óta, mert az egyháznak annyi intézménye van, hogy szinte minden társadalmi kérdés érinti. A Szentszék a magyar egyház oktatási munkáját értékesnek tartja, a gyermekvédelmi eljárásrendet pedig más nemzeti egyházak számára is követendő példának nevezte a bíboros.",
+        "A 2027-re meghirdetett hivatás évéről szólva Erdő Péter kiemelte, hogy a tematikus év elsősorban a papi hivatásról szól, mert a paphiány kritikus. Példaként említette Boldog Brenner Jánost, valamint Ervin Gábor vértanú papot, akinek boldoggá avatási eljárásának egyházmegyei szakaszát decemberben lezárták, és a dokumentációt eljuttatták a Vatikánba."
+      ],
+      "cav": "A szöveg egyetlen beszámoló, amelyet több regionális portál szó szerint közölt; nem derül ki, melyik lap készítette az eredeti riportot, és csak egy változat említi az MTI-t. A történelmi hivatkozások (VII. Konstantin, a mohácsi vész) és az egyház saját munkájáról mondott értékelések a bíboros állításai, függetlenül nem ellenőrzöttek. A forrásokban nincs reakció a bírálóktól.",
+      "op": "A bíboros hídépítésre szólító üzenete helyes, de a szavak akkor érnek valamit, ha az egyház a saját működését ugyanilyen nyíltsággal mutatja be. Aki nagy intézményhálózatot tart fenn, az a közösség előtt is elszámolással tartozik, és a dicsérő szavakat, például a gyermekvédelemről szólót, konkrétumokkal kell alátámasztania. A kérdés nem az, hogy szép-e az üzenet, hanem az, hogy a tettek is nyilvánosak lesznek-e.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/erdo-peter-jezus-szeretete-karacsony-otthonos-vilag"
+        ],
+        [
+          "szekszardihirek.hu",
+          "https://szekszardihirek.hu/erdo_peter__jezus_szeretete_otthonossa_teszi_a_vilagot/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-491dce43edd75bbed6",
+      "r": "Megyei",
+      "m": "Komárom-Esztergom",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 24.",
+      "published_at": "2026-12-24T15:50:51+00:00",
+      "t": "Vértesszőlősön a gyerekek pásztorjátékkal idézték meg a karácsonyi hagyományt",
+      "s": "Szentestén a vértesszőlősi gyerekek pásztorjátékot adtak elő a Kisboldogasszony-templomban. Az előadás a régi betlehemezés emlékét élesztette fel.",
+      "p": [
+        "Vértesszőlősön a karácsonyi ünnepkörhöz a gyerekek előadása is hozzátartozik. A kemma.hu beszámolója szerint a december 24-i játék délután két órakor vette kezdetét a helyi templomban, és évek óta része a szentestei programnak.",
+        "A betlehemezés hazánk egyik legrégebbi karácsonyi szokása, gyökerei a középkori vallásos színjátékokig vezethetők vissza. A Magyar Katolikus Lexikonra hivatkozó forrás szerint a legkorábbi fennmaradt magyar nyelvű betlehemes szövegek a 17. századiak.",
+        "Egykor a betlehemezők portáról portára jártak, maguk építette, templomot vagy jászlat idéző betlehemmel. Énekkel és rövid jelenetekkel adták elő a történetet, a házigazdák pedig gyakran ajándékkal, élelemmel vagy pénzzel köszönték meg a látogatást. A régi játékok humorát is említi az írás: a nagyothalló öreg pásztor félreértései gyakran nevetést váltottak ki.",
+        "Ma már ritkább a házról házra járás, a pásztorjátékok azonban a templomokban és az iskolai ünnepségeken élnek tovább. A vértesszőlősi előadáson angyalok, pásztorok és napkeleti bölcsek elevenítették fel a történetet, a kellékek között pásztorbot, plüssbárányok és tábortüzet imitáló díszlet szerepelt.",
+        "A cikk szerint Alsógallán, Bánhidán és Komáromban is meghirdettek hasonló előadást szentestére. A megyében a német nemzetiségi betlehemezés hagyományát is őrzik, Várgesztesen decemberben Christkindl-találkozót tartottak."
+      ],
+      "cav": "A forrás a címben „több száz éves” hagyományról ír, a cikk törzse azonban nem igazolja, hogy a vértesszőlősi pásztorjáték ilyen régi. A résztvevő gyerekek számáról és névsoráról a cikk nem közöl adatot.",
+      "op": "A pásztorjáték nem díszlet a karácsonyi programban, hanem közösségi munka, amelyet gyerekek és helyi szervezők visznek. Ha a település komolyan gondolja a hagyomány ápolását, a szervezés és az esetleges támogatás átláthatóságát ugyanilyen komolyan kell kezelnie.",
+      "src": [
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/helyi-kozelet/2026/12/pasztorjatek-vertesszolos-karacsonyi-hagyomany"
         ]
       ],
       "img": "",
