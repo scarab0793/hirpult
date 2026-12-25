@@ -13564,6 +13564,14 @@
         [
           "Portfolio",
           "https://www.portfolio.hu/gazdasag/20261225/tisza-kormany-nyomozas-indult-a-korhazi-tragedia-ugyeben-ma-all-birosag-ele-stofa-gyorgy-moszkvaban-885601"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/dobbenetes-reszleteket-tartak-fel-a-kamerafelvetelek-a-bajcsy-korhazban-meghalt-edesanya-ugyeben"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/bajcsy-zsilinszky-korhaz-halaleset-szemtanuk-tragedia"
         ]
       ],
       "img": "",
@@ -14283,7 +14291,7 @@
       "m": "",
       "c": "Hírpult",
       "w": "",
-      "st": "Jelentett",
+      "st": "Megerősített",
       "time": "dec. 25.",
       "published_at": "2026-12-25T10:59:40+00:00",
       "t": "Karácsony első napján egyetlen Ryanair-járat sem száll fel",
@@ -14300,6 +14308,14 @@
         [
           "AIRportal",
           "https://airportal.hu/egyetlen-ryanair-jarat-sem-kozlekedik-karacsony-elso-napjan/"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/gazdasag/2026/12/25/ryanair-karacsony-december-25-szunet-jarat-nem-indul"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/25/ryanair-karacsony-szunet/"
         ]
       ],
       "img": "",
@@ -14582,6 +14598,491 @@
         [
           "Index",
           "https://index.hu/belfold/2026/12/25/tuzoltok-szenteste-karacsony-beavatkozas-halaleset-tuz-baleset/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-c12ce7e16ead012137",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T18:41:00+00:00",
+      "t": "Szenteste meghalt a doppingolimpia 28 éves résztvevője, a halál oka egyelőre ismeretlen",
+      "s": "A Magyar Nemzet beszámolója szerint Clarence Munyai, a doppingolimpiának nevezett Enhanced Games 28 éves résztvevője szenteste hunyt el. A halál okáról egyelőre nincs nyilvános információ.",
+      "p": [
+        "A lap szerint Munyai májusban a Las Vegas-i eseményen versenyzett, amely a tiltott teljesítményfokozó-szerek használatát is megengedte. A 100 méteres távon előfutamában az utolsó helyen ért célba, 10,85 másodperces idővel, ami jóval gyengébb volt a 10,04 másodperces egyéni legjobbjánál.",
+        "A rendezvényt az ausztrál üzletember, Aron D’Souza álmodta meg, a szervezők pedig jelentős pénzjutalmakkal vonzották a sportolókat. Egy-egy kijelölt világrekord megdöntése akár egymillió dollárt is érhetett. A Nemzetközi Doppingellenes Ügynökség (WADA) már a verseny előtt szembefordult a projekttel.",
+        "A cikk a versenyhez kötődő klinikai vizsgálat összesített eredményeire hivatkozik. Ezek szerint a résztvevők többsége, pontosabban 91 százalékuk tesztoszteront vagy hasonló vegyületet, 79 százalékuk növekedési hormont, 62 százalékuk stimulánst, 41 százalékuk pedig EPO-t szedett. A szervezők tájékoztatása szerint a 42 induló közül csupán négy versenyzett szer nélkül.",
+        "A tudományos közegben is érkezett bírálat. A British Medical Journalban, május során Ian Boardley birminghami professzor írt az eseményt övező komoly aggályokról, és arra figyelmeztetett, hogy a szerek együttes hatása hosszú távon alig becsülhető meg.",
+        "Fontos különválasztani a tényeket a feltételezésektől. A lap jelenleg nyilvánosságra hozott orvosi adatot nem talált, amely Munyai halálát a doppingolimpiához vagy bármilyen szer használatához kötné. A sportoló korábbi megnyilatkozása szerint ő maga nem kívánt ilyen anyagokat használni. A halál pontos körülményeiről a cikk nem közöl információt."
+      ],
+      "cav": "A halál okára vonatkozóan a forrás nem közöl orvosi megállapítást, így a doppingolimpiával való összefüggés egyelőre pusztán feltételezés. A részletes versenyadatok és a klinikai vizsgálat számai második kézből, egyetlen lap közlése alapján szerepelnek.",
+      "op": "Egy fiatal ember halála nem alkalmas politikai vagy sportpolitikai hadjáratra, de a kérdés attól még nem tűnik el, hogy érzékeny. Ha a mezőny túlnyomó része szereket használt, a szervezőknek kell elszámolniuk a sportolók biztonságával, nem a versenyzőknek egyedül.",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/sport/2026/12/clarence-munyai-meghalt-doppingolimpia-28-eves-atleta"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-7528c267c39a4b6e36",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T18:31:37+00:00",
+      "t": "Az elhunyt nő férje szerint a miniszter is megrendült a Bajcsy-kórházi felvételeken látottakon",
+      "s": "A budapesti Bajcsy-Zsilinszky kórházban kedden meghalt 47 éves nő férje szerint Hegedűs Zsolt egészségügyi miniszter a váróteremben rögzített felvételek láttán megdöbbent. A miniszter csütörtökön a folyamatban lévő vizsgálat eddigi eredményeiről számolt be.",
+      "p": [
+        "Kuti János, az elhunyt nő férje a telefonos beszélgetésükről az RTL Híradónak számolt be pénteken. Felesége háromgyerekes édesanya volt, a sürgősségi osztályon hunyt el. A férfi szerint a miniszter a beszélgetés előtt már megnézte a várótermi kamerák anyagát, és Kuti értelmezése szerint a felvételekből nyilvánvaló volt, mennyire rossz állapotban volt az asszony.",
+        "A férj elbeszélése szerint felesége a váróteremben leülve, néhány perc múlva előrehajolva kért segítséget, miközben több nővér is elhaladt mellette, de senki nem reagált. Ezt az állítást kizárólag Kuti teszi, a források nem közlik, hogyan értékelték a felvételeket a szakemberek.",
+        "Az asszonyt kedden súlyos lábfájdalommal és légzési nehézségekkel szállították be. Életét több mint egy órás újraélesztés sem tudta megmenteni. Kuti szerint már a kórházi érkezés előtt is hibák történtek: a mentésirányító a családnak azt mondta, a nő feküdjön, emelje fel a lábát, és ne mozogjon, az esetkocsi azonban csak nagyjából két órával később, a második segélyhívás után érkezett meg.",
+        "A férfi úgy tudja, a mentőorvos nem vizsgálta alaposan a feleségét, a vérnyomását a család által hozott mérővel ellenőrizték, és a helyszínen kiszáradást gyanítottak, amit Kuti nem fogadott el. Hordágy nélkül, saját lábán kellett eljutnia a mentőautóig, a kórházban pedig a váróteremben ültették le. Az újraélesztésben részt vevő orvos a várakozást azzal indokolta, hogy a mentősök stabilnak ítélték az állapotát.",
+        "Hegedűs Zsolt csütörtökön ismertette az elrendelt vizsgálat első megállapításait. Eszerint a mentés és a kórházi ellátás során is történtek szakmai hibák és mulasztások. A mentésirányításban és a helyszíni ellátásban több jelzés ellenére sem végeztek el minden indokolt vizsgálatot, a kórházban pedig nem a protokoll szerint állapították meg a sürgősségi besorolást.",
+        "A család feljelentése nyomán a rendőrség foglalkozás körében elkövetett gondatlan veszélyeztetés gyanújával nyomozást indított. Az RTL által megkérdezett egészségügyi szakjogász szerint a családot kártérítés és sérelemdíj is megilletheti, ha bebizonyosodik a szakmai hiba vagy a gondatlan eljárás. Kuti szerint a miniszter biztosította, hogy az eset minden körülményét alaposan kivizsgálják."
+      ],
+      "cav": "A mulasztásokról szóló részletek többsége a férj elbeszélésén alapul, az események menetét a források nem igazolták függetlenül. A vizsgálat eddigi megállapításainak pontos tartalma és a nyomozás aktuális állása nem ismert.",
+      "op": "Egy anya halála nem statisztika, és a családnak joga van tudni, mi történt vele. A miniszteri vizsgálatnak nyilvánosan kell megmutatnia, hol csúszott el a rendszer, és kik viselik a felelősséget. Ha a bizonyítékok csak a rokoni elbeszélésben és a zárt ajtók mögött maradnak, a bizalom is elvész.",
+      "src": [
+        [
+          "Kontroll",
+          "https://kontroll.hu/belfold/harom-vagy-negy-nover-is-elment-mellette-es-a-fejuket-se-forditottak-oda-megszolalt-az-elhunyt-haromgyerekes-anya-ferje/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-5615c7ddf3d83ce64c",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T18:05:00+00:00",
+      "t": "Halálos lövöldözés történt karácsonykor Párizs melletti Villejuifben",
+      "s": "Karácsony napján lövések dördültek a párizsi elővárosban, Villejuifben. Egy férfi a helyszínen meghalt, egy másik életveszélyesen megsérült, a rendőrség nyomozást indított, a háttérben drogkereskedelemmel összefüggő leszámolás állhat.",
+      "p": [
+        "Pénteken, délelőtt 11:30 körül riasztották a rendőrséget Párizs déli elővárosába, Villejuifbe, ahol a Val-de-Marne megyei település Jurij Gagarin utcájában lövések dördültek. A Le Figaro rendőrségi forrásokra hivatkozva számolt be az esetről.",
+        "A kiérkező rendőrök egy eszméletlenül a földön fekvő, lövéssebet szenvedett férfit találtak, mellette lőfegyverrel. A mentők gyors munkája ellenére az áldozat a helyszínen meghalt. Az Origo szerint ugyanabban az utcában, néhány száz méterrel arrébb egy másik, szintén meglőtt férfit láttak el, akit életveszélyes állapotban vittek kórházba.",
+        "Egy másik magyar hírportál a francia média híreire támaszkodva azt közölte, hogy a második férfit mellkasi lövéssel szállították a Pitié-Salpêtrière kórházba. Forrásuk szerint három, sötét ruhás személy menekült a helyszínről, akiket a hatóságok a közeli Jean-Mermoz lakótelep drogelosztó pontjáról már ismernek. Az Origo is úgy tudja, hogy három gyanúsított szökésben van.",
+        "A hatóságok lezárták a területet, és erősítették a rendőri jelenlétet a környéken. A nyomozók a Franceinfo és a Le Figaro értesülései szerint a drogkereskedelemmel összefüggő leszámolást tartják valószínűnek, ez azonban még nem bizonyított tény.",
+        "Nyitott kérdés, hogy a két férfi egymásra tüzelt-e, vagy kívülről lőtték meg őket. A beszámolók ezt nem tisztázták, a további részletek ezen változtathatnak."
+      ],
+      "cav": "A részletek nagy része rendőrségi forrásokra és a francia sajtó értesüléseire épül, nem hivatalos közleményre. A források eltérnek a második áldozat sérülésének leírásában és a menekülők számában is, a gyanúsítottak személyét és a szándékot pedig a sajtó nem igazolta.",
+      "op": "Két ember élete ért véget vagy sérült meg egy utcai lövöldözésben, és a hatóságok még azt sem tisztázták, ki kit lőtt. Egy drogelosztó közelében zajló leszámolás a helyi lakók biztonságát is érinti. A nyomozás hitelét az fogja eldönteni, hogy a szökésben lévő gyanúsítottakat mikor és milyen nyilvános eredménnyel fogják el.„]",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/nagyvilag/2026/12/lovoldozes-robbant-ki-parizs-elovarosaban"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/kulfold/2026/12/25/lovoldozes-parizs-aldozat-drog/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-7fc4abe6f099ca63d6",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T18:01:06+00:00",
+      "t": "Facebook-párkereső csoportok: a 444 szerint a platform kiszolgáltatja a felhasználóit",
+      "s": "A 444 szerint tízezrek keresnek társat barkács Facebook-csoportokban, miközben a közösségi óriás kéretlenül idegen tekintetek elé teszi őket. A lap szerzője a jelenséget személyes megfigyelései és ismerősei tapasztalatai alapján írja le.",
+      "p": [
+        "A 444 beszámolója szerint magyarok tízezrei keresnek társat barkács Facebook-csoportokban, pedig ma már számos társkereső alkalmazás közül választhatnának. A lap összefoglalója szerint a közösségi óriás ezzel a döntéssel kiszolgáltatja a felhasználókat.",
+        "A cikk szerzője arról ír, hogy a nyár derekától kezdve ismeretlen nők és férfiak fényképeit kezdte el ajánlani a saját hírfolyama. A képeken szereplők nyilvánvalóan párt kerestek, ezt a csoportok nevei is jelezték, és többnyire kihívó öltözékben pózoltak.",
+        "Szerinte nem maga a párkeresés a probléma, hanem az, hogy a platform ilyen módon idegen tekintetek elé tárja az embereket. Ismerősei hasonló tapasztalatokról számoltak be: zárt csoportokból származó, mások legintimebb magánéleti tartalmai kerültek eléjük, kéretlenül.",
+        "A szerző az algoritmus működését is bírálja. Véleménye szerint a platform a megszégyenítésre és a megosztásra épülő, lájkokat és kommenteket termelő tartalmakat felerősíti, a felhasználók egy része pedig gúnyolódva reagál a társkereső posztokra.",
+        "A csoportokban gyakran beteg, nehéz sorsú, alacsony iskolázottságú és idősebb emberek próbálnak társra lelni. A szerző szerint ők valószínűleg a modern társkereső appokat sem ismerik, amelyek közül a Feeldtől a Bumble-ig többet is említ.",
+        "Az összefoglaló szerint a veszélyek a prostitúciótól a pedofíliáig terjedhetnek. Ezt az állítást a rendelkezésre álló szöveg nem részletezi konkrét esetekkel vagy adatokkal, így alátámasztottsága nem ellenőrizhető."
+      ],
+      "cav": "A cikk véleményírás, a szerző személyes megfigyelésein és ismerősei beszámolóin alapul, nem átfogó felmérésen. A „tízezrek” és a veszélyek listája az összefoglalóban szerepel, a szövegben nincs mögötte konkrét adat; a teljes cikk előfizetéses, így csak részlete volt elérhető.",
+      "op": "Ha egy platform a magányos embereket mások kíváncsiskodásának teszi ki, az nem szórakoztató tartalom, hanem felelősség kérdése. A Facebooknak meg kell mutatnia, hogyan védi meg a legkiszolgáltatottabb felhasználóit, különben a profit és a megszégyenítés egymásra épülő üzleti modellje marad.",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/12/25/szerelmet-kerestek-celpontta-valtak-ilyen-volt-2026-ban-randizni-a-facebookon?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-e64410f4f990c975d8",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:57:00+00:00",
+      "t": "Kuti János szerint több nővér is elment felesége mellett a Bajcsy-kórház várótermében",
+      "s": "A Bajcsy-Zsilinszky Kórház várótermében elhunyt 47 éves nő férje új részleteket közölt, a családi beszámoló szerint a történtek a kamerafelvételen is látszanak.",
+      "p": [
+        "Az RTL Híradó riportja szerint Kuti János, a sürgősségi osztály várótermében meghalt nő férje telefonon beszélt Hegedűs Zsolt egészségügyi miniszterrel, aki alapos kivizsgálást helyezett kilátásba.",
+        "Kuti elmondása szerint a miniszter a váróteremben készült felvételt is megtekintette, amelyről egyértelműen kiderül, hogy a nő rosszul volt. A felvételen a feleség néhány perccel leülése után előrehajolt, és segítséget kért. Kuti a miniszter szavait úgy adta vissza, hogy a látottak alapján a megdöbbentő az volt, hogy több nővér is elhaladt a beteg mellett, anélkül hogy odafordultak volna.",
+        "A családi és szemtanúi beszámolók szerint a 47 éves nő súlyos fájdalmakkal és légzési nehézségekkel érkezett az intézménybe, állapota pedig a várakozás alatt romlott. Másfél-két órát várt érdemi ellátásra, majd összeesett, és már nem sikerült újraéleszteni.",
+        "Hegedűs Zsolt posztjában a jelentések alapján hibákat említett a mentésben és a kórházi ellátásban egyaránt. Kuti rendőrségi feljelentést tett, a hatóság pedig gondatlan veszélyeztetés gyanúja miatt nyomozást indított, a Magyar Orvosi Kamara pedig átlátható vizsgálatot vár."
+      ],
+      "cav": "A részletek nagyrészt a családtól, szemtanúktól és a Kuti által közvetített miniszteri szavakból származnak, tehát másodkézből. A hibákra vonatkozó állítások nem hivatalos vizsgálati eredmények, a nyomozás és a kamara vizsgálatának kimenetele pedig nyitott.",
+      "op": "Egy ember halála a kórházi váróteremben nem lehet csupán statisztika, és a kérdés az, ki felelt azért, hogy senki nem reagált időben. A felvétel és a nyomozás a számonkérés alapja lehet, de csak akkor, ha eredményeik nyilvánosak lesznek. Elvárjuk, hogy a vizsgálat ne csupán családi közlésekre, hanem a teljes dokumentációra épüljön.",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/12/25/bajcsy-zsilinszky-korhaz-halaleset-hegedus/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-6a02d06b12b49fa9ad",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:52:00+00:00",
+      "t": "Kamerafelvételek szerint nővérek mentek el a haldokló nő mellett a Bajcsy-Zsilinszky Kórházban",
+      "s": "Egy háromgyermekes édesanya kedden hunyt el a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán. Férje szerint a várótermi kamerafelvételek alapján több nővér is elsétált a segítségért kiáltó asszony mellett.",
+      "p": [
+        "Kuti János, a kedden elhunyt nő férje az RTL Híradónak beszélt arról, hogy telefonon egyeztetett Hegedűs Zsolt egészségügyi miniszterrel. Elmondása szerint a kórház várótermében rögzített felvételeken látszik, hogy felesége néhány perccel az leültetése után előrehajolt és segítséget kért. A férfi szerint a miniszter a felvételt is megnézte, és megdöbbenve látta, hogy három-négy nővér is elment az asszony mellett.",
+        "A 47 éves nő két nappal korábban nyakfájásra panaszkodva az orvosi ügyeletre ment, ahol fájdalomcsillapítót és beutalót kapott, a szakrendelésre azonban nem jutott el. Kedd hajnalban erős fájdalom és légzési nehézségek jelentkeztek nála, a férje mentőt hívott. A betegirányító azt tanácsolta, hogy emelje fel a lábát és ne mozogjon. A mentők mintegy két órával később érkeztek meg, a férfi szerint a mentőorvos nem vizsgálta meg érdemben feleségét.",
+        "A többi beteg többször is jelezte a személyzetnek, hogy segítségre van szükség, a szemtanúk szerint azonban azt válaszolták, hogy sorra kerül. Az asszony a váróteremben összeesett, a kórházi dolgozók mintegy egy órán át próbálták újraéleszteni, de nem tudták megmenteni.",
+        "Hegedűs Zsolt a Facebook-oldalán azt írta, hogy az eddigi jelentések alapján a mentési és a kórházi ellátásban is történtek hibák és mulasztások. Megerősítette, hogy a mentő kiérkezésére mintegy két órát kellett várni, és a többszöri jelzés ellenére sem végeztek el minden indokolt vizsgálatot. Szerinte nem elég az érintett dolgozók vagy az intézmény felelősségét vizsgálni, az ellátórendszer problémáit is fel kell tárni.",
+        "A Magyar Orvosi Kamara elnöksége szerint a vizsgálatok egyéni vagy rendszerszintű mulasztást feltárhatnak, és ennek következményei kell hogy legyenek. A rendőrség a család feljelentése alapján gondatlan veszélyeztetés gyanújával nyomozást indított. A kórház első belső vizsgálata még nem állapított meg mulasztást, a minisztérium átfogó vizsgálatot rendelt el, amely a mentőhívás hangfelvételét, a dokumentációt és a tanúk meghallgatását is magában foglalja."
+      ],
+      "cav": "A részletek többsége a férj elbeszélésén alapul, a kamerafelvételeket a források nem közvetlenül ismertetik, és a mentőorvos viselkedéséről szóló állítás is a családtól származik. A kórház belső vizsgálata egyelőre nem állapított meg mulasztást, ezzel szemben a miniszter már egyéni szakmai hibákról beszélt, a végleges megállapításokat az átfogó vizsgálat hozhatja meg.",
+      "op": "Egy anya halála nem lehet statisztika, és a válasz nem merülhet ki egy-egy dolgozó megbélyegzésében. Ha a felvételek valóban azt mutatják, amit a család állít, a nyilvánosságnak joga van tudni, ki mit látott és miért nem lépett. Az átfogó vizsgálatnak nyilvánosan kell megmutatnia az eredményét, különben a számonkérés csak szavakban marad.„]",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/25/surgossegi-bajcsy-zsilinszky-korhaz-tragedia-no-halal-noverek-kamerafelvetel/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-406dc9f3ea1664a743",
+      "r": "Megyei",
+      "m": "Heves",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:50:42+00:00",
+      "t": "Az egri érsek karácsonyi misén: az emberség nem alkalmi feladat",
+      "s": "Karácsony napján Ternyák Csaba egri érsek az egri bazilikában mutatott be ünnepi misét. A heol.hu beszámolója szerint prédikációjában arról beszélt, hogy a keresztény embernek minden helyzetben emberségesnek kell maradnia, nem csak akkor, ha az kényelmes.",
+      "p": [
+        "Az ünnepi gondolatait Szent Ágoston két mondata köré fűzte, amelyben a püspök szerint Isten legnagyobb ajándéka az volt, hogy saját fiát küldte az emberek közé. A beszámoló szerint az érsek úgy fogalmazott, hogy Isten szeretete ennél is tovább ment, mert emberré lett, életét adta értünk, és feltámadásával megnyitotta az örök élet útját.",
+        "Ternyák Csaba szerint a karácsony csodája az, hogy Isten Mária gyermekeként lett emberré, majd meghívta az embereket, hogy hozzá tartozzanak. Prédikációjában kiemelte, hogy a történelem legnagyobb eseménye egy új kezdet volt, amely új életet ajándékoz az embereknek.",
+        "A főpap a hivatások évére utalva azt mondta, hogy az emberi hivatás vezet a teljességhez. Szerinte Jézustól lehet megtanulni, milyen embernek lenni, és az imádságot, a megbocsátást és a hűséget Máriától és Józseftől tanulta. Az érsek hangsúlyozta, hogy ezt a tanítást nem lehet alkalmi feladatként kezelni.",
+        "Az érsek szerint egyetlen keresztény sem kap felmentést az emberség alól. Nem elég türelmesnek, igazságosnak és segítőkésznek lenni akkor, amikor az épp kényelmes, az emberségünket életben és halálban, örömben és bánatban, munkában és pihenésben is meg kell őrizni. Az emberség egész életre szóló hivatás.",
+        "Prédikációjában arra is kitért, hogy az emberi hivatás megelőzi a keresztény hivatást. A beszámoló szerint az érsek azt mondta, hogy nem lehet jó keresztény, aki nem emberséges, és a figyelmesség, a becsület, az együttérzés, az igazságosság és a tisztelet az egyházi élet nélkülözhetetlen alapja.",
+        "A papi hivatásról szólva Ternyák Csaba azt hangsúlyozta, hogy az nem munkakör, hanem sajátos meghívás, amely a jó pásztor szolgálatába állítja az embert. Akkor lesz a pap Krisztushoz hasonló, ha teljes odaadással végzi feladatát, és emberi magatartásán keresztül is megmutatja Krisztus szeretetét.",
+        "Végül a híveket arra buzdította, hogy imádkozzanak nem csak több papért, hanem olyan közösségekért és családokért is, amelyek befogadó környezetet jelentenek a hivatások kibontakozásához. Arra kérte őket, hogy saját hivatásukat keresztény életükben és emberségükben éljék meg."
+      ],
+      "cav": "A cikk egyetlen forrásra, a heol.hu összefoglalójára épül, amely a prédikáció egyes részeit idézi, nem a teljes szöveget. A forrás nem közöl egyházi vagy világi reakciókat, és a hivatások évéről szóló megjegyzéseket sem magyarázza tovább.",
+      "op": "Egy egyházi beszédet nem kell politikai üzenetként olvasni, de az emberség mércéje minden közösségben érvényes. Aki csak kényelmes helyzetben segít, annak jósága könnyen próbára kerül. Azt kellene megkérdezni, alkalmazzuk-e ugyanezt a mércét a közéleti szereplőkre is, akiknek a döntései sokak életét érintik.",
+      "src": [
+        [
+          "heol.hu",
+          "https://www.heol.hu/helyi-kozelet/2026/12/karacsony-ternyak-csaba-hivatas-emberseg-kereszteny"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0a3930e99e65879101",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:31:00+00:00",
+      "t": "Szoboszlai csapatkapitány lehet a Hull City ellen, Iraola szerint soha nem panaszkodik",
+      "s": "Andoni Iraola, a Liverpool vezetőedzője dicsérte Szoboszlai Dominik sokoldalúságát, és azt mondta, a magyar válogatott játékos a Hull City elleni bajnokin is csapatkapitány lehet.",
+      "p": [
+        "A Liverpool edzője a Tottenham elleni, 2-1-es hazai győzelem utáni visszatekintésben beszélt a magyar futballistáról. Iraola szerint nagyra értékeli Szoboszlai önzetlen sokoldalúságát, és azt is kiemelte, hogy a játékos sosem panaszkodik.",
+        "A bajnokság 16. fordulójában Virgil van Dijk térdsérülése miatt Szoboszlai volt a csapatkapitány, és ezúttal nem középpályásként, hanem jobbhátvédként számított rá a szakmai stáb. Az edző szerint a Hull City elleni mérkőzésen is ő lehet a kapitány, mivel Van Dijk várhatóan nem léphet pályára.",
+        "Szoboszlai szerepköre az utóbbi időben megkérdőjeleződött. Az angol sajtó szerint több meccsen az elvárások alatt teljesített, miközben Treymaurice Nyoni egyre inkább megszilárdította helyét Alexis Mac Allister mellett. Iraola ezt nem tartja problémának, és hangsúlyozta: „Soha nem mondta nekem, hogy itt nem akarok játszani”.",
+        "Az edző szerint a játékos játszott már jobb és bal szélen, nyolcas és tízes pozícióban is. Iraola az ilyen futballistákat sérülések, betegségek vagy eltiltások esetén különösen hasznosnak tartja, mert így hatékonyabban lehet forgatni a keretet.",
+        "A Liverpoolnál a játékosok csak órákkal a mérkőzés előtt tudják meg, hogy kerülnek-e be a csapatba és milyen posztra. Iraola szerint a játéktervet és az elvárásokat előre ismertetik, de azt, hogy valóban játszanak-e, előzetesen nem tudhatják.",
+        "A The Guardian a világ száz legjobb labdarúgóját rangsoroló listáját pénteken hozta nyilvánosságra. Ezen Szoboszlai a 47. helyen szerepel, a lista élén Harry Kane áll, mögötte Lamine Yamal és Kylian Mbappé. A listán hét Liverpool-játékos szerepel."
+      ],
+      "cav": "Iraola nyilatkozatait a Blikk tudósítása alapján ismerjük, a teljes interjú nem szerepel a forrásban. Az angol sajtóra hivatkozó állítások a játékos formájáról másodkézből származnak, és nincs megerősítve. A Guardian-rangsor szempontjai nem ismertek, a Hull City elleni mérkőzés időpontja pedig nem szerepel a forrásban.",
+      "op": "A sokoldalúság dicséret, de a játékosnak ára is van: ha valakit folyamatosan más posztra tolnak, és az összeállításról csak órákkal előbb értesül, nehéz kialakítani a saját helyet. A klubnak a rugalmasságot ugyanolyan átláthatósággal kellene párosítania, mert a bizonytalanság a futballistát terheli leginkább.„]",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/sport/kulfoldi-foci/premier-league-liverpool-anglia-andoni-iraola-szoboszlai-dominik-vezer/nrv09rx"
+        ],
+        [
+          "Nemzeti Sport",
+          "https://nemzetisport.hu/angol-labdarugas/2026/12/szoboszlai-a-hull-city-ellen-is-csapatkapitany-lehet-a-liverpoolban"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-3b282a1fec5b4be22c",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:26:29+00:00",
+      "t": "III. Károly karácsonyi üzenete: az emberi elsőbbség a technológiával szemben",
+      "s": "III. Károly brit uralkodó karácsonyi üzenetében amellett érvelt, hogy a technológiai előretörés közepette is meg kell őrizni az emberiséget. A beszédet első alkalommal rögzítették a király magánrezidenciáján.",
+      "p": [
+        "A 78 éves uralkodó pénteken elhangzott üzenetében arra figyelmeztetett, hogy a digitális eszközök térhódítása nem szoríthatja háttérbe az emberi együttérzést. Szerinte az új megoldások addig nem látott módon formálhatják át a világot, ám felelőtlen használatuk ugyanilyen nagy károkat okozhat. A Magyar Nemzet összefoglalója szerint a király a technológia és az emberi elsőbbség viszonyát állította a beszéde középpontjába.",
+        "A felvétel helyszíne is üzenetet hordozott: a beszédet először a gloucestershire-i Highgrove House-ban rögzítették. Egy hírportál beszámolója szerint a király ezzel az otthon melegét és a személyes tér jelentőségét helyezte szembe a gyorsan terjedő digitalizációval. A beszédben dédapjára, V. Györgyre is visszanyúlt, aki 1932-ben karácsonykor, a rádión keresztül szólt először a britekhez, saját otthonából.",
+        "A király szerint az együttérzés és az önzetlenség olyan „szent ösztön”, amelyet gépek nem képesek utánozni. A beszámoló arról is szól, hogy a brit királyi család karácsonyi misén vett részt, ahol III. Károly jelen volt, felesége, Kamilla viszont influenzás betegsége miatt nem tudott ott lenni."
+      ],
+      "cav": "A Magyar Nemzet összefoglalója csak az üzenet általános mondanivalóját adja vissza, a felvétel helyszínéről és a misés eseményről szóló részletek egy másik forrás beszámolóján alapulnak. Kamilla betegségéről sincs független megerősítés, így az információk egy forrásra támaszkodnak.",
+      "op": "A szép szavak nem sokat érnek, ha a technológia felelősségéről nincs konkrét szó. Ki vonja felelősségre azt, aki egy gépi döntéssel embereknek árt? A közéletnek ezt a kérdést nem szabad ünnepi gondolatok mögé rejtenie.",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/kulfold/2026/12/iii-karoly-kiraly-karacsonyi-uzeneteben-az-otthon-szemelyes-kornyezetenek-fontossagat-hangsulyozta-a-technologia-terhoditasaval-szemben"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/kulfold/2026/12/25/karoly-kiraly-karacsonyi-uzenet-technologia/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ac608d97c1f710c93d",
+      "r": "Megyei",
+      "m": "Békés",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:17:00+00:00",
+      "t": "XIV. Leó pápa karácsonyi üzenete a békéről és a szeretetről",
+      "s": "XIV. Leó pápa a béke, az emberi testvériség és az önzetlen szeretet fontosságát hangsúlyozta karácsony ünnepén. A behir.hu beszámolója szerint a pápa a vatikáni Szent Péter-bazilikában mutatott be szentmisét december 24-én este.",
+      "p": [
+        "A szentmisén több mint ötezren vettek részt a bazilikában, a téren állók pedig kivetítőn követhették a szertartást. A pápa a liturgia előtt személyesen is köszöntötte a bazilikán kívül várakozókat.",
+        "Homíliájában az egyházfő felidézte Jézus születésének körülményeit, amikor a betlehemi gyermek érkezésekor is háborús fenyegetettség, bizonytalanság és elnyomás nehezedett az emberekre. Szerinte Krisztus születése arra tanít, hogy a szeretet, az alázat és a másokért vállalt áldozat vezethet a helyes útra. Idézte VI. Pál pápa 1964-es karácsonyi gondolatait is, és arra biztatta a híveket, hogy a béke ne csak az ünnep napjaira szóljon.",
+        "Az esti szertartáson a különböző országokból érkezett, népviseletbe öltözött tíz gyermek is részt vett. A magyar gyermeket a budapesti Gerhes Benedek képviselte, aki társaival együtt virágot helyezett el a jászolnál. Az adományokat bemutató hívek között egy debreceni család, Papp Gábor és családja is szerepelt.",
+        "A karácsonyi ünnepkör vatikáni csúcspontja december 25-én a hagyományos Urbi et Orbi áldás lesz, amelyet a pápa a Szent Péter-bazilika központi erkélyéről mond Rómára és az egész világra."
+      ],
+      "cav": "A beszámoló egyetlen forrásra épül, a homília szövegét nem idézi teljes terjedelmében, így a pápa üzenetének pontos hangsúlyai csak összefoglalva ismertek. A résztvevők számát is csak becsléssel adja meg („több mint ötezren”).",
+      "op": "Egy vallási ünnep üzenete nem politikai állásfoglalás, de a béke és a felelősség hangsúlyozása a mai Európában sem értéktelen. Ha a szavakat tettek követik, azt a hétköznapi emberek békéje mutatja meg, nem a jászol melletti virágok.",
+      "src": [
+        [
+          "behir.hu",
+          "https://behir.hu/xiv-leo-papa-karacsonyi-uzenete-a-szeretet-es-a-beke-mutat-utat-a-vilagnak"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-4d9ac10b5bfe4586ce",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:01:35+00:00",
+      "t": "Szenteste közel száz embert fogtak el a rendőrök, a tűzoltóknak 186 beavatkozást kellett végezniük",
+      "s": "Az Országos Rendőr-főkapitányság szerint december 24-én a rendőrök 99 embert fogtak el, a tűzoltók pedig országszerte 186 alkalommal vonultak ki. A közutakon egy halálos kimenetelű baleset is történt.",
+      "p": [
+        "Az ünnepi éjszaka a rendvédelmi szervek számára sem telt nyugodtan. Az ORFK az MTI megkeresésére közölte, hogy a szolgálatban lévő rendőrök a napon 99 személyt vettek őrizetbe, köztük 18-at azért, mert ellenük körözés volt érvényben.",
+        "A rendőrség adatai szerint 122 embert állítottak elő. Ebből 50 főt bűncselekmény gyanúja miatt vittek a hatóságok elé, két embert ittas vezetés gyanúja miatt állítottak elő. Biztonsági intézkedést 141 alkalommal hajtottak végre.",
+        "A tettenérések száma 45 volt. Ezt a Magyar Hang és az Index a december 24-i napra vonatkoztatja, a Telex viszont a karácsonyi ünnep első napjára teszi, így a dátum a források között nem egyértelmű.",
+        "A közlekedésben éjféltől éjfélig 25 személyi sérüléssel járó balesetnél intézkedtek a rendőrök. Ezek közül egy halálos kimenetelű volt, három súlyos sérüléssel végződött, huszonegy esetben pedig könnyű sérülés történt.",
+        "Az Országos Mentőszolgálat az MTI kérdésére azt válaszolta, hogy a napon nem volt rendkívüli esemény. Az Index összefoglalója ugyanakkor a halálos balesethez kapcsolódóan említi a mentők riasztását, ami a cikk törzsszövegével nem egyezik.",
+        "A tűzoltók munkája ennél jóval sűrűbb volt. Dóka Imre, az Országos Katasztrófavédelmi Főigazgatóság helyettes szóvivője szerint országszerte 186 beavatkozásra volt szükség, ebből 31 alkalommal tűzhöz, 97 esetben pedig műszaki mentéshez riasztották őket.",
+        "Pósfai Gábor belügyminiszter pénteki közösségi oldali bejegyzésében a szolgálatot teljesítők munkáját méltatta, és külön szólt a családtagok kitartásáról és támogatásáról.",
+        "A Blikk és az Origo beszámolója lényegében ugyanezekre az adatokra épül, eltérés főként a megfogalmazásban és a részletek sorrendjében van. Az adatok hivatalos közleményekre támaszkodnak, függetlenül ellenőrizni őket a rendelkezésre álló forrásokból nem lehet."
+      ],
+      "cav": "A számok hivatalos szervektől, főként az MTI-n keresztül érkeztek, így másodkézből származnak. A források ellentmondanak a tettenérések napjának megjelölésében, valamint az Index összefoglalója és a szöveg a mentők riasztásáról. Arról, hogy a 99 elfogásból hány eljárás lett, a cikkek nem adnak képet.",
+      "op": "A nyilvános adatközlés rendben van, de a számok önmagukban nem mondanak semmit a rendőri munka minőségéről. Azt kellene látnunk, hány eljárás indult és mi lett belőlük. A halálos baleset kapcsán pedig a mentőszolgálat és a média közötti ellentmondások tisztázását várnánk el.„]",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/aktualis/belfold/karacsony-szenteste-rendorsegi-es-tuzoltoi-merleg/2sq9c63"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/itthon/2026/12/rendorok-elfogas-karacsony-december-24"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/25/karacsony-rendorseg-orfk-buncselekmeny-ellenorzes/"
+        ],
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/csaknem-szaz-embert-fogtak-el-a-rendorok-december-24-en-194921"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/25/tizennyolc-korozott-embert-fogtak-el-a-rendorok-szenteste"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-2680ef04c7154066e3",
+      "r": "Megyei",
+      "m": "Győr-Moson-Sopron",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T17:00:55+00:00",
+      "t": "Luca-szék, Luca-búza és betlehemezés: a magyar karácsony régi szokásai",
+      "s": "A kisalfold.hu karácsonyi összefoglalója szerint a magyar ünnepkör a keresztény hagyomány mellett számos népszokást és hiedelmet őrzött meg, a Luca-napi jóslatoktól a betlehemezésig. Az ünnep köré szőtt szabályok a termés, az egészség és a szerencse iránti várakozást tükrözték.",
+      "p": [
+        "A cikk szerint a karácsony a kereszténység egyik legfontosabb ünnepe, ugyanakkor a vallási hagyományok mellé a téli napfordulóhoz, az újjászületéshez és a termékenységhez kapcsolódó szokások is kialakultak. A régi falvakban a decemberi jeles napok egymásra épültek, és minden szokásnak külön jelentése volt.",
+        "December 13-a, Luca napja a szokások egyik leggazdagabb napja volt. A néphitben Szent Luca mellett egy boszorkányszerű nőalak is megjelent, ezért a naphoz tiltások és jóslások kapcsolódtak. Az egyik legismertebb hagyomány a Luca-szék készítése volt, amelyet a hiedelem szerint Luca napjától karácsonyig kellett elkészíteni. A cikk szerint a fák számáról szóló szabályok eltértek egymástól: egyes változatokban kilencféle fát használtak, máshol más számút.",
+        "A székre az éjféli misén állva a hiedelem szerint fel lehetett ismerni a boszorkányokat. Aki hazafelé sietett a székkel, mákot szórt maga mögé, mert az üldözők így kénytelenek voltak minden szemet felszedni, és ez időt adott a menekülésre. Szintén Luca napjához tartozott a Luca-búza: tálba ültetett búza, amely karácsonyra kizöldült, és jó termést jelzett, ha szépen kihajtott.",
+        "A lányok számára a Luca-napi jóslás a jövendőbeli megismerését jelentette. Egyes vidékeken tizenkét cédulára férfineveket írtak, és az utolsón maradó név állítólag a leendő férj nevét árulta el. A karácsonyi asztal terítése és az ételek is jelentéssel bírtak: fehér abrosz alá szalmát vagy szénát tettek, ami a betlehemi istállóra utalt, a gabonamagvak pedig a következő évi termés bőségét jelképezték.",
+        "A cikk szerint a karácsonyi étkezés tájegységenként eltérő volt. Sok családban hal, bableves, mákos guba és kalács került az asztalra. A böjtöt tartó katolikus családok egy része szenteste napközben nem evett húsos ételt, és gazdagabb fogásokat csak az esti harangszó vagy az éjféli mise után fogyasztott.",
+        "A betlehemezés a középkori egyházi misztériumjátékokból alakult ki: gyermekekből vagy fiatal férfiakból álló csoportok házról házra járva adták elő Jézus születésének történetét. A szereplők között angyalok, pásztorok, Mária és József voltak, a csoportok gyakran kicsinyített, díszes betlehemet is vittek magukkal. Az előadás végén jókívánságokat mondtak, és a családtól adományt kaptak.",
+        "A munkatilalmak mögött is hiedelmek álltak: úgy tartották, hogy a karácsonykor végzett munka szerencsétlenséget, betegséget vagy rossz termést hozhat. A karácsonyfa viszont a cikk szerint csak a 19. század elején jelent meg Magyarországon, német mintára, először a főúri és polgári családoknál, és az almát, diót, mézeskalácsot és gyertyákat díszítették rajta. A szaloncukor később vált jellegzetes magyar díszévé."
+      ],
+      "cav": "A cikk általános összefoglaló, nem hivatkozik konkrét néprajzi kutatásra vagy forrásra, így a leírt szokások pontos elterjedtsége és időbeli hátterét nem tudjuk ellenőrizni. A változatok tájegységenként eltérnek, a Luca-szék fa-szabályairól és az étkezési szokásokról szóló részek sem egységes gyakorlatot mutatnak.",
+      "op": "A népi hagyományok akkor maradnak élők, ha tudjuk, miből születtek, és nem díszletként használjuk őket a decemberi kirakatban. Aki ma Luca-székről vagy betlehemezésről beszél, mondja el azt is, hogy ezek a szokások a termés, az egészség és a szerencse bizonytalanságára adtak választ.",
+      "src": [
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/helyi-kozelet/2026/12/karacsonyi-nepszokasok-hiedelmek-unnep"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0844462af59010f771",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T16:10:00+00:00",
+      "t": "Orosz cirkálórakétát lőtt le a finn légierő egy lőszerraktár közelében",
+      "s": "Finnország szerint a két nappal korábban lelőtt légi tárgy valószínűleg orosz cirkálórakéta volt. Az észak- és balti régióban ez az első ilyen rakétaelfogás, amelyről az ukrajnai háború kezdete óta beszámoltak.",
+      "p": [
+        "Helsinki pénteken jelentette be, hogy a légterében lelőtt objektum minden valószínűség szerint orosz cirkálórakéta volt. A feltételezések szerint a tárgy Oroszország irányából érkezett, a lelövést szerdán a légierő egyik vadászgépe hajtotta végre, körülbelül 30 kilométerre a haapajärvi lőszerraktártól, ahol tüzérségi és aknavető-lőszereket őriznek.",
+        "Alexander Stubb államfő szerint a rakéta robbanótöltettel volt ellátva, a gyanú pedig egy repülőgépről indított Kh-101-es típusra terjed ki. Az elnök úgy fogalmazott, hogy semmi sem utal szándékos támadásra, a lelövés részben amiatt történt, mert a rakéta egy lőszerraktár mellett haladt el.",
+        "Timo Herranen, a légierő parancsnoka beszámolt róla, hogy a légtérsértés előtt rövid idővel a szentpétervári regionális légiforgalmi irányítás figyelmeztette a finn oldalt egy azonosítatlan repülő tárgyra. Légi képeken egy hófedte erdőben égő, kisebb tűz és vastag füst látszott, a közlés ugyanakkor nem említett károkat vagy sérülteket.",
+        "Moszkva eddig nem nyilatkozott az esetről, a karácsony miatt zárva tartó helsinki orosz nagykövetség sem reagált. Stubb a NATO-szövetségesekkel és a szövetség főtitkárával, Mark Ruttéval is egyeztetett.",
+        "Az incidens nem előzmények nélküli: Lengyelországban idén novemberben és júliusban is csapódtak be orosz cirkálórakéták, Varsó ezeket provokációként értékelte. Az északi és balti térségben ugyanebben az évben több alkalommal sértettek légteret katonai drónok, ezek nagy része ukrán volt, amelyekről Kijev szerint orosz jelzavarás miatt tértek le útvonalukról."
+      ],
+      "cav": "A rakéta típusát és az orosz eredetet a finn elnök a gyanú szerint nevezte meg, hivatalos orosz megerősítés nincs. A drónok ügyében Kijev állítását közöljük, amely független forrásból nem ellenőrizhető.",
+      "op": "Ha egy orosz rakéta NATO-tagállam légterében repül, a kérdés nem csak az, ki lőtte le, hanem az is, miért nincs még érdemi orosz válasz. A lakosságnak joga tudni, mennyire volt közel a veszély a lőszerraktárhoz. Moszkvának kell megmagyaráznia, nem Helsinkinek bizonygatnia.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/kulpol/2026/12/raketa-orosz-lohetett-le-finn-legiero"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-d560be9a288af9aec3",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 25.",
+      "published_at": "2026-12-25T16:03:00+00:00",
+      "t": "Műholdas mérések szerint 2026 eddig kiemelkedően napos év, a szokásosnál jóval több napsütéssel",
+      "s": "Zaveczki-Hoffmann Lilla meteorológus számításai szerint a napsütéses órák hazai átlaga az 1991 és 2020 közötti műholdas adatok alapján mintegy 2141 óra. Az idei január–novemberi időszakban az ország egész területén több napsütés jutott, mint a sokéves átlagban.",
+      "p": [
+        "A meteorológus, Zaveczki-Hoffmann Lilla elemzésében a műholdas adatsorokat vette alapul az 1991–2020-as időszakra. Ezek szerint az országos éves napsütéses órák száma nagyjából 2141. Az eltérések azonban nagyok: a déli térségekben ez az érték 60–80 órával magasabb, és 2200 és 2220 óra közé esik.",
+        "A legkevesebb napsütést az ország északkeleti sarkában kapják, főként az Aggteleki-karszton és a Zemplénben. Itt az átlagtól 140 óránál is nagyobb a lemaradás, az éves érték pedig általában 2000 óra alatt marad.",
+        "Havi bontásban a július ad a legtöbb napfényt, nagyjából 280 órával az átlag fölött, a december pedig a leggyengébb, mindössze 62 órás értékkel. Az idei január és november közötti időszakban az országos összeg 2350 óra volt, vagyis körülbelül 270 órával többet mért a szakember a szokásosnál. Ez a többlet nagyjából egy átlagos júliusi hónap napfénymennyiségének felel meg.",
+        "A többlet mértéke közelíti a 2024 egészére számolt 294,2 órás eltérést. Az északi és északkeleti országrészben, valamint a Kisalföldön helyenként 330–350 órás plusz jelentkezett. A középső és déli területeken általában 240–270 órával sütött többet a nap, míg a legkisebb többlet a Zalai-dombságon és a Duna–Tisza közén mutatkozott, de itt is 170 óra fölött maradt.",
+        "Január, február és november kivételével minden hónapban meghaladta a napsütés a sokéves szintet. Márciusban, áprilisban, májusban és októberben viszont több mint húsz százalékkal volt magasabb a megszokottnál. Az elemzés a magasabb értékek hátterében az év több szakaszában kialakult, tartósan stabil, derült időjárási helyzeteket és az átlagosnál kevesebb felhőzetet sejti, ezt azonban csak valószínű magyarázatként említi.",
+        "A szerző úgy látja, hogy 2026 az eddigi adatok alapján különösen napos év lesz, ami az utóbbi öt év irányvonalába illeszkedik. 2021 és 2025 között minden évben meghaladta a napfénytartam az átlagot, 2024-ben pedig közel háromszáz órával. Ugyanez az év volt 1901 óta a legmelegebb, a száraz és napos periódusok pedig főként a tavaszi hónapokban és a nyárban voltak jellemzőek.",
+        "A HungaroMet közlése szerint a hazai tapasztalatok az európai folyamatokkal egyeznek. A Copernicus Éghajlatváltozási Szolgálat és a WMO 2025-ös európai jelentése négy évtizedes trendet ír le: a napsütés nőtt, a felhőzet csökkent. A jelentés szerint az üvegházhatású gázok növekvő koncentrációja és a légkört terhelő aeroszolok fogyása is szerepet játszhat ebben, a kutatók ezt azonban inkább lehetséges háttértényezőként kezelik.",
+        "A mérési módszer is átalakult. Régebben a Campbell–Stokes-típusú készülék üveggömbje egy papírcsíkra gyűjtötte a napsugarakat, az égésnyom hossza pedig adta meg a napsütés időtartamát. Ma a műholdas méréseket használják, amelyek sűrű térbeli felbontásban szolgálnak adatokkal, így olyan vidékekről is van információ, ahol nincs helyi műszer."
+      ],
+      "cav": "A 2026-os adatok csak január és november közötti időszakra vonatkoznak, így az év egészéről még nem lehet végleges következtetést levonni. Az ok-okozati magyarázatok, a felhőzet és az anticiklonok szerepe, valamint a klímaváltozással való összefüggés a források szerint is valószínűsíthető, nem bizonyított. A műholdas adatokat a cikk nem hasonlítja közvetlen földi mérésekhez.",
+      "op": "A napsütés számai önmagukban nem döntenek a klímapolitikáról, de ha a mérések átállnak a műholdas adatokra, a döntéshozóknak is ezekből kell dolgozniuk. Azt kérdezném: készül-e a gazdák és a vízgazdálkodás arra, hogy a tartósan száraz, napos évek sorozata hosszú távon is így alakul-e?",
+      "src": [
+        [
+          "Agrárszektor",
+          "https://www.agrarszektor.hu/noveny/20261225/ilyen-reg-volt-magyarorszagon-dramai-valtozast-rogzitettek-a-muholdak-66539"
         ]
       ],
       "img": "",
