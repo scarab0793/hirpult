@@ -11341,6 +11341,14 @@
         [
           "Kontroll",
           "https://kontroll.hu/belfold/evertekelo-interjut-adott-boka-janos-ujabb-fideszes-politikusok-orizetbe-vetelere-szamit/"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/26/boka-janos-2027-fidesz-igazsag-eve"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/26/boka-janos-megvagyunk-itt-vagyunk-es-a-fidesz-frakcio-egyre-jobban-nez-ki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         ]
       ],
       "img": "",
@@ -14566,6 +14574,10 @@
         [
           "HVG",
           "https://hvg.hu/elet/20261225_elhunyt-ricardo-pizzutti-bud-spencer-terence-hill-filmek"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/nemzetkozi-bulvar-celeb/2026/12/riccardo-pizzuti-gyasz-bud-spencer-terence-hill-film"
         ]
       ],
       "img": "",
@@ -14866,6 +14878,10 @@
         [
           "Nemzeti Sport",
           "https://nemzetisport.hu/angol-labdarugas/2026/12/szoboszlai-a-hull-city-ellen-is-csapatkapitany-lehet-a-liverpoolban"
+        ],
+        [
+          "FociClub",
+          "https://www.fociclub.hu/2026/12/26/szoboszlai-dominik-liverpool-andoni-iraola-hull-city/"
         ]
       ],
       "img": "",
@@ -15136,49 +15152,6 @@
       "ai_edited": true
     },
     {
-      "id": "rss-8d6b8d147dcca3be3f",
-      "r": "Közélet",
-      "m": "",
-      "c": "Hírpult",
-      "w": "",
-      "st": "Megerősített",
-      "time": "dec. 25.",
-      "published_at": "2026-12-25T20:13:35+00:00",
-      "t": "Súlyos szakmai hiányosságokra utalnak az előzetes vizsgálatok a Bajcsy-Zsilinszky Kórházi haláleset ügyében",
-      "s": "A sürgősségi osztályon történt tragikus haláleset kivizsgálásáról újabb részletek derültek ki. Hegedűs Zsolt egészségügyi miniszter szerint az előzetes megállapítások súlyos szakmai hiányosságokra utalnak.",
-      "p": [
-        "A Világgazdaság beszámolója szerint a budapesti Bajcsy-Zsilinszky Kórházban történt haláleset teljes körű szakmai kivizsgálása folyik. Hegedűs Zsolt a Facebook-oldalán közzétett tájékoztatásában azt közölte, hogy a kórház vezetésével együtt áttekintették a betegdokumentációt és a rendelkezésre álló teljes kamerafelvételt.",
-        "A miniszter a médiában megjelent információkkal kapcsolatban több körülményt is pontosított. Elmondása szerint a kórházi kamerák hangot nem rögzítettek, ezért a beteg megszólalásai és esetleges segélykérései a felvételeken nem hallhatók.",
-        "Hegedűs Zsolt arra is rámutatott, hogy a sürgősségi osztály folyosóján sok olyan dolgozó közlekedik, akinek nem feladata a várakozó betegek közvetlen ellátása. A miniszter szerint ezért a felvételek alapján nem lehet megalapozottan kijelenteni, hogy a szakdolgozók tudatosan figyelmen kívül hagyták volna a beteg segítségkérését.",
-        "Az előzetes szakmai vizsgálatok ugyanakkor a triázs és a retriázs, vagyis a várakozók ismételt állapotfelmérésének szakmai szabályainak súlyos megsértésére utalnak. A triázs a betegek állapotának súlyossága alapján határozza meg az ellátás sürgősségét, a retriázs pedig azt hivatott időben észlelni, ha a várakozó beteg állapota romlik.",
-        "A miniszter korábban arról is beszélt, hogy a mentő kiérkezése mintegy két órát vett igénybe, és a helyszíni ellátás során sem végeztek el minden indokolt diagnosztikai vizsgálatot. Ezek a megállapítások az előzetes vizsgálatokra támaszkodnak, a végleges megállapításokat még nem tették közzé.",
-        "Hegedűs Zsolt szerint a vizsgálat kiterjed a beteg teljes ellátási útjára, az érintettek és a szemtanúk meghallgatására, valamint az összes rendelkezésre álló információ értékelésére. A tárcavezető ígéretet tett arra, hogy a megállapításokról átláthatóan tájékoztatják a nyilvánosságot, és arra kérte a sajtót és a közösségi médiát, hogy ne terjesszenek nem igazolt információkat.",
-        "A Magyar Orvosi Kamara korábban szintén teljes körű, pártatlan vizsgálatot sürgetett. Az egyéni mulasztások következményei mellett a rendszerszintű problémákra is konkrét megoldásokat kér.",
-        "A cikk a forrásai alapján nem közli, hogy a haláleset pontosan mi miatt következett be, és az előzetes megállapítások közül melyek módosulhatnak a végleges vizsgálat során."
-      ],
-      "cav": "Az érintett személy nevét és a haláleset pontos okát a források nem közlik. A mentő késésére és a hiányzó vizsgálatokra vonatkozó adatok az előzetes vizsgálatokon és a miniszter nyilatkozatán alapulnak, ezért még nem véglegesek.",
-      "op": "Ha egy kórházi haláleset kivizsgálása a felvételek értelmezésén és a miniszter szavain múlik, a nyilvánosságnak joga van tudni, mi történt. Az ígéret átláthatóságra jó, de csak akkor hiteles, ha a végleges jelentés is nyilvános lesz, és a felelősség nem marad a folyosón dolgozó szakdolgozóknál.",
-      "src": [
-        [
-          "Világgazdaság",
-          "https://www.vg.hu/kozelet/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-vizsgalat"
-        ],
-        [
-          "24.hu",
-          "https://24.hu/belfold/2026/12/25/hegedus-zsolt-bajcsy-zsilinszky-korhaz-halaleset-vizsgalat/"
-        ],
-        [
-          "HVG",
-          "https://hvg.hu/itthon/20261225_bajcsy-zsilinszky-korhaz-elhunyt-beteg-vizsgalat-hegedus-zsolt"
-        ]
-      ],
-      "img": "",
-      "imgs": "",
-      "imgl": "",
-      "cred": "",
-      "ai_edited": true
-    },
-    {
       "id": "rss-36f73f6a6bcc3325f1",
       "r": "Közélet",
       "m": "",
@@ -15207,6 +15180,10 @@
         [
           "24.hu",
           "https://24.hu/belfold/2026/12/25/godi-samsung-gyar-baleset-korozott-muvezeto/"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/26/god-aramutes-samsung-gyar-karterites-muvezeto-buntetoeljaras-kozossegi-media/"
         ]
       ],
       "img": "",
@@ -15654,6 +15631,723 @@
         [
           "zaol.hu",
           "https://www.zaol.hu/orszag-vilag/2026/12/steinbach-jozsef-reformatus-egyhaz-puspok-karacsony"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-71f2d5802305ed5da9",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T11:25:53+00:00",
+      "t": "Magyar Péter megmutatta, milyen könyveket olvasott karácsonyi videójában",
+      "s": "Magyar Péter, a Tisza Párt elnöke újabb Facebook-bejegyzésben számolt be arról, milyen köteteket tartott kezében az ünnepi felvételen, amely indulatokat váltott ki. A Blikk beszámolója szerint a politikus a háttérben látható festmény hátterét is ismertette.",
+      "p": [
+        "Szombat hajnalban a politikus újabb bejegyzést tett közzé Facebookon, amelyben a karácsonyi videójára érkezett reakciókra felelt. A felvételen kandalló előtt, karácsonyi zenét hallgatva olvas, a háttérben egy festmény látszik.",
+        "Magyar szerint meglepte, hogy a jelenet egyes ellenzéki körökben ekkora ellenérzést váltott ki. Úgy gondolta, ünnepkor már senki nem keres kifogást egy ilyen képsor miatt. A kritikákra válaszul ezért megnevezte, mely könyvek voltak nála a forgatáskor.",
+        "A falon Fenyő György Párizsi műterem című alkotása látható, amelyet a politikus 2020-ban vásárolt meg. Döntésében a személyes kötődés is szerepet játszott: a ház, amelyben él, Fenyő Miksa építtetése volt a második világháború előtt. Magyar ezért úgy véli, kedves gesztus, hogy a festő egyik műve visszatért a család egykori otthonába.",
+        "A bejegyzésben Fenyő Miksa is főszerepet kapott, akit gazdag vállalkozóként, országgyűlési képviselőként, illetve a Nyugat folyóirat alapítójaként és szerkesztőjeként mutatott be. Ő túlélte a holokausztot, később azonban a szovjet megszállás és a kommunista hatalomátvétel miatt Nyugatra távozott. Fia a holokauszt után már nem festett, emigrációjában restaurátorként dolgozott.",
+        "Zárásként békés, szeretetteljes karácsonyt kívánt követőinek, és megosztotta, hogy éppen kakaót készít a fiainak."
+      ],
+      "cav": "A könyvek címét a rendelkezésre álló forrás nem említi, így a politikus állítását csak az ő saját bejegyzése alapján ismerjük. A kritikus hozzászólásokról sem derül ki részletesen, mit tartalmaztak, így az indulatok mértéke is csak Magyar Péter értelmezésében szerepel.",
+      "op": "Egy karácsonyi videó önmagában nem botrány, de a közszereplő saját csatornáján, saját szavaival válaszol a kritikára, miközben a nyilvánosság előtt a háttér is politikai üzenetté válik. A választópolgárnak joga van tudni, mi a kép mögötti valóság, és a hitelesség ott kezdődik, ahol a látvány és a tények egybeesnek.",
+      "src": [
+        [
+          "Blikk",
+          "https://www.blikk.hu/politika/magyar-politika/magyar-peter-elarulta-milyen-konyvek-voltak-elotte-a-karacsonyi-videoban/z0982t9"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-91fdb0169edfe0d3e2",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T11:21:12+00:00",
+      "t": "Egyre több magyar cég tervez leépítést, a felvétel visszaesett a Manpower felmérése szerint",
+      "s": "A Manpower friss felmérése szerint a magyar munkáltatók 17 százaléka számol létszámcsökkentéssel a jövő év első negyedévében, ami négy százalékponttal több az előző negyedévinél. Eközben a felvételt tervező cégek aránya 37-ről 33 százalékra csökkent.",
+      "p": [
+        "A vállalatok a következő hónapokra kevésbé bíznak a növekedésben. A felmérés szerint a magyar munkáltatók 17 százaléka tervez létszámcsökkentést 2027 első három hónapjában, míg az előző negyedévben ez az arány négy százalékponttal alacsonyabb volt. Az új munkatársak felvételét tervezők aránya ugyanakkor 37 százalékról 33 százalékra esett vissza.",
+        "A kutatás 524 magyar munkáltatót kérdezett meg, a nemzetközi mérés pedig 42 ország több mint 38 ezer vállalatára terjedt ki. A megkérdezett cégek közel fele, 47 százaléka egyelőre nem akar módosítani az alkalmazottai számán.",
+        "Az összkép továbbra is inkább a bővítés felé billen: a nettó foglalkoztatási mutató szerint közel kétszer annyi cég tervez felvételt, mint leépítést. Az előny azonban kisebb lett. Az Index beszámolója szerint a visszaesés részben abból fakadhat, hogy az előző negyedévben szokatlanul derűlátóak voltak a munkáltatók. Az üzleti várakozások az utóbbi hónapokban romlottak, a bizonytalan környezetben pedig sok cég inkább kivár, és csak a valóban szükséges álláshelyeket tölti be.",
+        "A régiók között jelentős eltérések vannak. A fővárosban sok szolgáltatóközpont és szellemi munkát kínáló cég működik, a Dunántúlon viszont az ipari termelés és a logisztika a meghatározó. Az autóiparban 40 százalékos nettó mutatót mértek, mivel a távozó vendégmunkások után megüresedő helyeket is be akarják tölteni. A pénzügyi szektorban nagyobb a felvételi hajlandóság, az állami szférában ugyanakkor a legvisszafogottabbak a tervek.",
+        "A szakemberek keresése kissé könnyebbé vált: a megfelelő munkatársat nehezen találó cégek aránya egy év alatt 74-ről 66 százalékra csökkent, a komoly problémáról pedig a cégek 14 százaléka számolt be. Sok munkáltató már nem kizárólag külső toborzásban gondolkodik: a megkérdezett vállalatok negyede a meglévő munkatársak átképzésével vagy továbbképzésével próbálja pótolni a hiányt."
+      ],
+      "cav": "A tudósítás több portálon azonos szöveggel jelent meg, ezért nem független források összevetéséről van szó. Az óvatosság okait (a korábbi derűlátás, a romló várakozások) a cikk értelmezi, nem bizonyítja, a régiós és ágazati részletek módszertana pedig hiányos.",
+      "op": "Az állami szféra tervei a legvisszafogottabbak, pedig a közszférai felvételi döntések közpénzből születnek, és az indokaik a nyilvánosság elé tartoznak. A munkavállalók bizonytalanságát nem lehet statisztikai pontokkal elintézni. Hol húzódnak a valódi határok a közszférában?",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/hazai-gazdasag/2026/12/allas-ceg-gazdasag-elbocsatas-munka-munkahelyek"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-32f025bfe563eb55fd",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T11:20:00+00:00",
+      "t": "Lejárt a karácsonyi tűzszünet, Kijevben több helyen megszakadt a vízellátás",
+      "s": "A karácsonyi fegyvernyugvás lejárta után orosz csapások érték Kijevet. A polgármester szerint több városrészen nincs víz, a katonai közigazgatás szerint legalább tizenegyen megsérültek.",
+      "p": [
+        "Oroszország és Ukrajna közötti, negyvennyolc órásra tervezett karácsonyi szünet december 24-én, moszkvai idő szerint éjfél után egy perccel indult, és december 26-án, ugyanekkor ért véget. Szombaton, helyi idő szerint éjfél után nem sokkal Kijevben már riasztást adtak, a lakosságot pedig ballisztikus rakéták veszélyére figyelmeztették.",
+        "Az orosz védelmi minisztérium közlése szerint a tűzszünet végeztével összehangolt támadás érte a 4-es számú kijevi hőerőművet és egy Odesszába tartó teherhajót. Moszkva szerint a hajó katonai szállítmányt vitt, ezt az állítást azonban a rendelkezésre álló anyagok nem ellenőrzik.",
+        "Az éjszaka során a fővárost két hullámban támadták. Az ukrán Novini.Live hírportál a város katonai közigazgatására hivatkozva azt írta, hogy a Desznyanszkij kerületben egy ötszintes lakóépület is megrongálódott, és legalább tizenegy ember megsérült.",
+        "Vitalij Klicsko polgármester szerint egy infrastrukturális létesítményt ért találat, emiatt a folyó bal partján és a jobb part egy részén nincs vízellátás. A szakemberek dolgoznak a szolgáltatás helyreállításán. Az orosz hadsereg ugyanakkor arról számolt be, hogy éjszaka 11 régió felett összesen 87 ukrán drónt fogott el vagy semmisített meg.",
+        "Korábbi beszámolók szerint Moszkva az ünnepekre három rövid fegyvernyugvást tervezett, az újév és az ortodox karácsony idejére is. Volodimir Zelenszkij ukrán elnök azt jelezte, Kijev január 8. után is kész lenne szüneteltetni a harcokat, de kétségét fejezte ki, hogy Vlagyimir Putyin hozzájárulna a meghosszabbításhoz. Putyin eközben aláírta a 2027-es sorkatonai szolgálatról szóló rendeletet, amely szerint 286 ezer, 18 és 30 év közötti orosz férfit hívnak be."
+      ],
+      "cav": "A másik forrásból csak egy rövid összefoglaló állt rendelkezésre, így a sérültekről szóló adat a Novini.Live hivatkozásán alapul. A hőerőmű és a teherhajó elleni csapás, valamint a hajó rakományáról szóló állítás orosz közlésen nyugszik. Nem derül ki, hány embert érint a vízhiány, és az sem, hogy folytatódik-e a tűzszünet.",
+      "op": "Egy rövid szünet, amelyet azonnali légiriadó követ, a békéhez kevés, a civilek számára viszont túl sok. Kijevben lakóépület és vízellátás sérült, a hétköznapi emberek pedig a háború költségét fizetik. Kérdés, lesz-e a január 8. utáni szünetből valódi lépés, vagy csak újabb ígéret.„]",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/26/orosz-ukran-haboru-kijev-raketatamadas-hoeromu-karacsony-tuzszunet/"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/26/vege-a-tuzszunetnek-kijev-jelentos-resze-viz-nelkul-marad-az-orosz-tamadas-utan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-81e2382b180082ca8f",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T11:01:08+00:00",
+      "t": "Magyar Péter karácsonyi interjújában nem került szóba a kórházi haláleset és az új adóemelések",
+      "s": "Az Origo beszámolója szerint Magyar Péter miniszterelnök a Szily Nórának adott, közel egyórás interjúban főleg a saját munkájáról és személyes életéről beszélt. A lap szerint a napokon belül életbe lépő adóemelésekről és a nemrégiben történt kórházi halálesetről nem esett szó.",
+      "p": [
+        "Az Origo szerint Magyar Péter Szily Nórának adott interjújában arról beszélt, milyen kórmányon lenni, ha az ember korábban ellenzékben volt. A lap a beszélgetést imázsinterjúnak nevezi, amelyben a miniszterelnök gyakorlatilag egy órán át saját magáról beszélt. Elmondása szerint a választási győzelem után nem tudott ünnepelni, mert már akkor érezte a miniszterelnöki feladat súlyát, és legjobban az időbeosztásán kell javítania.",
+        "Az Origo felidézi, hogy a miniszterelnök a parlamenti stílusáról is kérdezhető volt. Magyar Péter szerint a különbség abban van, hogy kívülről másként látszik egy vita, ő pedig utólag gyakran belátja, mit kellett volna másképp csinálni. Állítása szerint napirend előtti felszólalásaiban nem akar személyeskedni, a lap viszont arra utal, hogy ezek az órás felszólalások gyakran a korábbi kormány és az ellenzék vádolásáról szólnak.",
+        "A beszélgetésben a miniszterelnök a jövőről is szólt: szerinte fontos a társadalmi béke és a bizalom, és népszerűtlen döntéseket is vállalni kell majd. A Tisza 2027-es költségvetéséről, amely a lap szerint 26 adóemelést vagy új adót tartalmaz, csodaként beszélt. Az Origo ugyanakkor azt írja, hogy az interjúban nem került szóba a közelgő adóemelések hatása a mindennapokra, sem a gyárbezárások és elbocsátások kérdése.",
+        "A lap szerint a legnagyobb hiányosság az egészségügyi kérdések kihagyása volt. Az Origo beszámolója egy budapesti esetet idéz fel: a Bajcsy-Zsilinszky Kórházban egy 47 éves, háromgyermekes édesanya hunyt el, miután segítségre várt. A cikk szerint a miniszterelnök folyamatosan az egészségügy rendbetételéről beszél, de ezt az esetet nem említette.",
+        "A férj beszámolója szerint délelőtt tíz óra körül hívták a mentőket, de a mentőegység csak másfél-két óra múlva érkezett meg. Állítása szerint a mentőorvos nem vizsgálta meg érdemben a feleségét, a család kérésére szállították kórházba. Egy szemtanú szerint a várakozók legalább tízszer jelezték a recepción, hogy az asszony rosszul van, de azt a választ kapták, hogy hamarosan behívják. A nő legalább másfél órát várt, mire a többiek észrevették, hogy már nem reagál. Az újraélesztés közel egy óráig tartott, de az életét nem sikerült megmenteni.",
+        "Az Origo szerint a kórház belső vizsgálata nem állapított meg mulasztást, a minisztérium által kezdeményezett átfogó vizsgálat viszont szakmai hibákat és mulasztásokat tárt fel. A család feljelentést tett, a rendőrség pedig foglalkozás körében elkövetett gondatlan veszélyeztetés gyanújával nyomozást indított. Eljárás tehát folyamatban van, a gyanú nem jelent megállapított felelősséget.",
+        "Az ügy minden részletét az Origo idézi fel, a mentőegység késéséről és a recepciós várakoztatásról szóló állítások a férj és a szemtanú elbeszélésén alapulnak. Ezeket a hatóságok vizsgálata még nem igazolta teljes egészében."
+      ],
+      "cav": "A tudósítás egyetlen forrásra, az Origo cikkére épül, az interjú teljes szövegét nem ismerjük. A mentők késéséről és a várakoztatásról szóló részletek a férj és egy szemtanú állításai, ezeket a hatóságok még nem igazolták. A kórházi belső vizsgálat és a minisztériumi vizsgálat megállapításai eltérnek egymástól.",
+      "op": "Egy halálesetről nem lehet úgy beszélni, hogy közben a miniszterelnök egy órán át önmagáról beszél. A nyilvánosságnak az a joga, hogy megtudja, mi történt a kórházban, nem múlhat egy kedvező interjún. Azt kell megkérdezni, hogy a vizsgálatok eredménye milyen következményekkel jár, és ki felel majd a várakozásért.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/magyar-peter-karacsonyi-interjut-adott-2026"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-d32de11f713bddea29",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:53:00+00:00",
+      "t": "Kijevet értek csapások a tűzszünet lejárta után, egy halott és tizenhárom sebesült",
+      "s": "A Reuters összefoglalója szerint Oroszország a karácsonyi fegyvernyugvás lejárta után légicsapásokat indított Kijev ellen. A támadásokban egy ember meghalt, tizenhárman megsérültek, a főváros több pontján pedig kimaradt az áram.",
+      "p": [
+        "Péntek éjjel a főváros ellen intézett csapásokban egy ember vesztette életét, tizenhárman sérültek meg, és a város több pontján megszűnt az áramszolgáltatás. A részleteket a Reuters foglalta össze, a támadások a 48 órás szünet véget érése után szinte azonnal kezdődtek.",
+        "Moszkva szombat reggeli közleménye szerint a hadsereg csoportos csapást mért a 4. számú kijevi hőerőműre, valamint egy katonai szállítmányt vivő hajóra, amely az odesszai kikötő felé tartott. Ezek az állítások egyelőre csak az orosz védelmi minisztérium közléséből ismertek.",
+        "A fegyvernyugvás magyar idő szerint péntek este 22 órakor járt le, a szünet szerda estétől tartott. Szenteste napján mindkét fél megsértéssel vádolta a másikat, mégis a fegyverek nagyrészt hallgattak.",
+        "Volodimir Zelenszkij a tűzszünet meghosszabbítását szorgalmazza ortodox karácsonyig, január elejéig. Vlagyimir Putyin ezzel szemben úgy fogalmazott, hogy Moszkva nem kapott újabb javaslatot a hosszabb szünetre.",
+        "Ukrajna államadóssága az ukrán pénzügyminisztérium adatai szerint decemberre mintegy 247 milliárd dollár lesz, a kormány pedig 2027 végéig legalább 290 milliárdos adósságra számít.",
+        "Dmitrij Peszkov, a Kreml szóvivője a RIA Novoszti hírügynökségnek péntek este arról számolt be, hogy Putyin karácsonyi üzenetben köszöntötte amerikai partnerét, Donald Trumpot.",
+        "A finn védelmi minisztérium közleménye szerint péntek este Porvoo térségében, a Balti-tenger felett egy orosz katonai repülőgép sérthette meg Finnország légterét. Ez egyelőre gyanú, a közlés nem tartalmaz megerősített tényeket.",
+        "A forrásokban szerepel továbbá, hogy Putyin rendeletében 2027-re 286 ezer embert soroztatna be az orosz hadseregbe. A SpaceX pedig elismerte, hogy októberben sebességkorlátozást vezetett be ukrajnai műholdas internetszolgáltatásában, mert szerinte Kijev szerződésszegő módon drónhadviselésre használta a hálózatot."
+      ],
+      "cav": "Az összefoglaló több forrásból, köztük a Reuters-ből és orosz, valamint finn hivatalos közlésekből dolgozik, így az állítások nagy része másodkézből származik. A moszkvai közlés és a finn gyanú független forrásból nincs megerősítve, a 286 ezres besorozás és a SpaceX-ügy részletei pedig a rövid összegzésekben nem szerepelnek bővebben.",
+      "op": "Egy halott és tizenhárom sebesült mellett a tűzszünet csak átmeneti enyhülést hozott a civileknek. A hosszabbítás kérdését nem lehet alkalmi karácsonyi gesztusokra bízni, hiszen a hétköznapi emberek biztonsága és áramellátása múlik rajta. Meddig lehet még úgy tárgyalni a békéről, hogy a szünetek lejártával a bombák ismét ugyanazokat a lakóközösségeket érik?",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/global/20261226/lejart-a-tuzszunet-kijevet-lovik-az-oroszok-286-ezer-embert-soroz-be-putyin-haborus-hireink-karacsony-masnapjan-885685"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-a281917559bc94b3c9",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:45:10+00:00",
+      "t": "Az izraeli BIG Shopping Centers felvásárolja az Etele Plaza felét, a pláza később új nevet kap",
+      "s": "A Portfolio értesülése szerint az izraeli BIG Shopping Centers megszerzi a kelenföldi Etele Plaza tulajdonának felét. Az ügylet értékét a külföldi tájékoztatás szerint közel 110 milliárd forintra becsülik.",
+      "p": [
+        "A magyar Futureal Development Holding Ingatlanforgalmazó Kft. december 21-én a Budapesti Értéktőzsdén tette közzé, hogy december 19-én előzetes megállapodást kötött a bevásárlóközpont közös birtoklásáról. A tervek szerint két új cég jön létre: az egyik a plaza tulajdonosa, a másik a működtetését végzi, és mindkettőben a két fél azonos arányban osztozik.",
+        "A magyar cég közleményéből nem derül ki, ki a befektető, és mennyit fizet érte. Ezeket az adatokat a Portfolio az izraeli tőzsdén közzétett rendkívüli tájékoztatóból ismerte meg. Eszerint a vevő a BIG Shopping Centers, amely a leánycégén, a CEE-BIG-en keresztül száll be az üzletbe.",
+        "Az izraeli dokumentum szerint a CEE-BIG a tulajdonosi társaságban és az üzemeltető cégben is megszerzi a jogok felét, a többi a magyar partnernél marad. A teljes bevásárlóközpontot 300 millió euróra, nagyjából 110 milliárd forintra értékelték.",
+        "A működtetést 2028 végéig a Futureal végzi, a feladat 2029. január 1-jén száll át az új cégre. A HVG szerint a tranzakciónak 2027 első negyedévének végéig kell lezárulnia. A pláza nevét 2029-től BIG Fashion Etele-re változtatják, a cég európai elvárásaihoz igazítva.",
+        "A 2021-ben megnyílt, mintegy 55 ezer négyzetméter bérbe adható területű központ így külföldi befektetőhöz kerül. A BIG szerint az ügylet a cég első magyarországi terjeszkedése, amely illeszkedik a Kelet-Európában és a Balkánon folytatott növekedési stratégiájába. Magyarországot a cég további fejlődési lehetőségeket kínáló piacnak tartja, és azt is vizsgálja, vásároljon-e újabb bevásárlóközpontokat.",
+        "A magyar fél közleménye tehát csak a tulajdonosi szerkezet alapjait rögzíti, az árról és a vevő személyéről a külföldi tájékoztató szólt. Hogy a szerződés végül lezárul-e, és mikor, a források szerint még nem dőlt el."
+      ],
+      "cav": "A vevő kiléte és az ár a külföldi tőzsdei tájékoztatóból, a Portfolio közvetítésével ismert, így másodkézből származik. A 110 milliárd forintos összeg a 300 millió eurós értékből származó átszámítás, a forintárfolyamot a források nem rögzítik. A záródási határidőt csak a HVG említi, a szerződés végleges lezárásáról nincs információ.",
+      "op": "Egy közel 110 milliárd forintos budapesti ingatlanügyletről a vevő és az ár a saját tőzsdéjén derült ki, nem a magyar fél közleményéből. Ha az üzlet rendben zajlik, miért nem vállalja nyíltan a Futureal, hogy a főbb adatokat maga is közli?",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/fn/gazdasag/2026/12/26/etele-plaza-big-shopping-center-adasvetel-nevvaltas/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/kkv/20261226_etele-plaza-nevvaltas-big-fashion-etele-izraeli-bevasarlas-futureal-big-shopping-centers"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-26d8869f17c868229b",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:44:00+00:00",
+      "t": "Karácsonyi tűzveszély: a belügyminiszter szerint az ünnepek alatt napi 24–30 lakástűz keletkezik",
+      "s": "Pósfai Gábor belügyminiszter a karácsonyi időszak tűzveszélyére figyelmeztetett egy Facebook-bejegyzésben. Az Országos Katasztrófavédelmi Főigazgatóság karácsony első napjáról közölt adatai szerint a tűzoltók sok riasztást kaptak.",
+      "p": [
+        "Pósfai Gábor belügyminiszter Facebook-oldalán figyelmeztetett, hogy az adventi és karácsonyi időszakban megnő a lakástüzek száma. A miniszter szerint az év során átlagosan naponta 18 lakástűz keletkezik, az ünnepek alatt ez a szám 24–30-ra emelkedik. A bejegyzéshez videót is mellékelt.",
+        "A belügyminiszter konkrét teendőket is megfogalmazott. Javasolta, hogy ne hagyják felügyelet nélkül az égő gyertyákat és a tűzhelyen készülő ételeket, a lefekvés vagy az otthon elhagyása előtt pedig kapcsolják le a fényfüzéreket. Külön kiemelte az idős, egyedül élő hozzátartozók védelmét, és azt, hogy lehetőség szerint az ő otthonukba is kerüljön füstérzékelő. Szerinte ez a készülék már a tűz keletkezésekor figyelmeztethet, így időt hagy a menekülésre.",
+        "Az Országos Katasztrófavédelmi Főigazgatóság szóvivője az MTI-nek azt közölte, hogy karácsony első napján összesen 169 helyszínre riasztották a tűzoltókat országszerte. Ebből 37 esetben tűzhöz, 85 alkalommal műszaki mentést igénylő balesethez vonultak ki, 47 jelzés pedig téves volt.",
+        "A közlésből kiderül, hogy a riasztások csaknem harmada téves jelzés volt, ami a tűzoltók munkáját feleslegesen terhelte. A forrás ugyanakkor nem részletezi, hogy a téves riasztások mi miatt történtek, és nem ad összehasonlítást korábbi ünnepnapokkal, így abból nem derül ki, hogy a karácsonyi tűzesetek száma az átlagnál magasabb volt-e.",
+        "A belügyminiszter 24–30-as napi lakástűz-számát és az évi napi átlagot is a bejegyzésében közölte. Ezeket az adatokat a bejegyzés alapján lehet idézni, a források önállóan nem ellenőrzik. A tűzbiztonsági tanács többségében ismert, a nehézség az, hogy a figyelmeztetések az ünnepi készülődés közepette gyakran elvesznek."
+      ],
+      "cav": "A 24–30-as napi lakástűz-szám és az évi 18-as átlag a belügyminiszter saját közlése, a forrás nem mutatja meg az adatok eredetét. A karácsony első napjára vonatkozó 169-es riasztási adat egyetlen napra szól, összehasonlító adatok nélkül.",
+      "op": "Az ünnepi tűzveszély nem új hír, mégis ritkán kap érdemi figyelmet, pedig a megelőzésnek konkrét ára és haszna van. Ha a kormány komolyan veszi a számokat, a következő lépés nem egy újabb videó, hanem nyilvános, összehasonlítható statisztika a tűzesetekről és a téves riasztásokról.",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-magyar-peter-nyugodtabb-stilust-igert-2027-re-885667"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-b3f4d8418abecf0393",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:31:12+00:00",
+      "t": "Egyszerre is elkaphatjuk az influenzát és a Covidot, a szakemberek figyelmeztetnek",
+      "s": "Egy ember egyidejűleg az influenzát és a koronavírust is elkaphatja, és a kettős fertőzés súlyosabb lefolyást okozhat. A szakemberek szerint karácsony előtt mindkét vírus terjedése felgyorsult.",
+      "p": [
+        "A forrásokban megjelent összefoglaló szerint a két vírus okozta betegség különböző, mégis egyszerre is kialakulhat egy szervezetben. A kettős fertőzés ritkának számít, de előfordulhat. Az amerikai járványügyi központ (CDC) figyelmeztetése szerint aki a két fertőzéssel egyszerre küzd, annál súlyosabb lehet a betegség lefolyása, mint annál, aki csak az egyik vírust kapta el.",
+        "A tünetek nagyon hasonlítanak egymásra, ezért önmagukban nem egyszerű megállapítani, melyik kórokozó okozza a panaszokat. Az orvosok szerint ezért nem érdemes találgatni. Létezik olyan vizsgálat, amely egyetlen teszttel több légúti vírus jelenlétét is ki tudja mutatni, és a helyes kezeléshez éppen ez az információ kell.",
+        "Az idősebbeknél, a szív- és tüdőbetegeknél, a cukorbetegeknél és a legyengült immunrendszerűeknél különösen fontos az időben kapott orvosi segítség, mert náluk mindkét fertőzés nagyobb eséllyel okoz súlyos szövődményt. Nehézlégzés, mellkasi fájdalom vagy zavartság esetén sürgős orvosi ellátásra van szükség.",
+        "A megelőzésben a cikk szerint az influenza- és a koronavírus elleni oltás szerepe változatlanul fontos. A két oltás egy alkalommal is beadható, de egyik sem véd a másik vírus ellen. Emellett a gyakori kézmosást, a rendszeres szellőztetést és a zsúfolt, rosszul szellőző helyek kerülését, valamint betegen az otthon maradást javasolják.",
+        "A forrás szerint az 50. heti adatok alapján mindössze hét nap alatt 273 900 ember kereste fel orvosát akut légúti fertőzés tüneteivel, közülük 46 ezren influenzaszerű panaszokkal. Ugyanebben az időszakban 253 beteget kellett kórházban ellátni súlyos légúti fertőzés miatt. A vizsgált minták közel negyedében koronavírust, 16,9 százalékában influenzavírust mutattak ki.",
+        "Több kórházi osztályon már járvány alakult ki, és olyan intézményt is jeleztek, ahol mindkét kórokozó jelen volt. Az adatok forrását a szöveg nem nevezi meg részletesen, a számok tehát a cikk állításaiként kezelendők."
+      ],
+      "cav": "A közölt heti adatok és a CDC-re hivatkozó állítások a cikk szerint szerepelnek, az eredeti forrás azonban nem derül ki egyértelmű módon. A szakemberek kilétét sem nevezi meg az összefoglaló, így ezek másodlagos információnak tekintendők.",
+      "op": "Ilyen helyzetben a lakosságnak pontos, megnevezett forrásból származó adat kell, nem általános figyelmeztetés. Ha a kórházi terhelésről és a járványos osztályokról szóló számok hivatalos adatok, akkor a hatóságoknak nyíltan közzé kell tenniük őket.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/covid-influenza-jarvany-korhaz-koronavirus-fertozes"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-69cd07fc5a503a67c0",
+      "r": "Megyei",
+      "m": "Heves",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:27:58+00:00",
+      "t": "Miért ünneplünk december 26-án? Szent István vértanúságától a népi szokásokig",
+      "s": "Karácsony másnapja a keresztény egyházban Szent István diakónus, az első vértanú emléknapja, a magyar néphagyomány pedig egészség- és termésvarázslással, regölő köszöntőkkel kapcsolja össze. Helyi hírportálok írásai alapján áttekintjük, mit tudunk az ünnepről.",
+      "p": [
+        "A karácsony hivatalosan december 24-től december 26-ig tart, a harmadik napon pedig a keresztény világ Szent István diakónusra, az Egyház első vértanújára emlékezik. Az egri hírportál szerint az ünnep nem eleve kijelölt tervezés eredménye, hanem a történeti fejlődés hozta ide a karácsony második napjára. A szekszárdi portál is kiemeli, hogy Magyarországon ez a nap Szent István első vértanú ünnepe is.",
+        "A forrásokban szereplő legfontosabb életrajzi adat az Apostolok Cselekedeteiből származik. Az egri írás szerint István görögül beszélő zsidó családból született, feltehetően Kr. u. 3 körül, és a Jeruzsálemben végzett szolgálatát a szegények gondozásával kezdte. Kr. u. 36 körül az apostolok segédeinek választották. A szöveg szerint nyíltan hirdette Jézus istenségét, ezért a jeruzsálemi zsinagóga elöljárói a gyülekezet elé vitték, majd a csőcselék kivonszolta a városból és megkövezte. A jeruzsálemi kapu, ahol útja indult, azóta is István-kapu néven ismert.",
+        "Az egri cikk szerint barátai megsirattak és illően eltemették, ereklyéit pedig 415-ben egy Lucián nevű pap találta meg Jeruzsálem közelében. Az ünnep már a 4. században karácsony körül volt megtartva. A szekszárdi írás szerint István emlékezete a tanúságtétel és a hit melletti kiállás jelképe, ezért választották a keresztények a karácsonyi öröm után ezt a napot.",
+        "A népi hagyományban december 26. az egészség- és termésvarázslás napja volt. Az egri portál szerint régen a nőtlen és házas emberek együtt jártak házról házra, köszöntőket mondtak, a gazdának pedig a regölés keretében jót kívántak. A szekszárdi cikk szerint a betlehemezők és regölők énekeket adtak elő, a lencse- és babfőzés szerencsehozó szokás volt, és sokan úgy tartották, hogy a karácsony másnapján született gyermek egész életében szerencsés lesz.",
+        "A nemzetközi példák közül a szekszárdi írás a brit „Boxing Day”-t említi, amely eredetileg a szegényeknek adott adományok napja volt. Svédországban és Németországban más nevet visel, Angliában hagyományos futballmérkőzéseket rendeznek, Ausztráliában és Kanadában pedig nagy leárazásokkal várják a vásárlókat. A cikk szerint máshol nem feltétlenül kötődik vallási hagyományhoz a nap, de mindenhol a családi és közösségi együttlét marad a közös pont.",
+        "Az egri hírportál egy teaserében Ternyák Csaba egri érsek a rászorulókra való odafigyelés fontosságáról beszélt, de a rövid összefoglalóból nem derül ki, mikor és milyen keretek között hangzott el ez a gondolat."
+      ],
+      "cav": "A források rövid összefoglalók, több adat (például a születési év, az alexandriai tanulás vagy a 72 tanítvány hagyománya) csak feltételesen szerepel bennük. A népi szokások leírása nem tartalmaz pontos időpontokat vagy forrásokat, az Ausztráliával és Kanadával kapcsolatos vásárlási állítás pedig a szekszárdi cikk szerint szerepel, nem ellenőrizetlen módon.",
+      "op": "Istvánt a nyílt hitvallás miatt megkövezték, és ezt a történetet ma is a bátorság és a szolidaritás példájaként említik. Ha az ünnep valóban a rászorulókról szól, akkor ezt a közösségi felelősséget nem elég egyszer, az asztalnál felidézni, hanem az év többi napján is számon kell kérni.",
+      "src": [
+        [
+          "egerhirek.hu",
+          "https://egerhirek.hu/2026/12/26/karacsony-masodik-napja-mit-unneplunk-december-26-an/egyhaz/egerhirek"
+        ],
+        [
+          "szekszardihirek.hu",
+          "https://szekszardihirek.hu/mit_unneplunk_december_26-an_/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-87fa7f86958e1bd55e",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:25:00+00:00",
+      "t": "Egyre drágább az egészség: a magánvizsgálatok és a várólisták is a családi kasszát terhelik",
+      "s": "Az Economx szerint a magánorvosi vizsgálatok ára egy év alatt tovább emelkedett, miközben az állami műtéti várólisták hosszúak maradnak. A helyzet így a családok zsebét terheli, és a költségek egyre nagyobb részét a háztartásoknak kell állniuk.",
+      "p": [
+        "Az Economx beszámolója szerint a megelőzés és a betegségek kezelése egyaránt egyre többe kerül a magyar családoknak. A szakemberek szerint a pénzügyi tudatosság mellett az életmódunkon is érdemes lenne változtatni, ha a kiadásokat csökkenteni szeretnénk.",
+        "Az NN Biztosító 2026-os Magánorvosi Árindexe alapján augusztusban egy szakorvosi vagy alap diagnosztikai vizsgálat átlagosan 30 724 forintba került. Ez öt százalékos emelkedés egy év alatt, miközben a becslések szerint az infláció 1,8 százalék körül járt. A laborvizsgálatok drágultak a legnagyobb mértékben, 10 százalékkal, a bőrgyógyászati és a nőgyógyászati ellátás pedig 7,7, illetve 6,7 százalékkal.",
+        "A magánellátást igénybe vevők többsége a költségeket saját forrásból fedezte. Az NN felmérése szerint a megkérdezettek 88 százaléka teljes egészében a saját zsebéből fizetett, és a saját forrásból fizetők 61 százaléka anyagi megterhelésként élte meg ezt. Az árindex szerint egyetlen szakorvosi vizsgálat a szeptemberi 435 ezer forintos nettó mediánkereset mintegy hét százalékát viszi el.",
+        "A szolgáltatók árlistái között nagy eltérések vannak. Az Affidea júniusi listáján a nőgyógyászati szakorvosi vizsgálat 38 700 forintba, a szívultrahang 33 ezer forintba került. Vidéken egyes rendelőkben 25–30 ezer forint körül is találni szakorvosi vizsgálatot, Budapesten viszont a 40 ezer forintot meghaladó díjak sem ritkák. Az NN adatai szerint a vidéki és a fővárosi árkülönbség egy év alatt 26-ról 23 százalékra csökkent.",
+        "Az állami ellátásban továbbra is hosszú a várakozás. A Nemzeti Egészségbiztosítási Alapkezelő adatai szerint novemberben 36 287 beteg szerepelt a három leghosszabb állami műtéti várólistán, és ezek közül 20 470-en a térdprotézis-műtétre vártak. Az átlagos tényleges várakozás a térdprotézisnél 316 nap volt, bizonyos intézményekben ennél jóval hosszabb. Hegedűs Zsolt egészségügyi miniszter szerint mintegy 38 800 ember vár csípő- vagy térdprotézis-műtétre, a kormány pedig a jelenlegi 26 600 helyett 42 ezer ilyen beavatkozás elvégzését tűzte ki célul. A cikk ezeket a miniszteri adatokat a NEAK listaadataitól eltérőként említi.",
+        "Az NN kutatásában a megkérdezettek 54 százaléka vett igénybe magánegészségügyi szolgáltatást az elmúlt két évben, leggyakrabban fogászati ellátást. Nagyobb műtétre magánklinikát mindössze 2 százalék választott. Az OECD és az Európai Bizottság 2026-os jelentése szerint 2024-ben a magyar teljes egészségügyi kiadás a GDP 6,5 százalékát tette ki, az uniós átlag 10,2 százalék volt. Az Eurostat adatai szerint a kormányzati egészségügyi kiadás 4,7 százalék volt Magyarországon, szemben az uniós 7,4 százalékos átlaggal. Magyar Péter miniszterelnök december 11-i sajtótájékoztatóján azt jelentette be, hogy 2030-ra a GDP 7 százalékára emelik az egészségügyi közkiadásokat.",
+        "A finanszírozás szerkezete is a betegeket terheli. Az OECD és az Európai Bizottság 2025-ös országprofilja szerint 2023-ban a magyar egészségügyi kiadások 26 százaléka magánforrásból származott, ebből 23 százalékot a háztartások fizettek, miközben az uniós átlag 16 százalék volt. Eközben az egészségpénztárak népszerűsége nőtt: a Magyar Nemzeti Bank adatai szerint 2025-ben 103,3 ezren léptek be újonnan, a taglétszám közel 1,259 millióra emelkedett. A szolgáltatási kiadások meghaladták a 115,5 milliárd forintot, ennek több mint fele gyógyszerekre és segédeszközökre ment, a magánellátásra pedig 37,1 százalék jutott.",
+        "A cikk a végén arra utal, hogy a magánegészségügy a legtöbb család számára nem alternatíva a nagyobb műtétekhez, inkább kiegészítés. A forrásból nem derül ki teljesen, hogy a miniszteri ígéretek a betegek kiadásaiban is megjelennek-e, így a teher egyelőre nagyrészt a családoknál marad."
+      ],
+      "cav": "Az Economx cikke a közlés végén megszakad, így a záró rész nem teljes. A magánorvosi átlagárat az árindex 30 724 forintban adja meg, a cikk más helyen több mint 35 ezer forintot említ, ez nincs tisztázva. A várólista-adatok forrásai (NEAK és a miniszter) eltérő számokat közölnek, és az időpontok sem egyeznek.",
+      "op": "Ha az állam a betegek helyett a családokat tekinti az egészségügy finanszírozási tartalékának, a magánszámlák és a várólisták egyszerre nőnek. A kormány ígéretei csak akkor érnek valamit, ha a 2030-as GDP-arány és a protézisműtétek száma ellenőrizhetően követhető lesz. Addig a kérdés egyszerű: ki fizeti a különbözetet, ha a várakozás tovább tart?",
+      "src": [
+        [
+          "Economx",
+          "https://www.economx.hu/belfold/egeszsegugy-betegsegek-varolista-penzugyi-tudatossag-szurovizsgalat-eletmod/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-2347dee15ca0246520",
+      "r": "Gazdaság",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T10:08:00+00:00",
+      "t": "Visszaesett a magyar cégek bővítési kedve, nőtt a leépítést tervezők aránya",
+      "s": "A Manpower felmérése szerint a magyar munkáltatók optimizmusa három hónap alatt érezhetően gyengült. Miközben kevesebben terveznek bővítést, a leépítést fontolgatók aránya nőtt, a munkaerőhiány viszont enyhülni látszik.",
+      "p": [
+        "Az Index összefoglalója szerint a magyar vállalatok létszámbővítési szándéka három hónap alatt észrevehetően csökkent. Az idei utolsó negyedévben még a cégek 37 százaléka számolt bővítéssel, a jövő év első negyedévére ez az arány 33 százalékra mérséklődött.",
+        "A leépítést tervezők részaránya ezzel szemben 13-ról 17 százalékra emelkedett. Az adatok a munkaerő-közvetítéssel és -kölcsönzéssel foglalkozó Manpower kutatásából származnak, amelyben Magyarországon 524 munkáltatót kérdeztek meg, a globális mintában pedig több mint 38 ezer vállalat szerepelt.",
+        "A szezonális hatásokkal kiigazított nettó foglalkoztatási mutató 24-ről 16 százalékra zuhant, miközben egy évvel korábban mindössze 9 százalékon állt. Így a bővítést tervezők száma továbbra is nagyjából kétszerese a leépítést tervezőkének.",
+        "Az InfoRádiónak nyilatkozó szakértő a visszaesést részben az előző negyedév szokatlanul magabiztos hangulatával magyarázta. Az Index korábbi beszámolója szerint egyre több cég tartalékai fogynak el, az álláskeresés pedig hosszabb ideig is elhúzódhat.",
+        "A térségek között jelentős eltérések vannak. A szakértő szerint a fővárosban a szellemi munkára épülő szolgáltatóközpontok, a Dunántúlon pedig a logisztikai és ipari termelést kiszolgáló vállalkozások a meghatározók. Az autóiparban 40 százalékos nettó mutatót mértek, amit a szakértő a távozó vendégmunkások nyomán megüresedő álláshelyek betöltési igényével indokolt.",
+        "A munkaerőhiány ugyanakkor enyhül: egy év alatt 74-ről 66 százalékra csökkent azoknak a vállalatoknak az aránya, amelyek nehezen találnak megfelelően képzett jelentkezőt. A cégek 14 százaléka számára ez továbbra is komoly gond, a megkérdezettek negyede pedig belső átképzéssel próbál segíteni.",
+        "Egy novemberi kutatás szerint minden harmadik magyar dolgozó új állást keres, vagy legalábbis nyitott a váltásra. Eközben egyre többen félnek attól, hogy elbocsátás esetén nem találnának a végzettségüknek megfelelő munkát."
+      ],
+      "cav": "A novemberi kutatást a cikk nem nevezi meg, a szakértő állításai pedig csak másodkézből, az InfoRádiós nyilatkozatból és az Index összefoglalójából ismertek. A térségi és autóipari magyarázatok nem számszerűsítettek, a felmérés módszertanát a források nem részletezik.",
+      "op": "A számok azt mutatják, hogy a munkaerőpiac hangulata gyorsan romlik, miközben a döntéseket nem a dolgozók hozzák. Ha a leépítést tervezők aránya tovább nő, a következmények a hétköznapi munkavállalókra hárulnak, nem a vezetői asztalnál. Érdemes volna nyilvánosan látni, milyen támogatást kapnak az átképzésre és a leépítésre készülő cégek.",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/gazdasag/2026/12/26/munkaeropiac-leepites-allas-munkaltatok-manpower-felmeres-2027/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-1f5a14151bfa4311ec",
+      "r": "Megyei",
+      "m": "Komárom-Esztergom",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T09:39:41+00:00",
+      "t": "Karácsony másnapján is ügyeletben voltak a katasztrófavédők, a tatabányai tűzoltók csoportképe tűnt ki",
+      "s": "Az Országos Katasztrófavédelmi Igazgatóság karácsony második napján is szolgálatban lévő egységeit mutatta be, több településről készült csoportképekkel. A kemma.hu szerint a tatabányai tűzoltók kreativitása emelkedett ki.",
+      "p": [
+        "Az Országos Katasztrófavédelmi Igazgatóság december 26-án, karácsony második napján az úgynevezett A-csoportokat tette közzé, akik az ünnepi szolgálatot látták el. A szervezet az ország több településéről készült csoportképeket publikált, és egy rövid verssel is köszöntötte a dolgozókat.",
+        "A kemma.hu beszámolója szerint a tatabányai hivatásos tűzoltó-parancsnokság munkatársai december 25-én karácsonyfát, 26-án pedig fadíszt formáztak meg a közös fotón. Az oldal az érdi tűzoltóságot és az aszódi egységet is említi, előbbi szintén karácsonyfát mintázott, utóbbi egy fényinstallációnál készült képet.",
+        "A cikk szerint a tűzoltók nem csak fotóztak. Szenteste napján országszerte 186 riasztást kaptak, december 25-én pedig 169 helyre vonultak, köztük Tatabányára és Dorogra. A kemma.hu ezeket a számokat a közlés alapján adja meg, önálló forrásellenőrzésről a szöveg nem számol be.",
+        "A vaol.hu a Vas megyei egységekről szóló, ugyanezen a napon megjelent cikkéből csak a címet és a rövid összefoglalót lehetett felhasználni, a részletek nem ismertek."
+      ],
+      "cav": "A tatabányai csoportkép kreatív teljesítményéről és a versenyben elfoglalt helyezéséről a kemma.hu saját véleményét olvashatjuk, nem hivatalos értékelést. A riasztásszámok forrása a cikkben nincs pontosan megjelölve, a vaol.hu írásából pedig csak a cím és az összefoglaló ismert.",
+      "op": "Az ünnepi szolgálatot ellátók megbecsülése jár nekik, de a dicséret nem pótolja a megfelelő létszámot és felszerelést. Ha a hatóságok a fotókon ünnepelnek, a lakosságnak joga van tudni, hogy a riasztások idején valóban elegen vannak-e ügyeletben.",
+      "src": [
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/helyi-kozelet/2026/12/tatabanyia-tuzoltok-december-26-csoportkepek-kreativ"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/helyi-kozelet/2026/12/tuzoltok-karacsony-masnapja-hosok"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ff1f184fc4e53f0508",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T09:34:16+00:00",
+      "t": "Hegedűs Zsolt vizsgálatot rendelt el a budapesti sürgősségi osztályon meghalt nő ügyében",
+      "s": "Egy 47 éves nő kedden meghalt a Bajcsy-Zsilinszky Kórház sürgősségi osztályán. A szemtanúk szerint legalább másfél óráig nem kapott ellátást, a miniszter pedig teljes vizsgálatot rendelt el.",
+      "p": [
+        "A Magyar Nemzet beszámolója szerint pár nappal karácsony előtt, kedden meghalt egy 47 éves, gyermekeit egyedül nevelő nő a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán.",
+        "A szemtanúk beszámolója szerint a nő súlyos fájdalmai és légzési nehézségei ellenére legalább másfél órán keresztül nem részesült ellátásban. Az információk szerint kedd délután mentővel került az intézménybe, a 47. születésnapját pedig hétfőn ünnepelte.",
+        "Hegedűs Zsolt első reakciójában nem tudta megígérni, hogy hasonló eset nem fordulhat elő, és teljes vizsgálatot rendelt el.",
+        "A cikk címe szerint a miniszter közölte az előzetes szakmai vizsgálatok eredményét, és ez vezetett a nő halálához. A szöveg azonban nem ismerteti ezeket az eredményeket, így az ok-okozati állítás a cikk alapján nem ellenőrizhető.",
+        "A beszámoló szerint a miniszter mindenkit arra kért, ne terjesszen nem igazolt állításokat. Ez a kérés különösen fontos, mert a történet egyelőre szemtanúi beszámolókra és közölt információkra támaszkodik."
+      ],
+      "cav": "A cikk címe szerint léteznek előzetes szakmai vizsgálati eredmények, de a szövegben ezek nem szerepelnek, ezért a halál okára vonatkozó állítás forrás nélkül marad. Az időrend a szemtanúk beszámolóin és az „Információk szerint” közölt adatokon alapul, és egyetlen forrásból ismert.",
+      "op": "Egy nő halála után gyermekei maradtak árván, és a kérdés egyszerű: eljutott-e az ellátás ahhoz, akinek a legnagyobb szüksége volt rá? Az ügyben a nyilvános, ellenőrizhető vizsgálat a családnak és a betegeknek is jár, nem csupán a politikai felelősségre vonás miatt. Azt kérdezzük: nyilvánosak lesznek-e a vizsgálat részletei, és kiderül-e, hány beteg várt hasonlóan a sürgősségi osztályon?",
+      "src": [
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/hegedus-zsolt-kozolte-az-elozetes-szakmai-vizsgalatok-eredmenyet-ez-vezetett-a-haromgyerekes-edesanya-halalahoz"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-2e5ab7d9fc939e4f34",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T09:25:59+00:00",
+      "t": "Súlyos hiányosságokra utalnak a Bajcsy-Zsilinszky Kórházban elhunyt nő ügyében",
+      "s": "Egy 47 éves, háromgyermekes édesanya a Bajcsy-Zsilinszky Kórház sürgősségi osztályának várótermében hunyt el. Hegedűs Zsolt egészségügyi miniszter szerint az előzetes szakmai vizsgálatok súlyos hiányosságokra utalnak, a rendőrség pedig gondatlan veszélyeztetés gyanújával nyomozást indított.",
+      "p": [
+        "Az ügy előzménye szerint az asszony egy reggel bal lábában erős fájdalmat érzett, és egyre nehezebben lélegzett. Férje mentőt hívott, ám a kiérkezésre csaknem két órát kellett várniuk, a Magyar Nemzet beszámolója alapján. A betegirányító azt javasolta, hogy a nő emelje fel a lábát, és lehetőleg ne mozogjon. Később a mentő kórházba szállította.",
+        "A Bajcsy-Zsilinszky Kórház sürgősségi osztályán a nőt a váróteremben helyezték el. Jelen lévő szemtanúk szerint látszott rajta a rosszullét, nehezen vett levegőt, és ismételten segítséget kért. A visszajelzések szerint az ellátók azt felelték, hogy sorra fog kerülni. A háromgyermekes édesanya a váróteremben hunyt el.",
+        "A férje, Kuti János az RTL Híradónak nyilatkozva azt állította, hogy Hegedűs Zsolt egészségügyi miniszter is megnézte a kórházi kamerák felvételeit. Szerinte a videón látszik, hogy felesége leültetése után rövid idővel előredőlt és segítséget kiabált, miközben három-négy dolgozó ment el mellette megállás nélkül. Ezek a férj állításai, a felvétel tartalmát hivatalosan nem ismertették.",
+        "Hegedűs Zsolt megerősítette, hogy az előzetes szakmai vizsgálatok súlyos hiányosságokra utalnak. A felmerült problémák között a triázs, vagyis a beérkező betegek állapotának felmérése, valamint a várakozás közbeni ismételt ellenőrzés szabályainak megsértése szerepel. A miniszter szerint a vizsgálatnak a hiányosságok okait, a felelősséget és a beteg teljes ellátási útját is tisztáznia kell.",
+        "A család feljelentést tett, a rendőrség pedig foglalkozás körében elkövetett gondatlan veszélyeztetés gyanújával nyomozást rendelt el. A Magyar Orvosi Kamara azt kéri, hogy az eset minden részletét tárják fel, és mulasztás esetén legyenek következmények. Az egészségügyi miniszter szerint a mentés és a kórházi ellátás során azt is pontosan meg kell állapítani, hol és milyen mulasztások történtek.",
+        "A kórházról korábban is nehézségek híre járt. Az intézmény főigazgatója korábbi tájékoztatása szerint jelentős az ápolóhiány, egyes belgyógyászati osztályokon pedig a hatvan százalékot is eléri.",
+        "Takács Péter volt egészségügyi államtitkár a Hír TV-nek azt mondta, hogy a minimum a nyilvános tájékoztatás, a bocsánatkérés és a miniszter lemondása lenne. Szerinte a tünetek alapján már korábban fel kellett volna vetni a tüdőembólia gyanúját. Magyar Péter miniszterelnök felelősségét is felveti, mivel a kormányfő korábban napi jelentéseket ígért az egészségügy helyzetéről. Ezek politikai értékelések, nem a vizsgálat megállapításai.",
+        "A hatóságoknak kell megállapítaniuk, kiket terhel felelősség a háromgyermekes édesanya haláláért."
+      ],
+      "cav": "A részletek nagy része a férj és a szemtanúk beszámolóján alapul, a kamerafelvétel tartalmát a hatóságok nem ismertették. A halál pontos okáról és a felelősökről a vizsgálatok még nem döntöttek, a Magyar Nemzet-idézet és Takács Péter állításai másodkézből vagy politikai véleményként szerepelnek.",
+      "op": "Egy háromgyermekes anya halálát nem lehet egyetlen nyilatkozattal lezárni. Ha a vizsgálat eredménye és a kamerafelvétel nem válik nyilvánossá, a betegek bizalmát nem a dolgozók, hanem a hallgatás fogja felemészteni.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-magyar-beteg"
+        ],
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/kozelet/2026/12/bajcsy-zsilinszky-korhaz-hegedus-zsolt-vizsgalat"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/belfold/2026/12/25/hegedus-zsolt-bajcsy-zsilinszky-korhaz-halaleset-vizsgalat/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261225_bajcsy-zsilinszky-korhaz-elhunyt-beteg-vizsgalat-hegedus-zsolt"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/26/hegedus-zsolt-sulyos-szabalysertesekre-utalnak-a-bajcsy-zsilinszky-korhazban-tortent-tragedia-elso-vizsgalatai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-261743ab95c3289b2b",
+      "r": "Megyei",
+      "m": "Vas",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T09:19:23+00:00",
+      "t": "169 riasztás karácsony első napján: tüzek, közlekedési balesetek és téves jelzések",
+      "s": "Karácsony első napján országszerte 169 helyszínre riasztották a tűzoltókat. A közlés szerint 37 esetben tűzhöz, 85 alkalommal műszaki mentést igénylő balesethez vonultak ki, 47 jelzés pedig téves volt.",
+      "p": [
+        "Az Országos Katasztrófavédelmi Főigazgatóság szóvivője, Mukics Dániel az MTI-nek nyilatkozott, a vaol.hu pedig közleményben megjelent adatokra hivatkozott. Eszerint december 25-én a tűzoltóknak a 169 riasztás mellett 26 közlekedési balesethez is ki kellett vonulniuk.",
+        "Tatabányán hajnali kettőkor egy négyemeletes társasház harmadik emeleti lakásában papírdobozon felejtett gyertya miatt égtek bútorok négy négyzetméteren, egy ember megsérült. Nagybárkányon egy családi ház konyhájában fényfüzér okozott tüzet, a háromnégyzetméteres égésben hárman sérültek meg.",
+        "Több kisebb esetet is megneveztek. Pécsen a magára hagyott adventi koszorú gyújtott tüzet egy lakásban, a tűz azonban magától kialudt. Veszprémben egy erkélyen csillagszóróval játszó gyermek miatt egy műanyag palackos rekesz és egy villanyóra-szekrény égett, a hőtől pedig egy ajtó üvege betört. Lébényben a tűzhelyen felejtett olaj okozott tüzet.",
+        "Nagyobb tűzesetek is voltak. Vecsésen egy családi ház kazánháza és tetőszerkezete égett, a lángok nyolcvan négyzetméteren pusztítottak, az épület fűthetetlenné vált, lakója rokonokhoz költözött. Tatabányán egy lemezgarázsban benzines személyautó égett, Budapest XV. kerületében pedig egy társasházi udvaron lévő melléképület. Ott a tűzoltók két gázpalackot vittek ki, mielőtt felrobbanhattak volna.",
+        "A közlekedési balesetek közül többet is ismertettek. Csengelénél az M5-ös autópályán öt személyautó ütközött, egy ember megsérült. Tökölön három autó ütközött össze, a tíz utas között négy gyermek volt, egyikük megsérült. Boldog és Tura között egy autó fának hajtott, a tűzoltók egy utast emeltek ki a járműből. Szigetszentmártonban vízzel teli árokba csúszott egy személygépkocsi, ahonnan szintén egy utast szabadítottak ki.",
+        "Szén-monoxid-szennyezés miatt is riasztottak: Orfűn cserépkályha, Szegeden társasházi vízmelegítő, Dinnyésen műhelyben lévő kályha, Mátészalkán gáztűzhely okozta. Kecskeméten egy kisgyermek feje szorult be a padló és egy lépcsőfok közé; a tűzoltók károkozás nélkül kiszabadították, a gyermek nem sérült meg.",
+        "Külön kiemelték, hogy 31 esetben idős vagy beteg, egyedül élő emberekhez hívták ki a tűzoltókat, akik napok óta nem adtak magukról életjelet, vagy otthon elestek és nem tudtak felkelni. A szóvivő azt kérte, figyeljenek jobban az egyedül élő idős rokonokra és szomszédokra, és ha valaki nem reagál a hívásra, a 112-es segélyhívón kérjenek segítséget."
+      ],
+      "cav": "A források összesített számokat közölnek, de nem derül ki, hány esetben lett súlyos a sérülés, és a 47 téves jelzés okáról sincs részletes információ. A Tatabányai garázstűz és a többi tűzeset okait a közlés nem vizsgálja, a különböző források időpontjai is kissé eltérnek.",
+      "op": "A karácsonyi adatokból az látszik, hogy a megelőzés gyakran egy gyertya, egy kályha vagy egy elfelejtett olaj figyelmén múlik. A 31 egyedül élő idős ember esetében viszont az a kérdés, hogy szükség van-e ilyen hívásokra ahhoz, hogy a családok és a szomszédok rendszeresen rákérdezzenek egymásra.",
+      "src": [
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/helyi-kek-hirek/2026/12/tuzoltosag-riasztas-karacsony"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261226/169-helyszinre-riasztottak-a-tuzoltokat-karacsony-elso-napjan-885695"
         ]
       ],
       "img": "",
