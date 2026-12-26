@@ -16006,6 +16006,10 @@
         [
           "behir.hu",
           "https://behir.hu/igy-dragultak-az-uzemanyagokk-novemberben"
+        ],
+        [
+          "Economx",
+          "https://www.economx.hu/gazdasag/uzemanyagarak-eu-magyarorszag-eurostat-november/"
         ]
       ],
       "img": "",
@@ -16149,6 +16153,10 @@
         [
           "Világgazdaság",
           "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/kuba-partjainal-amerikai-hadihajo-jelent-meg"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/kulfold/2026/12/26/kuba-amerikai-hadihajo/"
         ]
       ],
       "img": "",
@@ -16457,6 +16465,453 @@
         [
           "zaol.hu",
           "https://www.zaol.hu/nemzetkozi-kek-hirek/2026/12/iker-nyomozas-rendorseg-emberoles-tragedia-pantin"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ece930da33a4185230",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T21:05:00+00:00",
+      "t": "Ukrán tiltakozás a Bécsi Filharmonikusok újévi koncertje körül az orosz karmester miatt",
+      "s": "A Bécsi Filharmonikusok 2027. január 1-jei újévi koncertjét az orosz Tugan Szokijev vezényli, ami Ukrajna bécsi nagykövetének bírálatát és egy ukrán rádió lemondását váltotta ki. A tiltakozás a koncert előtt néhány nappal vált nyilvánossá.",
+      "p": [
+        "A Bécsi Filharmonikusok január 1-jei újévi koncertjén az észak-oszétiai származású Tugan Szokijev dirigál, a zenekar a döntést az idei koncert után jelentette be. A 49 éves karmester nevét néhány nappal a fellépés előtt már bírálatok érték.",
+        "Vaszil Himinyec, Ukrajna bécsi nagykövete szombaton az X-en tette közzé kifogását. Azt írta, hogy „jogos kérdésnek” tartja, miért éppen a Vlagyimir Putyin által többször kitüntetett Szokijevet választották. Reményét fejezte ki, hogy a zenekar állást foglal az ügyben.",
+        "Sajtójelentések szerint a Radio Kultura ukrán közszolgálati rádiócsatorna tiltakozásul lemondta a koncert közvetítését. Ezzel véget ért egy 2014 óta tartó hagyomány. Az Economx szerint az ukrán közmédia már meghozta a döntést, és nem közvetíti a koncertet. Az ukrán közmédia és a rádió közötti különbségről a források nem írnak részletesen.",
+        "Szokijev 2022 márciusában mondott le a moszkvai Bolsoj Színház zenei igazgatói posztjáról, a háború miatt. Akkor az Instagramon azt írta, hogy azt várják tőle, hogy az egyik kulturális hagyományt részesítse előnyben a másikkal szemben. A béke melletti sokéves elkötelezettségére hivatkozott.",
+        "A karmester a Bécsi Filharmonikusok élén először 2009-ben vezényelt Szöulban. Tavaly ő vezényelte Ausztria legismertebb zenekarának schönbrunni nyáresti koncertjét is. A zenekar a bírálatokra eddig nem reagált nyilvánosan, a rendelkezésre álló anyagok szerint.",
+        "A vitában a kultúra és a politika határa is felvetődik. A zenekar részéről egyelőre nincs hivatalos álláspont, így az ügy a nagykövet kérdésére és a rádió lépésére épül. A Magyar Nemzet cikke a témában nem tartalmaz a rendelkezésre álló anyagokon túli információt."
+      ],
+      "cav": "A Radio Kultura lemondásáról szóló információ sajtójelentésekre támaszkodik, a források nem közlik a döntés hivatalos indoklását. Az Economx és a többi forrás szerint is eltérő a leírás az ukrán közmédia és a rádió szerepéről. A Bécsi Filharmonikusok reakciója hiányzik az anyagokból.",
+      "op": "A kultúra nem lehet politikai eszköz, de az sem mindegy, hogyan születnek a döntések. A Bécsi Filharmonikusoknak nyilvánosan meg kell magyarázniuk, miért esett a választás erre a karmesterre a háború idején. A hallgatásuk is állásfoglalás lenne, és a közönség joggal várja a választ.„}]",
+      "src": [
+        [
+          "Economx",
+          "https://www.economx.hu/kulfold/becsi-ujevi-koncert-botrany-orosz-ukran-haboru/"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/kultura/2026/12/becsi-filharmonikusok-ujevi-koncert"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/26/becsi-filharmonikus-zenekar-koncert-ujev-orosz-karmester/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/kultura/20261226_mifele-jelzest-kuld-ezzel-becs-2027-januar-1-jen-orosz-karmester-vezenyli-a-becsi-filharmonikusokat"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-ed4b778e3b30129737",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T21:00:00+00:00",
+      "t": "Floridai lakóparki tragédia: egy nő és három kisgyermek halálát a rendőrség vizsgálja",
+      "s": "Egy floridai lakóparki lakásban egy nő és három kisgyermek holttestére bukkantak a rendőrök, két másik gyermek pedig súlyosan megsérült. A gyanúsított férfi szintén megsérült, és maga hívta a segélyhívót.",
+      "p": [
+        "A CNN beszámolója szerint szombaton, reggel 6 óra után rendőrök érkeztek a floridai St. Petersburg városában lévő Mirasol Vista lakóparkba, miután az egyik lakásból segélyhívás érkezett.",
+        "A helyszínen egy nő és három kisgyermek holttestét találták meg. Két további gyermeket súlyos sérülésekkel szállítottak kórházba, a telefonáló férfi is megsérült. Mindhármuk állapotát válságosnak írták le.",
+        "A hatóságok tájékoztatása szerint az áldozatokat késsel sebesítették meg, az öt gyermek vélhetően 12 év alatti volt. A helyi WTSP televízió előtt Mike Kovacsev rendőrfőnök-helyettes úgy fogalmazott, hogy az eset az egyik legborzalmasabb, amellyel hosszú idő óta szembesültek.",
+        "A gyanúsított férfi maga kezdeményezte a segélyhívást, a rendőrség azonban egyelőre nem közölte, milyen kapcsolatban állt az áldozatokkal. A gyanúsítottra vonatkozóan a vád még nem hangzott el a bíróság előtt, a részleteket a nyomozás tisztázza majd.",
+        "Egy közösségi médiában terjedt összefoglaló szerint a férfi a segélyhívásban azt közölte, hogy megölte a családját. Ez azonban nem hivatalos közlés, a források nem hivatkoznak rá. A vizsgálat folyik, az érintettek személyazonosságát és a motívumot sem hozták nyilvánosságra."
+      ],
+      "cav": "A részletek nagy része a CNN közlésén alapul, a közösségi médiás összefoglaló pedig nem hivatalos forrás. A gyanúsított és az áldozatok kapcsolata, valamint a tett háttere egyelőre ismeretlen.",
+      "op": "Egy ilyen tragédiánál az a legfontosabb, hogy a hatóságok pontosan és türelmesen tisztázzák a történteket, és ne maradjon homályban, hogy a gyerekek védelmét miért nem tudták megakadályozni. Vajon volt-e korábban olyan jel, amelyre a környezet vagy a hatóságok figyelhettek volna?",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/nagyvilag/2026/12/gyermekek-halal-lakoparki-lakas-florida"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-16d5a61cccf1da4f22",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T20:40:47+00:00",
+      "t": "Fenyegetések érik az egészségügyi dolgozókat a budapesti Bajcsy-kórházban történt haláleset után",
+      "s": "A budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán elhunyt nő halálát követően az egészségügyi dolgozók ellen gyűlölködő üzenetek árasztják el a közösségi médiát. A hatóságok a vizsgálatot még folytatják.",
+      "p": [
+        "Az eset után a nyilvános térben különösen agresszív hangok kezdtek el felerősödni. Egy RTL Híradó szombat esti összefoglaló szerint az online terjedő fenyegetések miatt a Nemzeti Védelmi Szolgálat is lépéseket tesz.",
+        "Álmos Péter, a Magyar Orvosi Kamara elnöke azt jelezte, hogy karácsony estéjére az orvosokat és ápolókat célzó, sértő kommentek ezrei jelentek meg. Egyes hozzászólók az érintett osztály egyik dolgozójának adatait is közzétették, mások pedig erőszakos megtorlást sürgettek. Az elnök szerint tizenhárom, életellenes cselekményre ösztönző bejegyzés miatt feljelentés történt.",
+        "A kamara már december 24-én azt hangsúlyozta, hogy az egyéni felelősség mellett az ellátórendszer gondjait, a munkaerőhiányt és a túlterheltséget is meg kell vizsgálni. Hegedűs Zsolt egészségügyi miniszter ugyanazon a napon arról számolt be, hogy a feltárt problémák között egyéni szakmai hibák és rendszerszintű hiányosságok egyaránt szerepelnek. Elmondása szerint a mentő csaknem két órát várakozott, a szükséges vizsgálatok elmaradtak, a betegek osztályozásánál pedig nem mindenhol tartották be az előírásokat.",
+        "A Világgazdaság értelmezése szerint a tragédia a közbeszéd állapotára is rávilágít, a politikai vádaskodás és a nyilvános megbélyegzés pedig feszültségek erősödéséhez vezethet. Ez a lap elemzése, a kórházi dolgozók elleni fenyegetések és a politikai retorika közötti közvetlen kapcsolat nem igazolt.",
+        "Korábban is előfordult, hogy egy tragédia után egy egész szakma kerül támadások célpontjába: a vasúti balesetben elhunyt Viviána halálát követően a MÁV munkatársait érték fenyegetések, a társaság pedig közleményben vette védelmébe dolgozóit.",
+        "A családnak joga van tudni, mi vezetett a háromgyermekes édesanya halálához. A felelősség megállapítása azonban a hatóságok és a szakértők dolga, nem az internetes ítélkezésé."
+      ],
+      "cav": "A fenyegetésekről szóló információk részben másodkézből származnak: az RTL Híradó beszámolóját és a kamarai elnök közléseit közvetítjük, a tizenhárom feljelentés számát független forrásból nem tudtuk ellenőrizni. A haláleset körülményei még vizsgálat alatt állnak, így az egyéni és rendszerszintű okokra vonatkozó megállapítások előzetesek.",
+      "op": "A tragédia miatt az indulatok érthetők, de a kollektív bűnösség hirdetése és a személyes adatok közzététele nem szolgálja a számonkérést. Az elszámoltatásnak a vizsgálat eredményein kell alapulnia, nem a közösségi média haragján. Ki felel azért, hogy a dolgozók és a páciensek ma is ilyen légkörben végzik a munkájukat?",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/bajcsy-korhaz-fenyegetes"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-85097831bbfdf9931b",
+      "r": "Megyei",
+      "m": "Békés",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T20:00:00+00:00",
+      "t": "Karácsonyi vonat járta Békés megyét, a Fény Bz után a Fény Szili is érkezik szilveszterkor",
+      "s": "A Fény Bz karácsonyi vonat több Békés megyei településen állt meg az ünnepek alatt, és a sikerre hivatkozva a MÁV ledekkel díszített V43-as mozdonyát, a Fény Szilit is Békés megyébe küldi szilveszterkor.",
+      "p": [
+        "A beol.hu beszámolója szerint a Fény Bz a december 23-i Vésztői és szeghalmi megállás után december 24., 25. és 26. napján is több megyei településen állt meg. Az ünnepi járat Békéscsabára szenteste érkezett, a tudósítás szerint a rossz időjárás ellenére is nagy számban gyűltek össze az állomáson, köztük sok család gyermekkel.",
+        "A forrás a Viharsarok Vasútja Facebook-oldalának beszámolójára hivatkozik, amelyet Tóth Gergő írt. Az összeállítás szerint a Fény Bz december 26-án, szombaton 14.55-kor indul Orosházáról Kiskunfélegyházára, így ezzel a megyéből is távozik.",
+        "A MÁV-csoport a hírek szerint 3500 ledes, 600 méter hosszú fényfüzérrel díszítette a 431 095 pályaszámú V43-as mozdonyt, a Fény Szilit, amely az ország szinte minden fővonalán látható. A mozdony december 31-én érkezik Békés megyébe.",
+        "A menetrend szerint a Fény Szili 18.10-kor indul Budapest-Keletiből, majd 20.10-kor Gyomára, 20.24-kor Mezőberénybe, 20.30-kor Muronyba, 20.39-kor Békéscsabára, 20.55-kor Kétegyházára, 21.06-kor pedig Lőkösházára ér.",
+        "A cikk a látogatottságról csak általános megfogalmazásokat használ, pontos utas- vagy résztvevőszámot nem közöl, a sikert a forrás értékelése alapján említi."
+      ],
+      "cav": "A látogatottságról szóló állítások a Viharsarok Vasútja Facebook-oldalának beszámolóján alapulnak, így másodkézből származnak, és pontos létszámadat nincs bennük. A menetrendi időpontok a közlés szerint érvényesek, de a késések és a változások lehetőségét a források nem zárják ki.",
+      "op": "Ha a közlekedési cég ledekkel díszített mozdonyokkal hirdeti magát, azt a közpénzből fenntartott vasút megítélésében is számba kell venni. A sikerről pontos utas- és költségadatok nélkül nehéz érdemben vitatkozni, ezért a MÁV-tól várnánk, hogy megmutassa, mennyibe került a látványos program és mit hozott a vasútnak.„]",
+      "src": [
+        [
+          "beol.hu",
+          "https://www.beol.hu/helyi-kozelet/2026/12/feny-bz-feny-szili-bekes-megye-bekescsaba"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-53a4166695da062a61",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:45:07+00:00",
+      "t": "Szoboszlai szögletéből született gól, mégis csak 1-1 lett a Hull City–Liverpool meccsen",
+      "s": "A Liverpool a Hull City vendégeként, a Premier League 17. fordulójában egygólos félidei vezetést is őrzött, de a második félidőben egyenlítettek, így a mérkőzés 1-1-es döntetlennel zárult. Szoboszlai Dominik szögletéből született a vendégek góljának előzménye.",
+      "p": [
+        "A Liverpool szombati vendégszereplésén a Hull City otthonában csak egy pontot szerzett az angol labdarúgó-bajnokság 17. fordulójában. A HVG összefoglalója szerint Kerkez Milos és Szoboszlai Dominik a kezdőcsapatban kapott helyet, és a magyar középpályás gólpasszt adott.",
+        "A Blikk beszámolója szerint a vendégek már a kezdettől a hazai térfélen játszottak, de az első komoly helyzet a Hull részéről érkezett. Mohamed Belloumi kapura tartó lövése és Lucas Gourna-Douath kapufára ment fejese is veszélyeztette Alisson kapuját, miközben a Liverpool a félidő előtt szerezte meg a vezetést. Alexis Mac Allister csúsztatásával talált az ellenfél hálójába, miután Szoboszlai szögletére érkezett.",
+        "A második játékrészben a Liverpool lassabb tempóban játszott, és a hazaiak egy óra játék után, a Blikk szerint vitatott körülmények között egyenlítettek. John Egan a felső léc alá lőtt, a gól után a vendégek heves reklamációval fordultak a játékvezetőhöz, mert Darren England korábban Joe Gomezt küldte le a pályáról egy sérülés miatt megállított játék során.",
+        "A Liverpool a végére sem tudta visszaszerezni a vezetést. Florian Wirtz a Hull-tizenhatoson belül a Blikk szerint tizenegyest próbált kiharcolni, de a játékvezető nem fújt sípjába. Szoboszlai szabadrúgása a sorfal alatt ment el, Mac Allister és Wirtz pedig magasan a kapu fölé lőtt.",
+        "Szoboszlai játékáról Andoni Iraola vezetőedző úgy nyilatkozott, hogy nagyra értékeli a magyar válogatott játékos önzetlen sokoldalúságát, és elmondása szerint a Hull elleni találkozón akár csapatkapitány is lehetett volna. Iraola szerint Szoboszlai sosem panaszkodik.",
+        "A Blikk szerint Kerkez Milos műesésért ötödik sárga lapját kapta a bajnokságban, így az év utolsó mérkőzésén nem léphet pályára. A tabellán a Liverpool 30 ponttal a negyedik helyen áll, hét ponttal lemaradva az éllovas Arsenaltól. A csapat legközelebb szerdán, 21.15-kor az Aston Villa vendégeként lép pályára."
+      ],
+      "cav": "A HVG-összefoglalóhoz nem tartozik teljes szövegű forrás, ezért a részletek a Blikk beszámolójából származnak. A gól vitatott körülményeit és a tizenegyes-kérés megítélését a források nem bontják ki, és a játékvezetői döntések okait sem ismerjük.",
+      "op": "Elveszett pontok nehezítik a Liverpool bajnoki esélyeit, miközben az éllovas Arsenal hét ponttal előttük jár. Szoboszlai teljesítménye dicséretet érdemel, de egy szöglet és egy félidei vezetés nem pótolja a befejezést: a következő meccseken kell bizonyítani, hogy a bajnoki versenyben még van tétje a csapatnak.",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/sport/20261226_szoboszlai-szoglete-golt-hozott-a-liverpoolnak"
+        ],
+        [
+          "Blikk",
+          "https://www.blikk.hu/sport/kulfoldi-foci/hull-liverpool-eredmeny-szoboszlai/4zj7evv"
+        ],
+        [
+          "24.hu",
+          "https://24.hu/sport/foci/2026/12/26/hull-city-liverpool-szoboszlai-dominik-kerkez-milos/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-dea875f86a8cde78e2",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:40:04+00:00",
+      "t": "Hull City–Liverpool 1–1: Szoboszlai gólpasszt adott, Kerkez eltiltás vár rá",
+      "s": "A Premier League karácsonyi játéknapján a Hull City és a Liverpool 1–1-es döntetlent játszott. Szoboszlai Dominik gólpasszt adott, Kerkez Milos pedig a december 30-i bajnokiról lehet, hogy kimarad.",
+      "p": [
+        "A Hull City és a Liverpool 1–1-es döntetlennel zárta a találkozót. Andoni Iraola mindkét magyar válogatott játékosát kezdőként számította, Szoboszlai Dominik és Kerkez Milos is végigjátszott jelentős részt a mérkőzésből.",
+        "A vendégek az első félidő hosszabbításának első percében szerezték meg a vezetést. A gólt Alexis Mac Allister fejelte be, miután Szoboszlai a rövid sarokra ívelte a szögletet. A 60. percben John Egan egyenlített a Hull City részéről.",
+        "A 71. percben Iraola cserélt: Jeremie Frimpong helyére Florian Wirtz érkezett, Szoboszlai pedig a középpályáról jobbhátvédként folytatta. A 82. percben Kerkez műesésért sárga lapot kapott, és egy perccel később Kosztasz Cimikasz váltotta.",
+        "A cikk szerint Kerkez eltiltás miatt nem léphet pályára december 30-án, amikor a Liverpool az Aston Villa vendégeként játssza idei utolsó bajnokiját. A tabellán a Liverpool 17 meccsen 30 ponttal a negyedik, a Hull City 25 ponttal a nyolcadik helyen áll, az élen az Arsenal található 37 ponttal.",
+        "A forrás a találkozó eseményeit és a tabellát közli, a sárga lap következményeit és az eltiltás végrehajtását azonban csak a cikk állítása alapján ismerjük. Az sem derül ki, hogy a klub fellebbezhet-e ellene."
+      ],
+      "cav": "Az összefoglaló egyetlen forrásra támaszkodik, a számok és az eltiltás másodkézből származnak, ezeket más lapokkal nem ellenőriztük. A cikk ugyanazt a mondatot többször is megismétli, így a közlés pontossága sem teljesen egyértelmű.",
+      "op": "Egy sárga lap miatt most egy kulcsjátékos marad ki a következő meccsről, ezért a kérdés az, hogy a műesés elleni szigor mindenkire egyformán vonatkozik-e. A sportban is elvárható, hogy a szabályok átláthatóan és következetesen működjenek.",
+      "src": [
+        [
+          "NB1.hu",
+          "https://nb1.hu/hir/hull-city-liverpool-1-1-szoboszlai-kerkez-premier-league/"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/sport/sport-futball/2026/12/hull-city-liverpool-premier-league-boxing-day"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-2c7aa1244358139f33",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:25:00+00:00",
+      "t": "Egan egyenlítő gólja megmentette a Hullt a Liverpool ellen, 1–1",
+      "s": "A Hull City és a Liverpool döntetlent játszott a Premier League 17. fordulójában. A vendégek Alexis Mac Allister fejesgólja révén vezettek a szünetig, a hazaiak John Egan góljával egyenlítettek.",
+      "p": [
+        "A Premier League 17. fordulójában a Hull City a saját MKM Stadionjában fogadta a Liverpoolt, a mérkőzés 1–1 lett. A vendégek a 45+1. percben szereztek vezetést Alexis Mac Allister révén, aki Szoboszlai Dominik szögletéből fejelt a kapuba. A hazai csapat John Egan 60. perces gólja után egyenlített, így a Hull ezzel is megőrizte hazai veretlenségét a szezonban.",
+        "A Liverpool keretét eltiltás, sérülés és influenza is megtépázta a karácsonyi időszakban. Andoni Iraola csapatában négy helyen kellett változtatnia a Tottenham elleni győztes meccshez képest. Ronald Araújo eltiltása miatt Joe Gomez lépett pályára, Jeremie Frimpong pedig jobbhátvédként kezdett. Szoboszlai ezúttal a tízes poszton játszott, Florian Wirtz betegsége ellenére a padon kapott helyet.",
+        "Az első játékrészben a vendégek voltak a veszélyesebbek. Alexander Isak a hetedik percben egy középre adott labda után a kapu torkából sem talált be, Konsztantinosz Colakisz pedig nagyot védett. A svéd csatár egymaga 1,26-os várható gólszámot ért el 45 perc alatt, és 14 alkalommal érintette a labdát az ellenfél tizenhatosán belül, mégsem szerzett gólt. A hazaiak Lucas Gourna-Douath révén a kapufáig jutottak, a félidő nagy része azonban a Liverpool fölénye jegyében telt.",
+        "A második félidőben Joe Gomez ápolás miatt nem tudott visszatérni a pályára, a vendégek védelme ekkor rendezetlenebbnek tűnt. Egy bedobás után Sorba Thomas középre adott labdáját John Egan jobb lábbal a hálóba belsőzte. Iraola húsz perccel a vége előtt beküldte Wirtzet, a Liverpool további cseréket is végrehajtott, Federico Chiesa is pályára lépett. Az áttörést azonban a vendégek nem tudták kivívni.",
+        "Kerkez Milos a mérkőzésen begyűjtötte sárga lapját, és a találkozó végén le kellett hagynia a pályát. A Nemzeti Sport összefoglalója szerint ez már az ötödik sárga lapja volt a bajnokságban, ezért az idényben már biztosan nem léphet pályára. Ezt az információt a közölt mérkőzésbeszámoló nem részletezi, így a szabályos eltiltás részleteit érdemes független forrásból ellenőrizni."
+      ],
+      "cav": "A Kerkez Milos eltiltására vonatkozó állítás csak a Nemzeti Sport összefoglalójában szerepel, a mérkőzésbeszámoló csak a sárga lapot és a cserét említi. A játékvezető neve a forrásban csak részlegesen szerepel, ezért nem közöltük.",
+      "op": "Egy ötödik sárga lap nem csupán statisztika, hanem a csapat tervezhetőségét is érinti. A Liverpoolnak számot kell adnia arról, miért alakult ilyen sorsa a keretének a karácsonyi szériában, és a klubnak érdemes lenne világosan elmondania, hogyan pótolja a hiányzókat.",
+      "src": [
+        [
+          "Nemzeti Sport",
+          "https://nemzetisport.hu/angol-labdarugas/2026/12/szoboszlai-golpassza-is-keves-volt-a-poolnak-a-hull-megorizte-hazai-veretlenseget"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-2edc9f8b2e2fc49138",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:20:26+00:00",
+      "t": "Gyűlöletkeltés a Bajcsy-kórházi haláleset után: feljelentések és hatósági lépések",
+      "s": "A budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán elhunyt 47 éves nő halála után az online térben egészségügyi dolgozók elleni uszítás terjedt. A Magyar Orvosi Kamara szerint 13 konkrét bejegyzés miatt rendőrségi feljelentés történt.",
+      "p": [
+        "Az RTL Híradó szombat esti adása szerint a Nemzeti Védelmi Szolgálat (NVSZ) is lépéseket tesz a tragédia után felerősödött gyűlöletkeltő tartalmak miatt. A tudósítás szerint a történtek már személyi következménnyel is jártak, azonban arról, hogy ez pontosan mit jelent, a rendelkezésre álló anyag nem ad részletet.",
+        "A rendőrség a haláleset körülményeit és a lehetséges büntetőjogi felelősséget vizsgálja. Párhuzamosan a közösségi médiában többen már ítéletet mondtak, és a kritika nem a szakmai kérdésekre, hanem konkrét, név szerint is említett emberekre irányult.",
+        "A Magyar Orvosi Kamara elnöke, Álmos Péter pénteken arról beszélt, hogy a szenteste előtti napokban orvosellenes és az ápolókat is sértő üzenetek ezrei jelentek meg. Szerinte már a kollektív bűnösség gondolata is megjelent, egy osztályos dolgozó adatait pedig közzétették, miközben egyesek nyíltan a bosszúra és a kivégzésre buzdítottak.",
+        "Álmos Péter az esetről a Nemzeti Védelmi Szolgálatot is értesítette, később pedig azt közölte, hogy 13, életellenes cselekményre ösztönző hozzászólás miatt tettek feljelentést. A Világgazdaság cikke nem részletezi ezek tartalmát, így az sem derül ki, hány bejegyzés minősülhet valódi fenyegetésnek.",
+        "A szakmai háttérhez tartozik, hogy a Világgazdaság korábbi beszámolója szerint Hegedűs Zsolt egészségügyi miniszter december 24-én azt ismerte el, hogy a vizsgálat egyéni mulasztásokat és rendszerszintű hibákat egyaránt feltárt. Eszerint a mentő mintegy két óra alatt ért a helyszínre, indokolt diagnosztikai lépések maradtak el, és a betegek osztályozása sem az előírások szerint történt. A kamara szerint az egyéni felelősség mellett a krónikus létszámhiányt, a túlterheltséget és a működési zavarokat is vizsgálni kell.",
+        "A cikk szerint az áprilisi országgyűlési választás óta az egyik központi kérdés, hogy kiknek kell távozniuk, kit kell elszámoltatni és kinek milyen következményekkel kell szembenéznie korábbi tevékenysége miatt. A szerzői állítás szerint Magyar Péter a választási estén felszólította az előző rendszer közjogi méltóságait a távozásra, később pedig a miniszterelnök és a Tisza politikusai bizonyíték nélkül bélyegeztek meg személyeket. Ez utóbbi azonban a forrásokban nincs külön igazolva.",
+        "A szöveg Magyar Péter karácsonyi interjújára is hivatkozik, amelyben a miniszterelnök a közbeszéd állapotáért elsősorban a mindenkori hatalmat tette felelőssé. A cikk szerint a politika felelőssége óriási abban, hogy milyen indulatokat bátorít, és hol húzódik a határ a jogos felháborodás és a bosszúvágy között.",
+        "A családnak joga van tudni, mi vezetett az édesanya halálához, a közvéleménynek pedig azt, hogy a kormány mit tesz a hasonló esetek megelőzéséért. Ehhez hivatalos eljárás és szakértői vizsgálat szükséges, nem népítélet."
+      ],
+      "cav": "Az NVSZ-intézkedésekről és a személyi következményről a források másodkézből, az RTL Híradó beszámolója alapján írnak, részletek nélkül. A 13 feljelentett bejegyzés tartalma nem ismert. A cikk a MÁV korábbi közleményét is említi, de annak a kórházi tragédiához fűződő összefüggése a szövegből nem egyértelmű. A politikusok bizonyíték nélküli megbélyegzéséről szóló állítás a lap értékelése, nem igazolt tény.",
+      "op": "A gyász nem ad jogot népítéletre, és a politika sem mentesülhet a saját szavai következményei alól. Aki elszámoltatást ígér, annak a saját hangnemét is számon kell kérni. Kérdés, hogy a kormány a megszégyenítés helyett előbb a kórházi mulasztásokra ad-e nyilvános, ellenőrizhető választ.",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bajcsy-korhaz-lincseles-a-nemzeti-vedelmi-szolgalat"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-4b71a016405de1890e",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:17:07+00:00",
+      "t": "A minisztérium szerint nem keletkeztek végleges döntési iratok a közel hárommilliárdos kulturális támogatásról",
+      "s": "A Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium nem adta ki a Népszabadságnak a Nagy Ervin által bejelentett, közel hárommilliárd forintos támogatások előkészítésével kapcsolatos iratokat. A tárca szerint a korábbi elosztási eljárást leállították, és közpénz nem folyt ki.",
+      "p": [
+        "A lap közérdekű adatigénylésére válaszolva a tárca előadta, hogy a kulturális válságkezelési támogatás elosztását célzó eljárást abbahagyták, végleges támogatói határozat nem született, okiratot sem állítottak ki. Indoklásuk szerint az év vége miatt a pályázat lebonyolítására már nincs lehetőség, így az ügy a döntés-előkészítő fázisig sem jutott el.",
+        "Ebből a minisztérium azt a következtetést vonta le, hogy a végleges döntésekről, a kedvezményezett szervezetekről és a kifizetett összegekről nincsenek adatok, ezeket tehát nem kezeli. Azt viszont a válasz nem rendezte, hogy az előkészítéshez és a felülvizsgálathoz kért iratok egyáltalán léteznek-e.",
+        "Bóka János, a Fidesz frakcióvezetője december 1-jén szintén közadatigénylést küldött a tárcának a támogatás odaítélésének részleteiről. Néhány nappal később feljelentést tett a Központi Nyomozó Főügyészségen, amely azt vizsgálja, hogy Nagy Ervin és minisztériuma betartotta-e a pályáztatási és az eljárási döntéshozatali szabályokat. Bóka szerint ha nem, az akár hivatali visszaélés bűntettét is megalapozhatja.",
+        "A kulturális államtitkárság nyilvános pályázat nélkül döntött a közel hárommilliárd forintnyi közpénz sorsáról, amit ellenzéki politikusok, szakmai szervezetek és Molnár Áron is kifogásoltak. Nagy Ervin beismerte a hibát, bocsánatot kért, és lemondást ajánlott fel. Magyar Péter ezt nem fogadta el, a minisztérium pedig megerősítette, hogy az államtitkár tovább dolgozik.",
+        "Tarr Zoltán a támogatási eljárás leállítását jelentette be, és 2027-re új, nyilvános pályázati rendszert ígért. A tárca közlése szerint a felülvizsgálat nem talált jogsértést, a juttatásokat pedig nem fizették ki."
+      ],
+      "cav": "A minisztérium válaszából nem derül ki, léteznek-e az előkészítéshez és a felülvizsgálathoz kapcsolódó dokumentumok, és az sem, hogy a felülvizsgálat milyen alapon jutott a jogsértés hiányára. A feljelentés kimeneteléről a források nem szólnak, Bóka János állításai pedig csak az ő közlései.",
+      "op": "A közpénz nyilvánossága nem a minisztérium jóindulatán múlik. Ha közel hárommilliárd forint elosztásáról nem marad feltárható irat, az önmagában is kérdéses, és a feljelentésnek kell kiderítenie, ki felel a pályázat mellőzéséért.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/nagy-ervin-tamogatas-kozadat-igenyles-botrany-miniszterium"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-495ea64b8779f5f6eb",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T19:11:26+00:00",
+      "t": "Gyűlölködő kommentek és több vizsgálat a budapesti Bajcsy-Zsilinszky Kórházban elhunyt nő ügyében",
+      "s": "A budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán meghalt 47 éves nő ügyében a rendőrség mellett a Nemzeti Védelmi Szolgálat is vizsgálódik a közösségi médiában megjelent fenyegető kommentek miatt. Az RTL Híradó szerint az ügynek már személyi következménye is lett.",
+      "p": [
+        "Az RTL Híradó szombati riportja szerint a 47 éves édesanya halála után a közösségi médiában gyűlölködő és fenyegető hozzászólások jelentek meg, ezek miatt a Nemzeti Védelmi Szolgálat is vizsgálatot indított. A riport szerint az ügynek már személyi következménye is van, a konkrét részletekről a források nem írnak.",
+        "A nő szemtanúk szerint két órát várt láthatóan erős fájdalmakkal és súlyos légzési nehézségekkel a sürgősségi osztályon, mielőtt meghalt. Hegedűs Zsolt egészségügyi miniszter szerint a mentési és a kórházi ellátás szintjén is történtek hibák és mulasztások, és mindenre kiterjedő vizsgálatot indítottak. A miniszter az elhunyt férjével telefonon is beszélt, részvétét fejezte ki, és meghallgatta a fájdalmát és a kérdéseit.",
+        "A Magyar Orvosi Kamara közleményében az egészségügyi dolgozók elleni általánosító gyűlöletet bírálta, több bejegyzésre hivatkozva, amelyek „börtönt követelnek az összes bajcsys dolgozónak” kitételt is tartalmaztak. A kamara ugyanakkor a rendszer állapotára is felhívta a figyelmet: krónikus a létszámhiány, a műszakok túlterheltek, és szerintük a kimerültség rendszerszintű probléma. A MOK átlátható és teljes körű vizsgálatot sürget.",
+        "A rendőrség is vizsgálja, mi történt a nővel a kórházban. A forrásokból tehát több, egymástól elkülönülő szál látszik: a hatósági eljárás, a miniszteri vizsgálat és a fenyegető kommentek ügye."
+      ],
+      "cav": "A személyi következmény részleteit a források nem nevezik meg, azt is csak az RTL információi alapján tudjuk. A két órás várakozás szemtanúk elbeszélése, hivatalos megerősítés nélkül. A miniszter által említett hibák és mulasztások még vizsgálat tárgyai, a végleges megállapításokat nem ismerjük.",
+      "op": "Egy anya halála nem politikai csatatér, mégis a számonkérésnek nyilvánosnak kell lennie. A miniszter elismerte a hibákat, de ez kevés, ha a vizsgálat eredményei titokban maradnak. Ha a felelősség tisztázatlan, a bizalom a kórházakban és a hatóságokban is tovább romlik.",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/12/26/a-nemzeti-vedelmi-szolgalat-is-vizsgalodik-a-bajcsy-ban-tortent-tragediaval-osszefuggo-gyulolkodo-kommentek-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-b1ed68c00c72f8e8db",
+      "r": "Sport",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T18:57:04+00:00",
+      "t": "Elhunyt Bitok Stephen, a DVTK korábbi légiósa",
+      "s": "Tragikus hirtelenséggel elhunyt Bitok Stephen, a 2023/2024-es idényben a DVTK játékosa volt. A 26 éves nigériai balhátvéd szülővárosában, Josban töltötte a téli szabadságát.",
+      "p": [
+        "A közlés szerint Bitok Stephen karácsony második napján, reggeli edzés közben vesztette életét. Az NB1.hu a sajtóhírekre hivatkozva írta meg az esetet, a helyi sajtó beszámolói alapján pedig a játékos a szabadságát töltötte szülővárosában.",
+        "A nigériai U23-as válogatott korábbi tagja 2023 nyarán érkezett Diósgyőrbe. Az NB I-ben 31 mérkőzésen szerepelt, egy gólt szerzett és hat gólpasszt adott, a Magyar Kupában pedig háromszor lépett pályára. A klubtól 2024 nyarán közös megegyezéssel távozott.",
+        "Magyarországi évei előtt Fehéroroszországban, Lengyelországban, Grúziában és Oroszországban játszott. Diósgyőrből a török Gaziantep csapatához igazolt, később a kazah Irtis Pavlodar játékosa lett. Legutóbb a fehérorosz Iszlocs együttesét erősítette.",
+        "A DVTK a közösségi felületein búcsúzott tőle, a klub szövege szerint a játékos mosolyát őrzik meg emlékeikben. A közlés szerint az elhunyt körülményeiről csak a hivatalos forrásoktól érdemes tájékozódni."
+      ],
+      "cav": "A halál körülményeiről szóló információ sajtóhíreken és helyi beszámolókon alapul, így másodkézből származik. A forrásokból nem derül ki az elhunyt halálának pontos oka.",
+      "op": "Egy fiatal ember halála elsősorban a családját és barátait érinti, ezért nem szabad pletykákkal vagy szenzációhajhász címekkel kezelni. Az lenne a tisztességes, ha a klubok és a hatóságok megerősített, pontos tájékoztatást adnának az esetről.",
+      "src": [
+        [
+          "NB1.hu",
+          "https://nb1.hu/hir/dvtk-elhunyt-bitok-stephen/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-07a8b04041694adb6c",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T18:57:00+00:00",
+      "t": "Egy 47 éves nő halála a Bajcsy-Zsilinszky Kórház sürgősségi osztályán: személyi következmény, két hatóság vizsgál",
+      "s": "Két hatóság vizsgálja a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán történt halálesetet, amelyben egy 47 éves, háromgyerekes anya vesztette életét. Az RTL Híradó értesülése szerint személyi következménye is lett az ügynek.",
+      "p": [
+        "Az RTL Híradó értesülése szerint két hatóság is vizsgálódik, és személyi következménye is lett a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán történt halálesetnek. A csatorna nem részletezte, hogy az érintett milyen intézkedést szenvedett el, így ez a mondat egyelőre csak a forrás állítása.",
+        "Az elhunyt nőt nyak- és lábfájdalmakkal, valamint lázzal szállították be az intézménybe. A mentőkre nagyjából két órát kellett várnia, majd a sürgősségi osztály várójában hosszú ideig nem kapott ellátást, miközben szemtanúk szerint többen is segítséget kértek az ott dolgozóktól. Összeesett, az újraélesztési kísérlet sem járt sikerrel. Az idő pontjáról a források eltérnek: az egyik szerint kedden, a másik szerint szerdán történt a haláleset.",
+        "Hegedűs Zsolt egészségügyi miniszter vizsgálatot rendelt el. A férj feljelentést tett, a kórház és az Országos Mentőszolgálat pedig maga is vizsgálja az esetet. A minisztert a videófelvételek láttán megdöbbentette, hogy a súlyos beteg mellett három-négy nővér sem foglalkozott az asszonnyal, a férj szavai szerint. Péntek este a miniszter arra is reagált, hogy a sürgősségi osztály folyosóján olyan dolgozók is közlekednek, akiknek nincs feladatuk a várakozó betegek közvetlen ellátása. Szerinte az, hogy a személyzet elhaladt a nő mellett, önmagában nem alapozza meg a felelősségre vonást, de ha a beteg láthatóan rosszul van, minden dolgozótól elvárható a reagálás.",
+        "Az eset után több fenyegető hozzászólás jelent meg a közösségi médiában, ezért a Nemzeti Védelmi Szolgálat is vizsgálódik. Álmos Péter, a Magyar Orvosi Kamara elnöke szerint egyes bejegyzések egy dolgozó adatait terjesztették, és orvosok nyilvános megölésére buzdítottak. A kamara a szervezethez fordult, a Nemzeti Védelmi Szolgálat pedig közölte, hogy a jelzés alapján megteszi a szükséges intézkedéseket. A Portfolio szerint a kamara ráadásul 13 hozzászólás miatt tett feljelentést a rendőrségen. Ezeknek a számoknak és állításoknak a pontos tartalmát a rendőrség vagy a hatóságok nyilatkozatai nélkül nem lehet ellenőrizni.",
+        "A Független Egészségügyi Szakszervezet alapos kivizsgálást sürgetett, és azt kérte, hogy a felelősség megállapítása után legyenek következményei az ügynek. Takács Péter fideszes politikus, korábbi egészségügyi államtitkár a minisztert lemondásra szólította fel. Az ügy tehát egyszerre szól a kórházi ellátás állapotáról, a dolgozók biztonságáról és a politikai felelősségről, a források pedig nem állnak egyöntetűen egy versenyben."
+      ],
+      "cav": "A forrásokban eltér a haláleset napja: az egyik kedden, a másik szerdán történt. A személyi következmény részletei nincsenek közölve, az RTL értesülése egyelőre nem ellenőrizhető. A feljelentések számát és a fenyegető hozzászólások tartalmát is a Magyar Orvosi Kamara közlése alapján ismerjük.",
+      "op": "Egy ember halála kórházi várótermükben kérdéseket vet fel, amelyekre a nyilvánosságnak joga van választ kapni. A hivatalos vizsgálatoknak át kell látniuk, ki mit tett, és miért nem kapott ellátást a beteg, különben a felelősség könnyen a dolgozókra hárul, a rendszer hibái pedig rejtve maradnak. Az orvosok elleni fenyegetések elítélendők, de a kivizsgálás tisztaságát egyik sem pótolhatja: meg kell tudni, hol és kinél romlott el a segítségnyújtás.„]",
+      "src": [
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/rtl-szemelyi-kovetkezmenye-lett-a-bajcsy-zsilinszky-korhazban-tortent-halalesetnek-194934"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261226/tragikus-halaleset-a-bajcsy-surgossegi-osztalyan-lett-szemelyi-kovetkezmenye-885753"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-3c9446faa480342bca",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 26.",
+      "published_at": "2026-12-26T18:56:48+00:00",
+      "t": "Lengyel vadászgépek fogtak el egy orosz felderítő repülőgépet a Balti-tenger felett",
+      "s": "Karácsony második napján ismét riasztották a lengyel légierőt, amely egy orosz Il–20-as felderítő gépet fogott el a Balti-tenger nemzetközi vizei felett. A lengyel nemzetvédelmi miniszter szerint a gép kikapcsolt azonosítóval, repülési terv nélkül közlekedett.",
+      "p": [
+        "A lengyel miniszter szombaton az X-en tett bejelentésében számolt be az esetről, a lengyel Onet hírportál közlése szerint. Władysław Kosiniak-Kamysz a történetet úgy mutatta be, hogy a malborki légibázis két vadászgépe a Łeba várostól mintegy 140 kilométerre északra, nemzetközi vizek felett tartózkodó orosz gépet kísért ki a térségből.",
+        "Kosiniak-Kamysz szerint a felderítő repülőgép nem használta az azonosítóberendezését, és előzetesen repülési tervet sem adott le. A tárcavezető ugyanakkor kizárta, hogy a lengyel légtér sérült volna. Megszólalásában Moszkvát vádolta azzal, hogy újabb provokációval próbálja megterhelni a lengyel légvédelmet.",
+        "A lengyel sajtó felidézte, hogy egy héttel korábban, december 23-án, szerdán volt hasonló eset, a decemberi első hetekben pedig többször is fel kellett lépnie a lengyel légierőnek.",
+        "A beszámoló szerint az orosz felderítő gépek, az elmúlt hónapokban pedig már vadászgépek is rendszeresen repülnek a Balti-tenger felett úgy, hogy nem kapcsolják be a transzpondert, és nem nyújtanak be előre repülési tervet. Ez a légiforgalmi irányítók és a távoli azonosítás dolgát egyaránt nehezíti."
+      ],
+      "cav": "Az események leírása egyetlen lengyel miniszteri bejelentésen és a Onet beszámolóján alapul, az orosz fél reakciójáról a forrásokban nincs információ. A gépek azonosítójának kikapcsolásáról és a repülési terv hiányáról szóló állítások független megerősítés nélkül, a lengyel tárca közlésére támaszkodnak.",
+      "op": "Egy NATO-tagállam légterének rendszeres tesztelése nem apró ügy, hiszen a légvédelem és a légiforgalom biztonsága minden állampolgár mindennapjait érinti. Az ismétlődő, előzetes bejelentés nélküli repülések mögött politikai üzenet is állhat, amelyet a nyilvánosságnak is látnia kell. Kérdés, meddig tekinti Európa provokációnak azt, ami már mindennapi gyakorlattá vált.",
+      "src": [
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/lengyel-legierot-orosz-kemrepulot-fogtak-el"
         ]
       ],
       "img": "",
