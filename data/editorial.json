@@ -16962,6 +16962,10 @@
         [
           "Portfolio",
           "https://www.portfolio.hu/gazdasag/20261227/figyelmeztetes-jott-nehany-napja-maradt-70-ezer-autosnak-hogy-lepjenek-885767"
+        ],
+        [
+          "egerhirek.hu",
+          "https://egerhirek.hu/2026/12/27/az-ev-vegi-gepjarmu-felelossegbiztositasi-hataridore-figyelmeztet-a-biztositasi-alkuszok-szovetsege/kozelet/egerhirek"
         ]
       ],
       "img": "",
@@ -17437,6 +17441,10 @@
         [
           "Index",
           "https://index.hu/belfold/2026/12/27/lannert-judit-oktatas-miniszter-csalas-adathalaszat-feljelentes/"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/a-tisza-miniszterenek-neveben-probaltak-penzt-kicsalni-feljelentest-tett-lannert-judit"
         ]
       ],
       "img": "",
@@ -17549,6 +17557,14 @@
         [
           "bama.hu",
           "https://www.bama.hu/helyi-kek-hirek/2026/12/ittas-vezetes-forgalommal-szemben-m6"
+        ],
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261227/igy-hajtott-szembe-a-forgalommal-egy-ittas-sofor-az-autopalyan-885803"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/cegauto/20261227_rendorseg-ittas-vezetes-forgalommal-szemben-m6-autopalya"
         ]
       ],
       "img": "",
@@ -17581,6 +17597,603 @@
         [
           "kisalfold.hu",
           "https://www.kisalfold.hu/hazai-kek-hirek/2026/12/karacsonyi-tuz-katasztrofavedelem-gyor-moson-sopron"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-6f34798e6a2337f210",
+      "r": "Megyei",
+      "m": "Hajdú-Bihar",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T18:00:00+00:00",
+      "t": "Köd és csapadék az év utolsó hetében Hajdú-Biharban",
+      "s": "A HungaroMet előrejelzése szerint az év utolsó hetében Hajdú-Biharban köd és csapadék várható. A hét második felében viszont enyhülhet az idő.",
+      "p": [
+        "Hétfőn, december 28-án a HungaroMet szerint sok helyen borult, erősen felhős idő lesz. Elszórt eső előfordulhat, az északkeleti és keleti országrészben pedig havas eső vagy hózápor sem kizárt. Debrecenben és a környező településeken a lakosoknak érdemes a frissebb előrejelzéseket követniük.",
+        "A nappali hőmérséklet a megyében 0 és 3 fok között mozoghat. A nyugatias szél helyenként erősödhet, ami rontja a hőérzetet. A vezetőknek különösen a reggeli órákban kell fokozottan figyelniük az útviszonyokra.",
+        "A HungaroMet figyelmeztetést adott ki Hajdú-Bihar megyére a tartós, sűrű ködre. Egyes helyeken a látótávolság jelentősen csökkenhet, a fagyos területeken pedig ónos szitálás és zúzmara is megjelenhet.",
+        "Kedden, december 29-én a csúcshőmérséklet akár 7 fokig emelkedhet. A felhőzet gyakori lesz, helyenként köd is képződhet, de számottevő csapadék nem valószínű. Szerdán, december 30-án az enyhülés folytatódhat, a hőmérő akár 8 fokot is mutathat, és néhol szitálás is előfordulhat.",
+        "Az év utolsó napján, december 31-én a nappali hőmérséklet akár 10 fokig mehet. A felhős idő mellett szitálás és helyenként zápor várható, a déli szél pedig több helyen erősödhet.",
+        "A cikk a jelenlegi várakozásokra épül, ezért a részletek a napok során változhatnak. Debrecenre vonatkozó pontos hőmérsékleti értéket a forrás nem közöl, csak a megyére megadott tartományt."
+      ],
+      "cav": "Az adatok az előrejelzésekre épülnek, tehát várakozások, nem megfigyelt értékek. A hőmérsékleti tartomány megyei szintű, a forrás nem ad konkrét debreceni értéket.",
+      "op": "Az időjárási figyelmeztetés a mindennapi közlekedőknek szól, ezért az lenne a jó, ha időben és érthetően érne el hozzájuk. A kérdés az, hogy a helyi hatóságok és közlekedésirányítók is ilyen gyorsan reagálnak-e.",
+      "src": [
+        [
+          "haon.hu",
+          "https://www.haon.hu/helyi-idojaras/2026/12/idojaras-kod-eso-holnap-hungaromet-debrecen-hajdu-bihar"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-949d005219f5fdaccf",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T17:37:58+00:00",
+      "t": "Öt év alatt készültek felvételek a bükki farkasokról, sérült állatok is feltűntek",
+      "s": "Egy természetjáró csapat 2021 és 2026 között kutatta a Bükk farkasait, és kameracsapdákkal rögzítette az állatok mozgását. A felvételeken sérült, sántító egyedek is látszottak, ami emberi beavatkozás vagy illegális tevékenység gyanúját vetette fel.",
+      "p": [
+        "A vadon élő farkasok megfigyelése hosszú türelmet igényel, és ezt a Túrák Magyarországon nevű csapat bizonyította be. A beszámoló szerint a csapat öt éven át járta a Bükk hegységet, és több száz kilométert gyalogolt azért, hogy közelebb kerüljön a ragadozókhoz.",
+        "A kutatók a hegység turistautak menti részeit és az eldugottabb területeit egyaránt bejárták. A munkához kameracsapdákat is használtak, amelyekkel az állatok természetes élőhelyén készült felvételek. Az első farkasról készült kép azonban csak másfél évvel a munka kezdete után született meg.",
+        "Addig más vadállatok is feltűntek a kamerák előtt. A forrás szerint egy medve is megjelent a felvételeken, mielőtt a farkasok először láthatóvá váltak volna.",
+        "A kutatás nemcsak a farkasok szokásairól és mozgásáról adott képet. A csapat a bükki farkasállomány változásait is figyelemmel kísérte, és ezek között aggasztónak ítélte a helyzetet. A felvételeken több sérült, sántító állat is látszott.",
+        "A sérült egyedek láttán felmerült az emberi beavatkozás és az illegális tevékenységek gyanúja. Fontos azonban látni, hogy ez gyanú, nem megállapított tény: a rendelkezésre álló leírás nem mondja meg, mi okozta a sérüléseket, és arról sincs adat, hogy a hatóságok vizsgálatot indítottak volna.",
+        "A cikk arra is kitér, hogyan lehet felismerni a farkasok nyomait, miként kommunikálnak egymással, és mi okozhatja az állomány csökkenését a Bükkben. A részletes kutatási háttérről és a kamerák által rögzített pillanatokról a HEOL cikkében lehet olvasni, ahol a film is megtekinthető.",
+        "A bemutatott anyag tehát egy csapat öt éves munkájának összegzése, amely kameraképekre és saját megfigyelésekre épül. Hogy a sérülések pontos oka mi, és hogy a gyanú igazolható-e, arról a rendelkezésre álló forrásokból nem lehet következtetni."
+      ],
+      "cav": "Az összes forrás ugyanazt a szöveget közli, így a leírás valójában egyetlen beszámolóra támaszkodik, nem független megerősítésekre. A sérült, sántító állatokkal kapcsolatos emberi beavatkozási gyanú a csapat feltételezése, hivatalos vizsgálatról vagy megállapításról a források nem szólnak. A farkasállomány csökkenésének okairól sem közölnek adatot.",
+      "op": "A védett állatok sérülései és a felmerülő illegális tevékenység gyanúja nem maradhatnak puszta feltételezések. Ha a természetvédelmi hatóságok nem vizsgálják ki, mi történt a Bükkben, a nyilvánosság joggal kérdezi meg, miért nem tudjuk, ki felelős.„]",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/farkas-populacio-bukk-vadon-kameracsapda-film"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-897f53649d69a92930",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T17:30:55+00:00",
+      "t": "Legalább 21 halott egy francia rapper koncertje előtti tolongásban Kamerunban",
+      "s": "Legalább 21 fiatal vesztette életét szombat este a francia Tiakola koncertje előtt kialakult tolongásban a kameruni fővárosban, Yaoundéban. A kormány közlése szerint 31 ember sérült meg, közülük egynek sem válságos az állapota.",
+      "p": [
+        "A kameruni kormányfői hivatal vasárnap délután jelentette be a halálos áldozatok és a sérültek számát. A tragédia a Ngoa-Ekelle katonai stadionnál történt, ahol a 27 éves Tiakola fellépését tervezték afrikai turnéja részeként, a WpointM című album népszerűsítésére.",
+        "Paul Atanga Nji területi közigazgatási miniszter szerint a koncert bejáratánál alakult ki a tolongás, amelyet szomorú események követtek. A Telex szemtanúkra hivatkozva azt írja, hogy többen elestek a tömegben, és halálra taposták őket. A halálos áldozatok száma még emelkedhet.",
+        "A számok nem teljesen egyeznek. A dpa német hírügynökség a kórházaktól úgy értesült, hogy legalább 21-en haltak meg, a yaoundéi központi kórház törvényszéki orvosa viszont vasárnap azt közölte, hogy az intézménybe tizenegy holttestet vittek, többségük fiatal lány. A Privátbankár címe szerint többtucat áldozat lehet.",
+        "A kórházban több család is megjelent, hogy azonosítsa gyermekei holttestét. Egy apa, akinek 19 éves lánya vesztette életét, az AFP-nek azt mondta: „Még mindig sokkos állapotban vagyunk”. Hozzátette: „Eltaposva halt meg, és elvérzett”.",
+        "A koncert szervezőinek egyik névtelen munkatársa szerint a tolongás este hét óra körül kezdett kialakulni, amikor több ezer néző próbált bejutni. Mintegy 15 ezer embert vártak, a Telex szerint ennyi jegyet adtak el, de a helyszínre ennél jóval többen érkeztek. A munkatárs elmondása szerint a sorban állást kérték az emberektől, de azok nem vártak, hanem lökdösődtek.",
+        "A kormányfői hivatal közleményében óvatosságra és visszafogottságra intette a lakosságot a közösségi médiában terjedő információkkal kapcsolatban, mert téves hírek is keringenek. Tiakola a halálesetek hírére lemondta fellépését. Egy héttel korábban Abidjanban, Elefántcsontparton is félbe kellett szakítani a koncertjét a tömegben kialakult zavargások miatt.",
+        "A rapper, akinek valódi neve William Mundala, a 4Keus együttes tagjaként lett ismert, és a párizsi Seine-Saint-Denis megyében nőtt fel. Négy évvel ezelőtt, 2022-ben nyolc ember vesztette életét egy másik yaoundéi stadion előtti tömegszerencsétlenségben, az Afrikai Nemzetek Kupájának egyik mérkőzésén."
+      ],
+      "cav": "A halálos áldozatok száma forrásonként eltér, és a hivatalos adatok még változhatnak. A tolongás okáról szóló értesülések nagyrészt a miniszter és egy névtelen szervezői munkatárs állításán alapulnak, a szemtanúi beszámolók másodkézből érkeztek. A közösségi médiában terjedő információk ellenőrizetlenek.",
+      "op": "Egy koncerten huszonegy fiatal vesztette életét, ezért a legfontosabb kérdés az, hogy a szervezők és a hatóságok felkészültek-e arra, hogy a jegyeladás számánál jóval többen érkeznek. Az áldozatok családjainak joguk van ahhoz, hogy a vizsgálat nyilvános legyen, és a felelősség ne ködösödjön el a számok vitájában.",
+      "src": [
+        [
+          "24.hu",
+          "https://24.hu/kulfold/2026/12/27/marokko-koncert-halottak/"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/after/2026/12/27/egy-francia-rapper-koncert-kamerun-agyon-tapostak-21-ember"
+        ],
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/nemzetkozi/tobbtucat-halottja-is-lehet-a-kameruni-koncert-tragedianak.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/nagyvilag/2026/12/koncert-kamerun-tomegtorlodas-halalos-aldozatok"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/27/tomegszerencsetlenseg-stadionkoncert-tiakola-halalos-baleset/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-86646cc089a8f9d349",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T17:20:46+00:00",
+      "t": "Szerbiában délután négyig a jogosultak 24,98 százaléka szavazott",
+      "s": "Az Origo szerint a szerbiai államfőválasztáson jóval kevesebben szavaztak, mint négy évvel ezelőtt. A lap a köztársasági választási bizottság (RIK) adatait idézi.",
+      "p": [
+        "A szerbiai államfőválasztáson vasárnap délutánig a szavazásra jogosultak 24,98 százaléka adta le voksát, a RIK közlése szerint. A négy évvel korábbi, azonos időpontban mért 41,56 százalékhoz képest ez 16,58 százalékpontos visszaesést jelent.",
+        "A részvétel a nap során lassan emelkedett: tíz óráig 5,01, délig 12,32, kettőig 19,25 százalék járult az urnákhoz. A választásokat figyelő CRTA összesítése szerint 2000 óta 2003 novemberében volt a legalacsonyabb a részvétel, akkor 38,8 százalék.",
+        "Az alacsony részvétel önmagában nem teszi érvénytelenné a voksolást, hiszen 2004-ben eltörölték a korábbi ötvenszázalékos küszöböt. A tizennégy évig kormányzó, mostanra ellenzékbe szorult Szerb Haladó Párt nem állított saját jelöltet, és a bojkottra buzdította támogatóit.",
+        "Három jelölt, Bogoljub Karic, Ivica Dacic és Radomir Saicic száll versenybe. A több mint 6,4 millió jogosult este nyolcig szavazhat, és ha senki nem kapja meg a szavazatok több mint felét, tizenöt napon belül második fordulót tartanak."
+      ],
+      "cav": "A részvételi adatok a nap közbeni, részleges értékek, a végleges arány nem ismert, ezért nem vethetők közvetlenül össze a korábbi teljes részvételi számokkal. A CRTA-összesítés és a bojkott-felhívás az Origo közlésén keresztül, másodkézből szerepel.",
+      "op": "Egy elnökválasztás legitimitását nem csak a szabályok, hanem a szavazók részvétele is adja, és a bojkott is politikai üzenet. Szerbiában most az látszik, hogy a polgárok bizalma elhalkult, a jogi küszöb pedig már nem véd meg ettől. Kérdés, hogy a hatalom ezt tényleges problémaként kezeli-e, vagy csak a számokat vizsgálja.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/kulpol/2026/12/szerbia-elnokvalasztas-reszvetel-negativ-rekord"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-9259a1b50760f57753",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T16:20:00+00:00",
+      "t": "Zelenszkij szerint Ukrajna saját fejlesztésű rakétákkal támadott orosz területen",
+      "s": "Volodimir Zelenszkij ukrán elnök szerint hazai fejlesztésű ballisztikus rakétákkal értek el találatot egy orosz létesítményen, amely rakétaalkatrészeket állít elő. A közlést a források elsősorban az elnök üzenetére alapozzák.",
+      "p": [
+        "Az ukrán elnök szerint a csapás egy Brjanszk térségében működő üzemetért, ahol Kinzsal és Iszkander rakétákhoz állítanak elő alkatrészeket. A támadáshoz állítása szerint FP-5, Neptún, Szapszan és FP-7 típusú eszközöket használtak. Zelenszkij úgy fogalmazott, hogy most először került sor olyan akcióra orosz területen, amelyben kizárólag saját ballisztikus képességekre támaszkodtak.",
+        "Az FP-7 rakétát az ukrán Fire Point cég fejleszti. A vállalat korábban többször módosította a tervezett bevetések idejét: a nyárra ígért első támadásokat Moszkva ellen végül ősz végére helyezte át. Az elnök október óta két alkalommal beszélt az FP-7 használatáról, akkor azonban még olyan ukrán területekről volt szó, amelyeket az orosz hadsereg tartott megszállva.",
+        "Kijev a háború közel ötödik évében a saját rakétagyártás bővítését tervezi. A források szerint az orosz főváros mintegy 450 kilométerre található a határtól, a közlés azonban nem árulja el, milyen károkat okozott a támadás a létesítményben.",
+        "A 48 órás karácsonyi tűzszünetet a Telex összefoglalása szerint nagyobb összecsapás nélkül zárták le, bár mindkét fél a megállapodás megszegésével vádolta a másikat. Ukrajna hosszabb, átfogóbb szünetet szeretett volna, Oroszország azonban ezt visszautasította. A tűzszünet lejárta után rövidesen újabb orosz támadás érte Kijevet, ahol egy embert megöltek, tizenhármat pedig megsebesítettek.",
+        "Zelenszkij állítása szerint az orosz fél észak-koreai gyártmányú ballisztikus rakétákat is bevetett. A csapásokban lakóházak és egy oktatási intézmény sérült meg, a víz- és áramellátás is megszakadt egyes helyeken. Zaporizzsjában és a környékén szintén jelentettek halálos áldozatokat a regionális hatóságok, ahol egy autót és egy kilencemeletes épületet is drón talált el, utóbbiban tűz ütött ki.",
+        "Az elnök a múlt hét eseményeit is összegezte, amelybe a karácsonyi szünet is beletartozik. Szerinte ezalatt az orosz hadsereg több mint 1750 harci drónt és közel ezer irányított bombát használt. Az egyik drónos támadás Odessza térségében részben elpusztított egy Vöröskereszt-raktárt. Az ukrán hatóságok adatai szerint az utóbbi támadássorozat Ukrajna-szerte tíz ember életét oltotta ki."
+      ],
+      "cav": "Az ukrán csapásról és a találatokról kizárólag Zelenszkij bejelentése szól, amelyet a források nem ellenőriztek függetlenül, az orosz fél reakciója pedig nem szerepel a beszámolókban. A civil áldozatok és a károk számáról szóló adatok ukrán hatósági közlésekre épülnek.",
+      "op": "Háborúban minden bejelentés propagandisztikus súlyt kap, ezért Zelenszkij győzelmi üzenetét függetlenül megerősítve kell látni. A civil áldozatok ügyében mindkét félnek számot kell adnia, és a nyilvánosságnak joga van tudni, mi történt valójában. Mit ér a katonai siker, ha a számlát mindig a hétköznapi emberek fizetik?",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/27/ukrajna-ukran-orosz-haboru-volodimir-zelenszkij-raketa-oroszorszag-raketatamadas/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/12/27/ukran-csapas-orosz-raketauzem-orosz-ukran-haboru-karacsonyi-tuzszunet-utan"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-457d52ad09532313d5",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T15:48:00+00:00",
+      "t": "Lezárta vizsgálatát az OLAF a mádi borászat uniós támogatásai ügyében",
+      "s": "Az Európai Csalás Elleni Hivatal lezárta a volt mádi polgármester telkén épült borfeldolgozó ügyében indult vizsgálatot. A hivatal a Hadházy Ákos volt képviselő által közölt információk szerint pénzügyi ajánlást tesz az Európai Bizottságnak.",
+      "p": [
+        "Az információ szerint a két, együtt nagyjából 170 millió forintnyi uniós támogatás miatt az OLAF pénzügyi ajánlást fogalmaz meg a brüsszeli testület számára. A tudósítás forrása Hadházy Ákos, aki az oldalán osztotta meg a fejleményt, így a hivatal álláspontját egyelőre csak közvetve ismerjük.",
+        "A vizsgálódás azután indult, hogy többen úgy ítélték meg: a 250 milliós keretből épített feldolgozó inkább egy luxusvillára emlékeztet, semmint egy szőlészeti üzemre. Gondot jelentett az is, hogy a munkálatokat a település korábbi vezetőjének veje irányította. A támogatást a Vaskóné és Társai Kft. nyerte el, ám az épület Tatárka József telkén áll, a cég tulajdonosa és ügyvezetője pedig a veje.",
+        "Hadházy tavaly márciusban az Integritás Hatóságnál tett jelzést, amely az ügyet később a NAV-hoz irányította. Költségvetési csalás gyanúja miatt nyomozás indult, a Magyar Államkincstár pedig idén októberben 130 millió forint visszafizetéséről döntött, a sorozatos szabálytalanságokra hivatkozva.",
+        "A rendelkezésre álló adatokból nem derül ki, mikor zárul a hazai nyomozás, és hogy a gyanú bizonyítást nyert-e. Az sem világos, hogyan függ össze a 130 milliós visszakövetelés az OLAF által vizsgált, nagyjából 170 milliós összeggel."
+      ],
+      "cav": "Az OLAF-döntésről szóló információ Hadházy Ákos közléséből származik, a hivatal saját nyilatkozatát nem láttuk. A szereplőkkel szemben felmerülő gyanúk nem jogerős ítéletek, és nem tudni, mikor születik végleges döntés a nyomozásban.",
+      "op": "Ha uniós pénz épít luxusvillát egy volt polgármester telkén, az nem magánügy, hanem az adófizetők pénze. A számonkérés értelme az, hogy a hatóságok nyilvánosan, ellenőrizhető határidőkkel mondják meg, mi lett az eredmény, ne csak egy-egy közlemény formájában.",
+      "src": [
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/lezarta-az-olaf-a-vizsgalatot-a-volt-madi-vezeto-telkere-emelt-boraszat-ugyeben-194947"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/gazdasag/20261227_hadhazy-akos-olaf-unios-tamogatas-mad-polgarmester-boraszat-visszafizetes"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/27/borfeldolgozo-helyett-luxusvilla-lezarta-a-vizsgalatot-az-olaf"
+        ],
+        [
+          "Index",
+          "https://index.hu/belfold/2026/12/27/hadhazy-akos-mad-borfeldolgozo-olaf-unios-tamogatas/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-55f43e375a7bc1cd7f",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T15:25:00+00:00",
+      "t": "Új uniós utazási szabályok: a kézipoggyász, a késések és az ETIAS változásai",
+      "s": "A decemberi összefoglaló szerint több uniós szabály is módosul a légi utazásban és a határellenőrzésben. Az előírások egy része már működik, másokat csak 2027-től kell alkalmazni.",
+      "p": [
+        "Több magyar hírportálon is megjelent, 2026. decemberi összefoglaló szerint az uniós határellenőrzés digitalizálása már elkezdődött, a légi utasok jogait pedig új szabályok erősítik. A cikk a magyar turistáknak főként a repülőjegyekhez, a kézipoggyászhoz és a járatkésésekhez kapcsolódó előírások áttekintését ajánlja.",
+        "A már működő változás az Entry/Exit System (EES), amely 2026. április 10. óta teljes körűen üzemel. A rendszer a schengeni külső határokon rögzíti az unión kívüli, rövid időre érkező utazók be- és kilépését, és arcképmást, valamint ujjnyomatot is rögzíthet. A cél a határátlépések pontosabb nyomon követése és a tartózkodási idő túllépésének kiszűrése. Az EES az uniós állampolgárokra nem vonatkozik, így a magyar útlevéllel vagy személyi igazolvánnyal utazóknak nem kell külön regisztrálniuk.",
+        "Gyakran összekeverik az EES-t az ETIAS-szal, pedig más a célja. Az ETIAS előzetes elektronikus utazási engedély lenne a vízummentes, unión kívüli utazóknak. Az Európai Unió decemberi tájékoztatása szerint az indulást 2027-re tervezik, pontos dátumot viszont még nem közöltek. A magyar állampolgároknak uniós utazóként nem kell majd engedélyt kérniük.",
+        "A poggyászokról szóló rész az egyik legfeltűnőbb változás. Az új uniós szabályozás szerint minden utas ingyenesen vihet magával egy kisebb személyes tárgyat, legfeljebb 40 × 30 × 15 centiméteres méretben. Ez azonban nem jelenti azt, hogy minden jegy tartalmaz gurulós kabinbőröndöt, a légitársaságok továbbra is kínálhatnak olyan díjszabást, amely nem tartalmazza a nagyobb kézipoggyászt. A változás elsősorban az árak összehasonlíthatóságát javítja. A családoknak kedvező elem, hogy a 14 év alatti gyermekeknek a kísérőjük mellett kell ülniük, külön ülőhelydíj nélkül.",
+        "A járattörlések és a jelentős késések esetén az utasok lehetőségei pontosabban szabályozottak lesznek. Ha a légitársaság a fennakadás után három órán belül nem biztosít megfelelő átfoglalást, az utas maga szervezheti meg az alternatív utazást, és bizonyos feltételekkel visszaigényelheti a költségeket. A légitársaságoknak 96 órán belül kell tájékoztatniuk az érintetteket a jogaikról és a kártérítési igény benyújtásának módjáról. A háromórás késéshez kapcsolódó kártérítési összeghatárok, az úthossztól függően 250, 400 vagy 600 euró, változatlanok maradnak.",
+        "A beszállókártya kapcsán a légitársaságoknak el kell fogadniuk a kinyomtatott változatot, ezért külön díjat nem kérhetnek érte, és nem követelhetik meg az alkalmazás letöltését. Az odaúti jegy fel nem használása esetén a légitársaság nem tagadhatja meg automatikusan a visszaúti felszállást ugyanazon foglalás alapján. Az új uniós légiutas-jogi rendeletet 2026 őszén tették közzé, alkalmazni azonban csak 2027. október 23-tól kell. Az utazóknak ezért a jelenleg érvényes feltételeket is figyelembe kell venniük, és az indulás előtt ellenőrizniük kell a poggyászszabályokat, a célország belépési feltételeit és a járatinformációkat."
+      ],
+      "cav": "A szövegek azonos tartalmú, többször közölt összefoglalók, amelyek az Európai Parlamentre és az eu-LISA-ra hivatkoznak, de a hivatkozott forrásokat nem ellenőriztük közvetlenül. Az ETIAS indulása csak tervezett, pontos dátum nélkül, a rendelet alkalmazása pedig 2027 októberétől várható.",
+      "op": "A címben szereplő „kézipoggyász” többet ígér, mint amit a szabály valóban garantál: a kis tárgy ingyenes, a gurulós bőrönd továbbra is fizetős lehet. Az átláthatóság ezen a ponton a valódi tét, és az utasoknak joguk van tudni, mennyiért repülnek. A légitársaságoknak kell bizonyítaniuk, hogy a díjak tényleg érthetőbbek lesznek.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/utazas-repulo-fontos-szabaly-megvaltozik-europaban"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-17c8beb796771d7b29",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T13:55:00+00:00",
+      "t": "Bajcsy-zsilinszkyi haláleset után a mentőszakma a sürgősségi ellátás hiányosságaira figyelmeztet",
+      "s": "Egy 47 éves nő halála a Bajcsy-Zsilinszky Kórházban újabb vitát indított a sürgősségi ellátásról. A mentőszakmai szövetség azonnali változásokat sürget, az OMSZ pedig az ünnepi forgalmáról adott számot.",
+      "p": [
+        "A Magyarországi Mentődolgozók Szövetsége (MOMSZ) közösségi oldalán fejezte ki részvétét a Bajcsy-Zsilinszky Kórházban meghalt 47 éves nő családjának. A szervezet szerint évek óta jeleznek problémákat a sürgősségi ellátásban és a mentésben, ezért már nem lehet hallgatni róluk.",
+        "A szövetség úgy látja, hogy az egészségügyi szakmának és a társadalomnak együtt kell szembenéznie a helyzettel, akkor is, ha az kellemetlen. Szerintük a kérdésekre minél előbb választ kell találni, mert a helyzet nem várhat.",
+        "A konkrét eset körülményeiről az Országos Mentőszolgálat egyelőre nem adott tájékoztatást. A MOMSZ csak feltételesen fogalmazott: ha a nőt ellátó mentőegységgel kapcsolatos hírek igazolódnak, elítéli a szakmai szabályokat figyelmen kívül hagyó, a betegek érdekeit semmibe vevő magatartást.",
+        "A közlemény elismeri, hogy a mentők között is vannak olyanok, akik alkalmatlanok a feladatra. A szövetség reménykedik abban, hogy ezeket a dolgozókat hamarosan kiszűrik, így nem rontják tovább a többiek megítélését.",
+        "Az OMSZ vasárnap az MTI-n keresztül közölte, hogy karácsony három napján több mint tízezer esetet láttak el, az ügyeleteken pedig csaknem húszezer embernek nyújtottak segítséget országszerte. Az 1830-as ügyeleti hívásfogadók az ünnepek alatt több mint hétezer hívást kezeltek közvetlenül.",
+        "A közlemény szerint a rosszullétek mellett több mint 140 közlekedési baleset, 24 égési sérülés és hat áramütés miatt riasztottak mentőket. December 24-én Borsod-Abaúj-Zemplén megyében egy kisbabát is segítettek világra hozni."
+      ],
+      "cav": "A forrásokból nem derül ki, pontosan milyen körülmények között hunyt el a 47 éves nő, és az OMSZ a konkrét esetről nem nyilatkozott. A mentőegységgel kapcsolatos állítások a MOMSZ feltételes megfogalmazásai, ellátási hibáról tehát nincs megerősített információ. Az OMSZ számadatai saját közlésük, függetlenül nem ellenőrzöttek.",
+      "op": "Egy család gyászolja a szeretettjét, ezért a válaszok megkeresése nem lehet halogatható ügy. A szakmai szövetség nyilvános számonkérést szorgalmaz, és ez helyénvaló, hiszen a mentőhívás közpénzen működő, közfeladatot ellátó szolgáltatás. Mikor derül ki nyilvánosan, mi történt a nő ellátása során?",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/gazdasag/20261227/olyan-sulyos-allapotok-uralkodnak-a-magyar-betegellatasban-hogy-a-szakma-szerint-nincs-helye-tobbe-a-hallgatasnak-885799"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-cc5486ac43c816cf03",
+      "r": "Megyei",
+      "m": "Baranya",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T13:07:45+00:00",
+      "t": "Elhatárolódik a mentődolgozók szakmai szövetsége a Bajcsy-kórházban történt halálesettől",
+      "s": "A Magyarországi Mentődolgozók Szövetsége (MOMSZ) részvétét fejezte ki a Bajcsy-Zsilinszky Kórházban elhunyt 47 éves édesanya családjának, és elhatárolódott az esetben érintett mentők esetleges magatartásától. A szervezet szerint a mentés és a sürgősségi betegellátás súlyos problémáira évek óta figyelmeztet.",
+      "p": [
+        "Az édesanya december 22-én hunyt el a budapesti Bajcsy-Zsilinszky Kórház sürgősségi osztályán. A beszámolók szerint a nő súlyos panaszokkal hívta a mentőket, majd a kórházi váróban rosszul lett. Az esetről több lap is írt, és a részletek mindegyikben ugyanazok, a közlés forrása azonban többnyire a családhoz és a szakmai szervezetekhez köthető.",
+        "A MOMSZ közösségi oldalán közzétett állásfoglalásában azt írta, hogy amennyiben az édesanyát ellátó mentőegység munkájáról megjelent hírek igazak, a szövetség elhatárolódik azoktól a dolgozóktól, akik nem a szakmai szabályok szerint, nem megfelelő figyelemmel és empátiával bánnak a betegekkel. A szervezet hangsúlyozta, hogy nem ismeri az ügy minden részletét, az Országos Mentőszolgálat pedig egyelőre nem nyilatkozott.",
+        "A közlemény szerint a mentők között is lehetnek olyan munkavállalók, akik nem alkalmasak a szolgálatra. A MOMSZ reményét fejezte ki, hogy ezeket a dolgozókat hamarosan kiszűrik, és nem rontják a többi munkatárs megítélését. Az állásfoglalás egyik legerősebb mondata szerint a problémák kezelése nem halogatható tovább, a társadalomnak és az egészségügyi szakmának pedig közösen kell szembenéznie a kellemetlen kérdésekkel.",
+        "Hegedűs Zsolt egészségügyi miniszter a Világgazdaság szerint december 24-én azt közölte, hogy a vizsgálat egyéni szakmai mulasztásokat és rendszerszintű hibákat egyaránt feltárt. Az említett beszámoló szerint a mentő mintegy két óra alatt érkezett ki, elmaradtak indokolt diagnosztikai lépések, a kórházi betegosztályozás pedig nem az előírások szerint történt. Más lapok a minisztert úgy idézik, hogy az előzetes vizsgálatok súlyos szakmai hiányosságokat mutattak ki, a két megfogalmazás tehát lényegében egybeesik.",
+        "A Magyar Orvosi Kamara már szenteste felhívta a figyelmet arra, hogy az egyéni felelősség tisztázása mellett a krónikus létszámhiányt, a túlterheltséget és az ellátórendszer működési zavarait is vizsgálni kell. Az édesanya férje feljelentést tett, a történteket pedig több szervezet is vizsgálja.",
+        "A gyászoló férj, Kúti János egy korábbi interjúban arról beszélt, hogy három gyermek maradt édesanya nélkül. Egy Blikk-beszámoló szerint fiuk arra kérte, ne hibáztassa magát azért, mert a mentőssel való egyeztetés után nem kísérte be feleségét a kórházba. A férfi azonban nem tudja elfogadni, hogy felesége ilyen körülmények között halt meg. Ezek a részletek második kézből, a családi beszélgetések közvetítésével jutottak el a nyilvánossághoz."
+      ],
+      "cav": "A miniszter megfogalmazásai a források között eltérnek, a vizsgálat végleges eredménye még nincs. Az Országos Mentőszolgálat nem nyilatkozott, így a mentőegység eljárásáról csak a hírek és a szakmai szervezetek állításai ismertek. A családi részleteket a Blikk közvetítésével ismerjük, ezért nem tekinthetők ellenőrzött tényeknek.",
+      "op": "Egy három gyermeket árván hagyó anya halála nem politikai játszótér, de éppen ezért kell, hogy a vizsgálat eredménye nyilvános és számonkérhető legyen. A mentők egyéni felelősségét ugyanúgy tisztázni kell, mint a rendszer hiányosságait. Addig a bizalom nem állítható helyre szép közleményekkel.",
+      "src": [
+        [
+          "bama.hu",
+          "https://www.bama.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "beol.hu",
+          "https://www.beol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "szoljon.hu",
+          "https://www.szoljon.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "kemma.hu",
+          "https://www.kemma.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "teol.hu",
+          "https://www.teol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "vaol.hu",
+          "https://www.vaol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "veol.hu",
+          "https://www.veol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "zaol.hu",
+          "https://www.zaol.hu/orszag-vilag/2026/12/mentok-bajcsy-korhaz-allasfoglalas-meghalt-47-eves-no"
+        ],
+        [
+          "Világgazdaság",
+          "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/bajcsy-zsilinkszy-halaleset-korhaz"
+        ],
+        [
+          "Magyar Hang",
+          "https://hang.hu/belfold/mentodolgozok-szovetsege-a-maszatolasnak-helye-tovabb-nincs-194948"
+        ],
+        [
+          "Magyar Nemzet",
+          "https://magyarnemzet.hu/belfold/2026/12/a-mentodolgozok-szovetsegenel-is-betelt-a-pohar-nincs-helye-tovabb-a-maszatolasnak"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/bajcsy-korhaz-mentodolgozok-szovetsege-tragedia"
+        ],
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/egeszseg/20261227/a-magyarorszagi-mentodolgozok-szovetsege-is-megszolalt-a-bajcsy-zsilinszky-korhazban-tortent-tragedia-ugyeben-1211377"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-5c513673960f091ba5",
+      "r": "Közélet",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T12:41:35+00:00",
+      "t": "Lövöldözés Nyíregyházán: a TEK a családi házban fogta el a férfit",
+      "s": "Szombat este egy 36 éves férfi a nyíregyházi belvárosban lévő háza ablakából lövöldözött, ezért a rendőrség a Terrorelhárítási Központ segítségét kérte. A férfit otthonában elfogták, sérültről nem érkezett jelzés.",
+      "p": [
+        "A rendőrséghez szombat este jelzés futott be arról, hogy egy nyíregyházi családi házból lövéseket hallottak. A kiérkező járőrök a bejelentésben foglaltakat valóságosnak ítélték, ezért a Terrorelhárítási Központ munkatársainak bevonását kezdeményezték. Amíg a speciális egység a helyszínre nem ért, a helyi rendőrök lezárták és őrizték a környéket.",
+        "A police.hu tájékoztatása szerint a lövések nem okoztak sérülést. A 36 éves B. L.-t a TEK állományába tartozók az otthonában vették őrizetbe, a lakásban pedig a hatóságok fegyvereket foglaltak le.",
+        "A férfit a Nyíregyházi Rendőrkapitányságra szállították. Vele szemben a lőfegyverrel vagy lőszerrel való visszaélés és a fegyveres garázdaság bűntettének gyanúja miatt kihallgatás és elszámoltatás zajlik. A gyanúsított személy, a bűnösség kérdésében azonban még nem született döntés.",
+        "A források eltérnek a bejelentés idejét illetően: az egyik szerint szombat este történt az eset, egy másik szerint 2026. december 26-án, 23 óra körül érkezett a jelzés. Az indítékról és a fegyverek jogi hátteréről a közlések nem szólnak, így az információk nagy része a rendőrségi tájékoztatásra épül."
+      ],
+      "cav": "Az indíték és a lövések körülményei a forrásokban nem szerepelnek, az adatok többsége a rendőrség közleményéből származik. A források eltérnek a bejelentés időpontjában: az egyik szombat estét, a másik 2026. december 26-át, 23 óra körüli időpontot említ.",
+      "op": "Engedéllyel rendelkező fegyvertartó lövöldözése mindenkinek figyelmeztetés, hogy a fegyvertartás ellenőrzése nem lehet formális. A gyanúsítottnak ártatlanságának vélelme jár, de a nyilvánosságnak joga van tudni, hogyan kerülhetett a fegyver ilyen helyzetbe.",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/12/27/otthona-ablakabol-lovoldozott-egy-ferfi-nyiregyhaza-belvarosaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ],
+        [
+          "szon.hu",
+          "https://www.szon.hu/helyi-kozelet/2026/12/lovoldozes-rendorseg-nyiregyhaza"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/belfold/2026/12/27/tek-elfogas-ferfi-nyiregyhaza-lovoldozes"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-80e4ea141a88367e6e",
+      "r": "Megyei",
+      "m": "Heves",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 27.",
+      "published_at": "2026-12-27T12:25:32+00:00",
+      "t": "Egri borszentelés: aszály és csökkenő termés a borvidék 2026-os mérlegén",
+      "s": "Szent János napján, december 27-én Egerben megáldották az egri borvidék újboramost, az Érseki Palota díszudvarában pedig az év eredményeit és gondjait mérlegelték. A beszédekben az aszály, a visszaeső mennyiség és az importborok térnyerése is szóba került.",
+      "p": [
+        "Az egri borvidék újborait december 27-én áldották meg. A szertartást megelőzte az egri bazilikában bemutatott ünnepi mise, az értékelésre pedig az Érseki Palota díszudvarában került sor. Dr. Novák István plébános a megáldás szimbolikájáról beszélt, és a kintsugi eljárás példáján keresztül a sérülések és a közösség szerepéről is szólt.",
+        "Farkas László, az Egri Borvidék Hegyközségi Tanácsának elnöke beszédében arra emlékeztetett, hogy a korábbi években akár 110 ezer hektoliter egri bikavér is forgalomba kerülhetett. A jelenlegi szőlőmennyiségből ugyanakkor ilyen nagyságrendű tétel már nem állítható elő. Az eseményen dr. Bódis Péter országgyűlési képviselő és Vágner Ákos, Eger polgármestere is jelen volt.",
+        "A borvidék vezetője szerint az egri borok hazai és nemzetközi megítélése változatlanul jó. Elmondta, hogy a somlói borvidék képviselői egri borászokat hívtak egy szakmai egyeztetésre a kisebb borvidékek jövőjéről. Bóna Szabolcs mezőgazdasági miniszter szintén részt vett a rendezvényen, és egy Gárdonyi 100 Bikavér ajándékot kapott. Az Egri Borvidék és a Tisza-tó közötti megállapodást új vendéglátási és kerékpáros turisztikai lehetőségek forrásának nevezte.",
+        "Az aszály volt az év egyik legnagyobb terhe. Farkas László szerint szeptember 5-én már kékfrankost szüreteltek, a nyári csapadékhiány miatt pedig a betakarítás is hamarabb véget ért. A télen eddig lehullott csapadék mennyisége szerinte még nem elegendő ahhoz, hogy a helyzet megnyugtató legyen.",
+        "A beszámoló szerint a borvidék összterülete 4950 hektár, ebből 4472 hektár a nyilvántartott termőterület. A 2026-os szüretben 4234 hektárról takarítottak be szőlőt, a betakarított mennyiség 221 200 mázsa volt, ami hektáronként 52 mázsás átlagot jelent. A védett eredetű borokhoz körülbelül 196 ezer mázsa szőlő állt rendelkezésre, ebből az egri bikavérhez 111 826 mázsa, az Egri Csillaghoz 66 950 mázsa, a Debrői Hárslevelűhöz 21 926 mázsa került.",
+        "Lamport József, a Borminősítő Bizottság elnöke az idei minősítési munka eredményeit ismertette. Ennek alapján 31 bírálati napon 382 borminta érkezett, amelyek közül 315 kapott megfelelt minősítést, 67-et elutasítottak. Az elfogadási arány 82,5 százalék volt, az előző évi 79 százalékkal szemben. A minősített mennyiség összesen 68 025 hektoliter volt, ami a tavalyi érték 96 százaléka. Az Egri Vörös esetében jelentős visszaesést regisztráltak, a Grand Superior kategóriákban viszont növekedést.",
+        "Lamport József a nagy hőterhelést említette, amely főként a fehér szőlőknél okozott gondot, és a termés mennyiségét is csökkentette. Az importborokról szólva azt mondta, hogy az országba érkezők 95–98 százaléka palackozott termék, ezért a magyar borok és a hazai fogyasztók védelmére nagyobb figyelmet kell fordítani. Pozitívumként említette, hogy az Országos Borszakértő Bizottság ellenőrzése szerint az egri minősítés összhangban volt az országos értékeléssel. Farkas László ugyanakkor úgy fogalmazott, hogy az aranyszínű sárgaság elleni védekezés továbbra is fontos feladat, idén viszont nem alakultak ki tömeges fertőzések.",
+        "Az eseményen Gál Lajos 2026-ban az érsekség Pyrker-díját vehette át. A beszámolók szerint a borvidék a kibocsátás csökkenése ellenére továbbra is meghatározó szereplő a magyar borágazatban."
+      ],
+      "cav": "A beszámoló a borvidéki vezetők elmondásán és saját összesítésein alapul, független ellenőrzés nem szerepel benne. Az importborok arányára vonatkozó adat és a Tisza-tavi együttműködés várható hatásai is csak állításként, a forrás alapján ismertek.",
+      "op": "Az aszály és a termésvesztés után a borvidék versenyképessége azon múlik, mennyire átlátható a minősítés és a piaci szabályozás. Ha a hazai borok védelméről csak beszélünk, de a számokat nem ellenőrizzük nyilvánosan, a kistermelők lesznek azok, akik ezt megfizetik. Mikor kapunk részletes, független jelentést az importborok valós arányáról?",
+      "src": [
+        [
+          "heol.hu",
+          "https://www.heol.hu/helyi-kultura/2026/12/borszenteles-egri-borvidek-unnep-bor-hagyomany"
         ]
       ],
       "img": "",
