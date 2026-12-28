@@ -18201,6 +18201,468 @@
       "imgl": "",
       "cred": "",
       "ai_edited": true
+    },
+    {
+      "id": "rss-efb04711a03d03686a",
+      "r": "Megyei",
+      "m": "Fejér",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T14:10:00+00:00",
+      "t": "Székesfehérvár: év végéig kell bejelenteni a kutyákat, minden ebhez külön lap jár",
+      "s": "Székesfehérváron december 31-ig lehet és kell teljesíteni az ebösszeírást, amelynek keretében minden kutyáról külön űrlapot kell beadni. A határidő elmulasztása pénzbírsággal járhat.",
+      "p": [
+        "Székesfehérvár önkormányzata október elsején indította az ebösszeírást. A törvény szerint a helyi önkormányzatoknak legalább háromévente fel kell mérniük a területükön élő kutyákat, és a begyűjtött adatokat digitálisan kell tárolniuk. A felmérés az ebrendészeti munkát és a veszettség elleni védekezést is támogatja.",
+        "Az önkormányzat figyelmeztet, hogy minden egyes kutyához külön adatlap tartozik. Ez a kötelezettség akkor is fennáll, ha a tartó korábban már bejelentette állatát.",
+        "Az ügyintézés legkényelmesebb módja az E-önkormányzat felületén történő online kitöltés, amihez ügyfélkapus azonosítás szükséges. Az önkormányzat szerint ez csupán pár perces feladat. Aki papíron szeretné benyújtani, a formanyomtatványt letöltheti a város weboldalán, de átveheti a hivatal ügyfélszolgálatán és a partner állatorvosoknál, kutyapanziókban is.",
+        "Az ügy egyik bökkenője, hogy a hivatal év végi nyitvatartása miatt a személyes, papíralapú út most gyakorlatilag nehezen járható. A kitöltött adatlapokat legkésőbb 2026. december 31-ig kell eljuttatni a hivatalba.",
+        "A kötelező adatszolgáltatás elmaradása vagy pontatlan teljesítése akár 150 ezer forintos állatvédelmi bírságot vonhat maga után. A részletes tudnivalókról a város hivatalos tájékoztatójában lehet tájékozódni."
+      ],
+      "cav": "A tudósítás egyetlen forrásra, az önkormányzati közlésre támaszkodik, ezért az adatok független ellenőrzésen nem estek át. A papíros ügyintézés nehézségéről szóló megállapítás a forrás saját értékelése, a hivatal pontos nyitvatartási idejét pedig nem részletezi.",
+      "op": "Az adatszolgáltatás kötelező, a bírság pedig azonnal fenyeget, ezért a hatóságnak kell gondoskodnia arról, hogy mindenki valóban választhasson. Ha a papíros út év végén gyakorlatilag járhatatlan, az a lakosokat bünteti, nem a közigazgatást. Mikor lesz a rendszer olyan, hogy a határidő ne a szervezés hibáit fizettesse meg?",
+      "src": [
+        [
+          "feol.hu",
+          "https://www.feol.hu/helyi-kozelet/2026/12/ebosszeiras-szekesfehervar-onkormanyzat-december-31"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-54d4d0628eed737a59",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T14:08:00+00:00",
+      "t": "Amerikai csapások Kuba ellen: Trump bejelentette, a nemzetközi reakciók megoszlanak",
+      "s": "Donald Trump hétfő reggel bejelentette, hogy az amerikai hadsereg csapásokat mért Kubára. A reakciók megosztottak: Kína, Nagy-Britannia és a kubai vezetés elítélte a lépést, a magyar külügy pedig utazási óvatosságot kér.",
+      "p": [
+        "Hétfő reggel Donald Trump amerikai elnök bejelentette, hogy az Egyesült Államok precíziós támadást hajtott végre Kubában. Az elnök szerint a cél a szigetország támadó drón- és rakétaprogramjának felszámolása volt. A Reuters beszámolója szerint a havannai kikötőt érte csapás, a kubai állami média pedig először erősítette meg, hogy amerikai támadás történt.",
+        "Trump a bejelentésben azt is közölte, hogy Kuba nem halmozhat fel erős fegyvereket következmények nélkül. A Reuters szerint a miami kubai emigránsok hétfő hajnalban utcára vonultak és ünnepelni kezdtek. Ugyanakkor az amerikai politikai élet sem egységes: demokrata és republikánus politikusok egyaránt kifogásolták, hogy az elnök a Kongresszus jóváhagyása nélkül cselekedett.",
+        "Havannában a kubai miniszterelnök, Manuel Marrero Cruz a támadást „gyáva”, „indokolatlan” és „elfogadhatatlan” lépésnek nevezte. A kubai Nemzetvédelmi Tanács összeült, hogy megvitassa a lehetséges válaszlépéseket. Az ENSZ-nagykövetség a támadást a nemzetközi jog és az ENSZ Alapokmányának megsértésének minősítette.",
+        "Kína határozottan elítélte az akciót, és azonnali leállítást követelt Washingtontól. Nagy-Britannia közölte, hogy nem vett részt a hadműveletben, de nyugtalanítónak tartja a fejleményeket, és a nemzetközi jog tiszteletben tartását sürgeti. A Reuters szerint Kolumbia jobboldali elnöke támogatásáról biztosította az akciót, a spanyol Vox párt pedig szintén kiállt mellette. A szlovák parlament elnöke, Richard Rasi a nemzetközi jog egyenlő érvényesítését követelte.",
+        "A Külügyminisztérium az MTI-nek azt közölte, hogy nincs információja magyar állampolgárok érintettségéről, a havannai nagykövetség pedig zavartalanul működik. A tárca arra kéri a magyarokat, hogy további tájékoztatásig ne utazzanak Kubába, a jelenleg ott tartózkodók pedig maradjanak biztonságos helyen, és mérlegeljék az elhagyás lehetőségét.",
+        "A gazdasági hatásokról a cikk csak előzetes képet ad. Hétfő reggel az amerikai határidős részvényindexek azonnal gyengültek, az olajár emelkedésnek indult, a Wall Streeten jelentős esést vártak. Európa tőzsdéin a támadás egyelőre nem okozott nagy mozgást. Trump a floridai Mar-a-Lagóban tartott beszédet ígért, a tartalmáról azonban a források még nem számoltak be."
+      ],
+      "cav": "A forrás élő percről percre híreket összegez, amelyek több ponton is csak második kézből, nyilatkozatokra és hírügynökségi beszámolókra támaszkodnak. Az amerikai csapások pontos céljáról, a károkról és az áldozatokról a cikk nem ad információt, és a kubai, az amerikai és a kínai állítások nem egyeztethetők össze függetlenül. A tőzsdei fejleményekről szóló részek előzetesek.",
+      "op": "Egy elnöki bejelentés alapján végrehajtott katonai akció a Kongresszus megkerülésével komoly kérdéseket vet fel a jogállamiság és az elszámoltathatóság terén. A nemzetközi jogra hivatkozó tiltakozások nem holmi diplomáciai formaságok, hiszen ezeken múlik, hogy a nagyhatalmak tettei mihez mérhetők. Ha a Fehér Ház nem tudja megmagyarázni a lépést a törvényhozásnak és a nyilvánosságnak, akkor ki kell mondani: a hatalom gyakorlása nem lehet ellenőrizetlen.",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-cbefd80e139ba9554d",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T14:00:00+00:00",
+      "t": "Teherán szerint Washington csak látszatra törekszik tárgyalásra",
+      "s": "Az iráni külügyminisztérium szóvivője szerint az Egyesült Államok üzenetet juttatott el Teheránnak a háború lezárásáról. Eszmail Bagaei a lépést a valóság egyértelmű kiforgatásának nevezte.",
+      "p": [
+        "Hétfőn az iráni külügyminisztérium szóvivője arról tájékoztatott, hogy Teherán amerikai üzenetet kapott, amely a konfliktus lezárására irányuló egyeztetésekre vonatkozik. Az MTI közlése szerint Eszmail Bagaei azt is elmondta, hogy az amerikai képviselők mintegy három héttel korábban továbbították az üzenetet.",
+        "Bagaei szerint Washington a diplomáciai megoldás látszatát kelti, miközben Irán nem hajlandó tárgyalni. Ezt az álláspontot a szóvivő a tények szándékos torzításaként írta le.",
+        "Az Axios amerikai hírportál korábban beszámolt arról, hogy J. D. Vance amerikai alelnök és Scott Bessent pénzügyminiszter levélben közvetlen tárgyalásokat javasolt Teheránnak. A forrás szerint ez az állítás még nem igazolt, és a cikk nem részletezi a levél tartalmát.",
+        "A háttérben az áll, hogy az Egyesült Államok és Izrael február végén támadást indított iráni célpontok ellen. Irán ezt követően Izraelt, a Perzsa-öböl térségében működő amerikai támaszpontokat és Washington szövetségeseit érte támadásokkal.",
+        "Teherán emellett nagyrészt lezárta a Hormuzi-szorost, amelyen át a világ olaj- és földgázszállításának jelentős része halad, és rendszeresen támad ott hajókat. Válaszul az amerikai kormány blokádot vezetett be az iráni kikötők ellen, a haditengerészete pedig rendszeresen kíséri az olajszállító tartályhajókat a szoroson."
+      ],
+      "cav": "A cikk csak az iráni szóvivő állítását és az Axios beszámolóját közli, mindkettő másodkézből származik. A forrásból nem derül ki, pontosan mit tartalmazott az üzenet, és az állítások függetlenül nem ellenőrizhetők.",
+      "op": "Háborúban az első áldozat gyakran a pontos információ, és most mindkét oldal a saját történetét mondja el. A békéhez valódi nyilvánosságra és ellenőrizhető lépésekre lenne szükség, nem szócsatára. Mikor látjuk végre azt, hogy a tárgyalások tartalmát is meg lehet ismerni?",
+      "src": [
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/28/washington-iran-uzenet-haboru-lezaras-jd-vance/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-217e899c1e4bef84e6",
+      "r": "Kultúra",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T14:00:00+00:00",
+      "t": "Balesetet szenvedett Erdélyi Tímea, öt nap kórházi kezelés után mégis színpadra állt",
+      "s": "A Barátok közt egyik ismert színésznője, Erdélyi Tímea balesetet szenvedett, öt napot töltött az Uzsoki Kórházban, majd a fájdalmai ellenére fellépett a Játékszínben. Az Origo a színésznő és a színház közösségi bejegyzései alapján számolt be az esetről.",
+      "p": [
+        "Erdélyi Tímea, aki a Barátok közt sorozatban először Tildát alakította, közösségi oldalán számolt be arról, hogy balesetet szenvedett. A beszámoló szerint a színésznő öt napot töltött az Uzsoki Kórházban.",
+        "A kórházi kezelés ellenére Erdélyi Tímea nem mondta le a Játékszínben esedékes előadását. A színház közlése szerint a színésznő közvetlenül a kórházból érkezett a teátrumba, és a La Mancha lovagja című darab dupla előadásán lépett színpadra.",
+        "A Játékszín a közösségi oldalán egy közös fotót is megosztott, amelyet a La Mancha lovagja egyik szünetében készített Eperjesi Anikó ügyelő. A képen Erdélyi Tímea nyakmerevítőt visel, amelyet egy színes kendővel takartak el. A színház bejegyzésében azt írta, hogy a felvételen „egytől egyig hősök állnak”.",
+        "Erdélyi Tímea a saját bejegyzésében külön köszönetet mondott az egészségügyi dolgozóknak. A színház is kiemelte, hogy a színésznő fontosnak tartotta, hogy a társulatával legyen a színpadon.",
+        "A rajongók minden bizonnyal abban reménykednek, hogy a színésznő hamarosan teljesen felépül. Az ügy egyelőre a közlő felek beszámolóira támaszkodik."
+      ],
+      "cav": "A források nem közlik, milyen baleset történt, és mennyire súlyosak a sérülések. Az információk a színésznő és a színház saját közösségi bejegyzésein alapulnak, független megerősítés nélkül.",
+      "op": "Megható, ha valaki fájdalommal is vállalja a munkáját, de az elismerés nem válhat elvárássá. Egy színésznek a sérülése után is joga van a gyógyuláshoz, és a színháznak meg kell mutatnia, hogy a fellépést valóban az ő döntése alapján vállalta.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/teve/2026/12/erdelyi-timea-baleset-jatekszin-eloadas"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-4a6612c66bde726507",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:59:27+00:00",
+      "t": "Az Economist szerint a havannai légicsapás mögött gyenge a bizonyítékok sora",
+      "s": "Az Egyesült Államok december 28-án Havannában végrehajtott légicsapása az első közvetlen katonai akció Kuba ellen az 1961-es invázió óta. Az Economist szerint a Trump által megnevezett fenyegetést alátámasztó bizonyítékok rendkívül szűkösek.",
+      "p": [
+        "Amerikai tisztviselők szerint a hajnali támadásban vadászgépek összesen harminckét bombát vetettek be egy havannai hajógyár térségében. Négy raktár került találat alá, amelyekről a kubai kormány szerint tengeri és légi drónok tárolására szolgáltak. A The Economist hetilap a csapást korlátozottnak írja le, ugyanakkor történelmi jelentőséget tulajdonít neki.",
+        "Trump a műveletet egy olyan fegyverprogram felszámolásával indokolta, amely az Egyesült Államokat veszélyeztetné. Az Axios amerikai lap májusi értesülése szerint Kuba 2003 óta több mint háromszáz katonai drónt szerzett be Iránból és Oroszországból. Ez a közlés nem független ellenőrzésen alapul, ezért óvatosan kezelendő.",
+        "Az Economist szerint az állítást kevés bizonyíték támasztja alá. A Trump által közreadott felvételeken egyszerű, kezdetleges eszközök látszanak, köztük egy olcsó kínai hobbidrón utánzata, amelyek nem emlékeztetnek a nagyobb iráni gyártmányú típusokra. A lap szerint legfeljebb a Guantánamó-öbölben működő amerikai támaszpont jelenthetett volna valódi célpontot.",
+        "Több elemző, a lap véleménycikkét is beleértve, inkább politikai presztízsvédelemnek tekinti a lépést. Szerintük a kormányzatot bosszantotta, hogy a közel hét évtizede hatalmon lévő rendszer nem omlott össze a gazdasági nyomás nyomán. Sajtóhírek szerint a kubai vezetők külföldi száműzetésre bírására irányuló terv is zátonyra futott.",
+        "Az amerikai politikai reakciók megosztottak. A floridai republikánusok üdvözölték a döntést, más republikánus politikusok azonban tartózkodóbbak. Mike Lee szenátor tájékoztatást kért, és rákérdezett, miért nem kértek a végrehajtó hatalom képviselői kongresszusi felhatalmazást. Egy korábbi tisztségviselő szerint az időzítés is kérdéseket vet fel, mivel a kormányzat talán egy sikert szeretett volna felmutatni, mielőtt az új, demokrata többségű törvényhozás hivatalba lép.",
+        "Miguel Díaz-Canel kubai elnök tizenkét órával a támadás után hamisnak nevezte az indokot, ugyanakkor a történteket korlátozott csapásként írta le, és jelezte, hogy katonai válasszal nem élnek. Pete Hegseth védelmi miniszter ezzel szemben súlyos megtorlással fenyegetett. Trump szerint Havannát előzetesen figyelmeztették, ezt azonban a lap nem tudta megerősíteni.",
+        "A The Economist szerint Havanna joggal tarthat attól, hogy a hivatalos ígéretek ellenére további csapások következhetnek. Ezt a lap a Trump-kormányzat iráni tárgyalási gyakorlatára alapozza. Trump a támadás után azt állította, hogy a kubai tisztviselők „készen állnak a tárgyalásokra”, és egyelőre nem terveznek újabb akciókat."
+      ],
+      "cav": "A beszámoló nagyrészt névtelen amerikai forrásokra és az Axios értesülésére támaszkodik, amelyek függetlenül nem ellenőrizhetők. A közzétett képek alapján a fenyegetés léte kétséges, a fegyverprogram méretéről és a előzetes figyelmeztetésről szóló állítások pedig vitatottak maradnak.",
+      "op": "Ha egy katonai akciót fenyegetésre hivatkozva indítanak, de a nyilvános bizonyítékok ilyen gyengék, a Kongresszusnak és a közvéleménynek joga van megtudni a valódi indokot. A felhatalmazás nélküli döntés elszámoltathatóságát nem a jó szándék, hanem a dokumentumok garantálják. Kérdés, lesz-e valaki, aki számonkéri ezt a döntést.„]",
+      "src": [
+        [
+          "444",
+          "https://444.hu/2026/12/28/the-economist-trump-kubai-legicsapasa-arcmento-akcio-lehet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-215be435a87aa5f847",
+      "r": "Megyei",
+      "m": "Bács-Kiskun",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:55:44+00:00",
+      "t": "Amerikai katonai akció Kubában: a magyar külügy szerint nincs tudomása magyar érintettről",
+      "s": "A magyar külügyi tárca jelenleg nincs tudomása arról, hogy magyar állampolgár érintett lenne az Egyesült Államok Kuba elleni katonai akciójában. Ugyanakkor a tárca a további tájékoztatásig a Kubába utazás kerülését kéri.",
+      "p": [
+        "A hétfő hajnali események után a legfontosabb magyar kérdés az volt, van-e közöttünk áldozat. A külügy válasza szerint eddig nincs információjuk magyar érintettről, a havannai nagykövetség pedig normálisan működik. A helyzetet ettől függetlenül nem tekintik veszélytelennek, és folyamatosan figyelemmel kísérik a fejleményeket.",
+        "Az amerikai részről Donald Trump jelentette be a műveletet, amelynek szerinte a kubai drón- és rakétaprogram felszámolása volt. Az amerikai vezetés úgy fogalmaz, hogy a szigetország olyan fegyvereket tesztelt, amelyek közvetlen veszélyt jelenthettek az Egyesült Államokra. Trump szerint a havannai kikötő katonai létesítményét és egy haditengerészeti hajógyárat is találat érte, a megjelölt eszközöket pedig megsemmisítették. Ezek az állítások egyoldalúak, a forrásokban nincs független megerősítésük.",
+        "A kubai főváros lakói több robbanást hallottak, a beszámolók szerint. Többen azért tartják különösen aggasztónak a történteket, mert a lakosságot nem figyelmeztették előre légiriadóval. A támadás után a Miami és Havanna közötti menetrend szerinti járatok egy részét is törölték.",
+        "Havannából kemény hangú válasz érkezett. A Magyar Nemzet közlése szerint Carlos Fernández de Cossio kubai külügyminiszter-helyettes a közösségi oldalán reagált, a kubai kommunikációs minisztérium pedig a nemzetközi jog megsértésének nevezte a beavatkozást, és az ország szuverenitásának tiszteletben tartását követelte. Ezeket a reakciókat is csak másodkézből ismerjük.",
+        "Trump újabb figyelmeztetést is megfogalmazott: ha Kuba támadó lépést tesz az Egyesült Államok ellen, súlyosabb válaszra számíthat. Washington álláspontja szerint nem engedhetik meg, hogy az amerikai partok közelében olyan fegyvereket fejlesszenek és telepítsenek, amelyek a biztonságukat veszélyeztetnék.",
+        "A légi közlekedés azonnal reagált. A Lufthansa és az American Airlines törölte Kubába tartó járatait, illetve elkerüli a sziget légterét. Az amerikai légügyi hatóság megtiltotta az amerikai légitársaságoknak és pilótáknak, hogy Kuba légterében repüljenek. Az Európai Unió repülésbiztonsági ügynöksége is óvatosságra intette a légitársaságokat, a konkrét ajánlás tartalmát azonban a források nem részletezik.",
+        "A magyar külügy azt kéri az ott tartózkodó honfitársaktól, hogy maradjanak biztonságos helyen, kerüljék a katonai létesítmények környezetét és a tömegrendezvényeket, kövessék a helyi hatóságok utasításait, és gondolják át, tudnak-e biztonságosan elhagyni az országot."
+      ],
+      "cav": "A szövegek többsége ugyanazt a tudósítást ismétli, ezért a források nem tekinthetők egymástól független megerősítésnek. Az amerikai állítások a találatokról és a fegyverekről egyoldalúak, a kubai reakció pedig másodkézből, a Magyar Nemzet közvetítésével érhető el. Áldozatok számáról és a károk nagyságáról a források nem adnak információt.",
+      "op": "A nemzetközi jog nem attól függ, melyik nagyhatalom mit állít magáról. Az egyoldalú katonai akció és a nyílt fenyegetések mellett a közvélemény ma kevés ellenőrizhető adatot kap. Kérdés, ki fogja később számon kérni a döntéseket, ha a bizonyítékok sosem kerülnek nyilvánosságra.",
+      "src": [
+        [
+          "baon.hu",
+          "https://www.baon.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "boon.hu",
+          "https://www.boon.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "delmagyar.hu",
+          "https://www.delmagyar.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "feol.hu",
+          "https://www.feol.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "kisalfold.hu",
+          "https://www.kisalfold.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "haon.hu",
+          "https://www.haon.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "heol.hu",
+          "https://www.heol.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "nool.hu",
+          "https://www.nool.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "sonline.hu",
+          "https://www.sonline.hu/orszag-vilag/2026/12/kuba-donald-trump-kulugyminiszterium-legi-kozlekedes"
+        ],
+        [
+          "Privátbankár",
+          "https://privatbankar.hu/cikkek/kozerdeku/figyelmeztetest-adott-ki-a-magyar-kulugyminiszterium-a-kubai-tamadas-miatt.html?utm_source=rss&utm_medium=referral"
+        ],
+        [
+          "Origo",
+          "https://www.origo.hu/kulpol/2026/12/kubat-ert-amerikai-csapas-kulugyminiszterium"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-f512cc41a10200bd45",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:39:21+00:00",
+      "t": "Amerikai légicsapás Havanna kikötői ellen: Trump szerint egyelőre nem tervez újabb támadást",
+      "s": "Hétfő hajnalban az amerikai hadsereg csapást mért Havanna kikötőire, amelyet Kuba agressziónak minősített. Donald Trump szerint Washington nem készül további katonai lépésekre, de ez megváltozhat, ha Havanna megtorlást hajt végre.",
+      "p": [
+        "Az Egyesült Államok nem tervez újabb katonai csapásokat Kuba ellen, de álláspontja módosulhat, ha Havanna megtorló intézkedésekkel válaszol – jelentette ki Donald Trump amerikai elnök. A HVG beszámolója szerint a hétfő hajnali műveletet az elnök parancsára hajtották végre, a közlés szerint „precíziós csapásról” volt szó.",
+        "Trump állítása szerint a támadás a kubai drón- és rakétaprogram felszámolására irányult, és egy katonai létesítmény mellett egy haditengerészeti hajógyár is megsérült. Pete Hegseth védelmi miniszter közlése szerint a műveletet F–35-ös vadászgépekkel hajtották végre, 31 precíziós bombát használva. A közösségi oldalakon terjedő videók villanásokat és erős robbanásokat mutatnak, a lángokat egyes felvételeken a havannai kikötőben látni. Ezek a képek független forrásból nem igazolt, nem ellenőrzött anyagok.",
+        "Trump a The Wall Street Journalnak azt mondta, Washington a támadás előtt felvette a kapcsolatot a kubai vezetéssel és tájékoztatta őket. A Fox News beszámolója szerint Marco Rubio külügyminiszter közvetlen tárgyalásokat folytat a kubai vezetőkkel az eszkaláció elkerülése érdekében. Ezeket az információkat a források nem tudják közvetlenül megerősíteni, a tárgyalásokról és az előzetes értesítésről csak az amerikai oldal beszámolói szólnak.",
+        "Miguel Díaz-Canel kubai államfő szerint a támadás hamis ürügyre épült, és az ország nem fejlesztett vagy szerzett be támadó fegyvereket. A közlése szerint a csapásban egy ember megsebesült, a kisebb tüzet pedig már eloltották. Díaz-Canel az amerikai lakosságot is figyelmeztette, hogy a kormányuk szerinte újabb háborúba akarja belerángatni őket, és az ENSZ-hez fordult a béke megőrzése érdekében.",
+        "Oroszország, Kína, Franciaország és Olaszország elítélte vagy aggodalmát fejezte ki a támadás miatt, a spanyol kormány pedig a nemzetközi jog súlyos megsértésének nevezte. A magyar Külügyminisztérium szerint egyelőre nincs jelentés magyar állampolgár érintettségéről, a havannai nagykövetség működik, ugyanakkor a magyarok további tájékoztatásig ne utazzanak Kubába. Az amerikai légügyi hatóság 12 órás repülési tilalmat rendelt el Havanna légterére, a Lufthansa 24 órán át kerüli a várost, az Air Europa viszont továbbra is közlekedik a várossal."
+      ],
+      "cav": "Az összes információ egyetlen forrásból, a HVG összefoglalójából származik, és a legtöbb állítás szereplőjük közlésén alapul. Az amerikai és a kubai fél eltérő módon írja le a támadás célját és következményeit, a videók pedig nincsenek független forrásból igazolva. A Trump által említett előzetes kapcsolatfelvétel és a Rubio-féle tárgyalások részleteiről a források nem adnak további információt.",
+      "op": "Ha egy katonai csapás előtt a végrehajtó hatalom csak saját állításaira támaszkodik, a nemzetközi jog és a parlamenti ellenőrzés kérdése nem mellékes. A repülési tilalmak és a hétköznapi utazók bizonytalansága máris a civilek fizetségét jelentik. Kérdés, hogy Washington a következő lépés előtt tud-e olyan bizonyítékot felmutatni, amely meggyőzi a világot, nem csak a saját közönségét.„]",
+      "src": [
+        [
+          "HVG",
+          "https://hvg.hu/vilag/20261228_egyesult-allamok-kuba-tamadas-donald-trump-oroszorszag-kina"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/vilag/20261228_kuba-usa-tamadas-latin-amerika-reakciok"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-1b2986fb92790f9314",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:39:00+00:00",
+      "t": "Díaz-Canel szerint hamis ürüggyel támadta meg az Egyesült Államok Kubát, Trump drónprogramra hivatkozik",
+      "s": "Kuba elnöke szerint a hétfő délelőtti amerikai katonai csapás korlátozott, de indokolatlan volt, és az amerikai vezetés által felhozott indok hamis. Donald Trump ugyanakkor a kubai drón- és rakétaprogram felszámolásával indokolta a támadást.",
+      "p": [
+        "Kuba mindent meg akar tenni a katonai eszkaláció elkerülése érdekében – közölte Miguel Díaz-Canel kubai elnök, miután az amerikai hadsereg hétfő délelőtt katonai támadást mért az országra. A Telex beszámolója szerint az elnök nyilatkozatában a támadást „alattomos” akciónak nevezte.",
+        "Díaz-Canel szerint hajnalban katonai repülőgépek egy hadsereghez kötődő létesítményt értek el, és megrongálták annak infrastruktúráját. Az elnök a támadást korlátozott mértékűnek írta le, és azt közölte, egy ember sérült meg. A kubai tűzoltók a kisebb tüzet eloltották.",
+        "A kubai vezetés szerint a hadsereg harckészültségben van, és visszaverne minden agressziót. Az elnök figyelmeztetett, hogy a támadásra határozott erővel válaszolnak, az önvédelem nemzetközileg elismert jogára hivatkozva. Állítása szerint az amerikai kormány indoka rágalmazó és hamis, mert Kuba nem fejlesztett és nem szerzett be olyan támadófegyvert, amellyel az Egyesült Államok területét érhetné el.",
+        "Donald Trump amerikai elnök ugyanezen a napon azt jelentette be, hogy a „precíziós csapás” a kubai támadódrón- és rakétaprogram felszámolását szolgálta. Trump szerint megsemmisítettek egy katonai létesítményt Havanna kikötőjében és a haditengerészeti hajógyárat, a kubai rezsim pedig olyan drónokat tesztelt, amelyek közvetlen fenyegetést jelenthettek az Egyesült Államokra. Trump a kubai vezetést a népük megsegítésére szólította fel, és nem zárta ki a rezsimváltást.",
+        "Később, a Politico megkeresésére Trump azt mondta, Kuba párbeszédet akar, ők is nyitottak a tárgyalásra. Arra, hogy kapott-e választ Havannától, azt felelte, csak annyit, hogy tárgyalni akarnak. A Magyar Hang összefoglalója szerint a kubai elnök ugyanezt a vádat fogalmazta meg, ám a felek álláspontját a rendelkezésre álló anyagok alapján nem lehet független forrásokkal ellenőrizni."
+      ],
+      "cav": "Az összes állítás a kubai és az amerikai vezetés nyilatkozatából származik, a károkat, a célpontokat és a drónprogram létezését független forrás nem erősítette meg. A Magyar Hang anyaga csak rövid összefoglaló, a Telex cikke pedig Díaz-Canel posztjára és Trump bejelentéseire épül.",
+      "op": "Ha egy nagyhatalom katonai csapást mér egy másik állam ellen, a nyilvánosságnak joga van tudni, mi az indok. Trump a drónfenyegetésre hivatkozik, de bizonyíték nélkül ez csak egy újabb állítás a háborús retorika sűrűjében. Joggal kérdezhetjük: hol vannak a nyilvánosságra hozott adatok, és miért kell a döntést hiteles ellenőrzés nélkül elfogadnunk?",
+      "src": [
+        [
+          "Magyar Hang",
+          "https://hang.hu/kulfold/a-kubai-elnok-kozolte-mindent-megtesznek-a-katonai-eszkalacio-elkerulese-erdekeben-194965"
+        ],
+        [
+          "Telex",
+          "https://telex.hu/kulfold/2026/12/28/kubai-elnok-miguel-diaz-canel-egyesult-allamok-tamadas-reakcio"
+        ],
+        [
+          "Forbes",
+          "https://www.forbes.hu/hirek/kuba-reakcio-amerikai-tamadas/"
+        ],
+        [
+          "444",
+          "https://444.hu/2026/12/28/a-kubai-elnok-szerint-az-egyesult-allamok-hamis-uruggyel-tamadta-meg-kubat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-16c83be4b44786a7d8",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Megerősített",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:38:00+00:00",
+      "t": "Amerikai csapás Kuba ellen: a magyar külügy nem tud magyar érintettről, és óvatosságra int a szigetre utazókkal szemben",
+      "s": "Az Egyesült Államok december 28-án katonai csapást mért Kuba területére, a magyar Külügyminisztérium pedig utazási óvatosságra intette az állampolgárokat. A tárca szerint nincs tudomása magyar érintettekről, a havannai magyar nagykövetség pedig a jelentések szerint működik.",
+      "p": [
+        "A Külügyminisztérium közlése szerint december 28-án, kubai idő szerint hajnali három órakor az Egyesült Államok katonai akciót hajtott végre Kuba területén. A tárca az MTI-nek és a szerkesztőségeknek juttatott tájékoztatásában azt írta, hogy a magyar állampolgárok érintettségéről nincs információjuk, a havannai diplomáciai képviselet pedig változatlanul látja el feladatait.",
+        "A minisztérium hangsúlyozta, hogy a támadás okozta anyagi kárról, a sérültekről, az áldozatokról és a Kuba részéről esetleg következő lépésekről egyelőre nem áll rendelkezésre megerősített adat. A konfliktus kiéleződésére és a térség biztonsági helyzetének romlására hivatkozva a magyar kormányzat arra kéri a honfitársait, hogy a helyzet tisztázódásáig tartózkodjanak a Kubába tervezett utazástól.",
+        "A szigeten jelenleg tartózkodó magyaroknak a tárca azt javasolja, hogy keressenek biztonságos helyet, és kerüljék a katonai objektumok közelségét, valamint a nagy tömegű rendezvényeket. Csak indokolt esetben induljanak útnak, kövessék a helyi hatóságok utasításait, és gondolják át, lehetséges-e biztonságosan elhagyni az országot. A konzuli védelem igénybevételéhez a Konzinfo Utazom alkalmazás letöltését és a regisztrációt ajánlják, a havannai nagykövetség elérhetőségeit pedig közzétették.",
+        "Donald Trump amerikai elnök hétfő hajnalban jelentette be, hogy a hadsereg pontos csapást mért a havannai kikötő katonai létesítményére és egy hajógyárra, amelyekben szerinte támadódrónokat állítottak elő. Az elnök szerint a cél a sziget támadó drón- és rakétaprogramjának megszüntetése volt, és az akció ezt elérte.",
+        "Miguel Díaz-Canel kubai elnök elutasította az amerikai indoklást. Később azt közölte, hogy a találat egy gazdasági célpontot, a kubai fegyveres erők egyik létesítményét érte, és egy ember megsérült. Hozzátette, hogy a hadereje felkészült az esetleges további támadások visszaverésére.",
+        "Amerikai tisztviselők szerint korlátozott jellegű műveletről volt szó, és újabb csapásokat nem terveznek. Trump szavai alapján újabb akció csak akkor következne, ha Havanna visszatámadna. Más kormányok is óvatosságra intették állampolgáraikat: a brit külügy szerint a helyzet előzetes figyelmeztetés nélkül is súlyosbodhat, az orosz nagykövetség pedig élelmiszer- és ivóvízkészletek otthoni tartását javasolta honfitársainak."
+      ],
+      "cav": "A támadás részletei főleg az amerikai és a kubai vezetés eltérő állításaira épülnek, a magyar tárca sem rendelkezik megerősített adatokkal a károkról. Az újabb csapások kilátásáról szóló közlések is ellentmondanak egymásnak, ezért ezeket csak a megnevezett szereplők állításaként érdemes kezelni.",
+      "op": "Ilyen helyzetben a tájékoztatás nem pótolhatja az ellenőrzött tényeket: a magyar állampolgároknak joguk van tudni, mire épül az utazási tanács. Ha a károkról és a válaszlépésekről nincs megerősített kép, a bizonytalanságot nem szabad hallgatással elfedni. Mikor kapunk hiteles, ellenőrzött információt a helyzetről?",
+      "src": [
+        [
+          "Portfolio",
+          "https://www.portfolio.hu/global/20261228/megszolalt-a-magyar-kulugy-a-kuba-elleni-amerikai-tamadas-utan-885951"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/28/amerikai-egyesult-allamok-kuba-tamadas-magyarorszag-kulugyminiszterium/"
+        ],
+        [
+          "HVG",
+          "https://hvg.hu/itthon/20261228_havannai-csapasok-magyar-erintett-kulugyminiszterium"
+        ],
+        [
+          "Index",
+          "https://index.hu/kulfold/2026/12/28/magyarorszag-kulugyminiszterium-amerika-kuba-tamadas-egyesult-allamok-utazas/"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-0e3af40fe1da22ac38",
+      "r": "Belpolitika",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:13:46+00:00",
+      "t": "Politikai elemző szerint meggyengülhetett Hegedűs Zsolt pozíciója a Bajcsy kórházi tragédia után",
+      "s": "Az Origo a Magyar Nemzet beszámolóját feldolgozva azt írta, hogy egy politikai elemző szerint az egészségügyi miniszter leváltása is szóba kerülhet. Az elemző a Bajcsy-Zsilinszky Kórházi tragédiát is a miniszter ellen szóló érvek közé sorolta.",
+      "p": [
+        "A hírt az Origo közvetíti, saját forrásként a Magyar Nemzet anyagát jelölve meg. Eszerint Nagy Attila Tibor az Ultrahang Plusz műsorában Hegedűs Zsolt helyzetét tette kérdésessé. Mindössze hét hónap telt el a Tisza-kormány megalakulása óta, mégis felmerült a tárcavezető esetleges cseréje.",
+        "Az elemző szerint a miniszter politikai súlya csökkenhetett, és az elmúlt hónapokban az egészségügy terén nem látszott elég nagy előrelépés. A kórházi tragédia előtt is voltak kellemetlen ügyek, például a Szent János Kórház melegvízellátási gondja, amelyről a miniszter saját elmondása szerint a sajtóból értesült.",
+        "Nagy Attila Tibor a miniszter vezetői tapasztalatát és kommunikációját bírálta, orvosi szakmai felkészültségét viszont nem vonta kétségbe. Szerinte egy egész ágazat irányításához ugyanakkor más típusú tapasztalat is kell.",
+        "Az elemző hangsúlyozta, hogy az elhunyt édesanya haláláért személyesen nem Hegedűs Zsolt felel. Politikai felelőssége ugyanakkor abból fakad, hogy hivatalba lépése óta milyen lépéseket tett az ellátórendszer javítása érdekében.",
+        "Szerinte Magyar Péter kényes helyzetbe kerülhet, hiszen a miniszter ilyen rövid időn belüli leváltása a rossz személyi döntés elismerésének tűnhetne. Elképzelhetőnek tartja, hogy a miniszterelnök az első kormányzati év végéig vár a kabinet átfogó értékelésével, de azt sem zárta ki, hogy a politikai helyzet hamarabb változtatásra készteti.",
+        "Az elemző szerint a közösségi médiában rendkívül aktív miniszterelnök nem írt a kórházi tragédiáról, ezzel gyakorlatilag magára hagyta miniszterét. Úgy látja, a tragédia a Tisza karácsonyi kommunikációját is megzavarta, mert a figyelem újra az egészségügy állapotára és a kormányzati felelősségre terelődött."
+      ],
+      "cav": "Az információ egyetlen forrásból, másodkézből származik: az Origo a Magyar Nemzet beszámolóját dolgozta fel. A cikk a tragédia körülményeiről, okáról és a hatóságok lépéseiről nem közöl adatot, és a miniszter vagy a miniszterelnöki sajtóiroda reakcióját sem tartalmazza. Az elemző állításai véleménynek tekintendők, nem megállapított tényeknek.",
+      "op": "Egy anya halála fölött nem a politikai alkudozás a helyes válasz, hanem a tények tisztázása. A kormánynak nem csak azt kell eldöntenie, ki marad a poszton, hanem azt is nyilvánosan megmutatnia, kinek a döntései és mulasztásai vezettek idáig.",
+      "src": [
+        [
+          "Origo",
+          "https://www.origo.hu/belpol/2026/12/hegedus-zsolt-magyar-peter-hallgatas-nagy-attila-tibor"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-f263c642d4de49bb7f",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T13:12:00+00:00",
+      "t": "Rendkívüli figyelmeztetés: a külügy nem javasolja a Kubába utazást az amerikai katonai csapás után",
+      "s": "A magyar külügyminisztérium rendkívüli figyelmeztetést adott ki a Kubába készülő és az ott tartózkodó magyarok számára. A Pénzcentrum beszámolója szerint a döntés az Egyesült Államok december 28-i katonai csapására reagál.",
+      "p": [
+        "A magyar külügyminisztérium kérése szerint a Kubába utazni szándékozó magyarok további tájékoztatásig ne induljanak útnak, a szigeten tartózkodóknak pedig fokozott óvatosságot javasolnak. A Pénzcentrum a külügy közleményére hivatkozva számolt be az intézkedésről.",
+        "A beszámoló szerint az Egyesült Államok december 28-án, kubai idő szerint hajnali három órakor katonai csapást hajtott végre Kuba területén. A magyar tárca közlése alapján azonban egyelőre nincs megerősített információ a támadás okozta károkról, a sérültekről, az áldozatokról és a lehetséges kubai válaszlépésekről.",
+        "A külügy azt is közölte, hogy magyar állampolgár érintettségéről nincs információjuk, a havannai nagykövetség pedig zavartalanul működik. Ugyanakkor a konfliktus és a biztonsági helyzet esetleges további romlására hivatkozva kérik, hogy a magyarok ne utazzanak az országba.",
+        "A Kubában jelenleg tartózkodó magyaroknak azt tanácsolják, maradjanak biztonságos helyen, kerüljék a katonai létesítmények környékét és a tömegrendezvényeket, és csak indokolt esetben induljanak útnak. Mérlegeljék az ország biztonságos elhagyásának lehetőségét, és kövessék a helyi hatóságok utasításait.",
+        "A külügy külön felhívta a figyelmet a Konzinfo Utazom mobilalkalmazás letöltésére, valamint a konzuli védelemre való regisztráció fontosságára. Ez a gyakorlatban azt jelenti, hogy a külföldön tartózkodó állampolgárok ezen keresztül kaphatnak segítséget vészhelyzetben.",
+        "A Pénzcentrum összefoglalójában több nemzetközi hír is szerepel a háttérben. Ezek között az amerikai elnök azon bejelentése is olvasható, hogy a hadsereg megsemmisített egy havannai katonai létesítményt, és további támadást helyezett kilátásba. Ezt a állítást a rendelkezésre álló anyag nem erősíti meg független forrásból.",
+        "Kuba jövőjéről és az esetleges politikai átalakulásról a jelentés szerint továbbra sincs egyértelmű információ."
+      ],
+      "cav": "A cikk a magyar külügyminisztérium közleményére támaszkodik, és a Pénzcentrum összefoglalóját használja, amelyből hiányoznak a károkra, sérültekre és a kubai reakcióra vonatkozó megerősített adatok. Az amerikai elnök havannai létesítmény megsemmisítésére vonatkozó állítását a forrásanyag nem ellenőrzi, így az csak közölt, nem igazolt információ.",
+      "op": "A külügy óvatossága érthető, de a magyar állampolgárok számára most az a legfontosabb, hogy a tájékoztatás pontos és időben érkezzen. Ha a kormányzati kommunikáció a károkról és az áldozatokról továbbra is csak töredékesen szól, a bizonytalanság maga is kockázat. Elvárjuk, hogy a külügy ne hagyja nyitva a kérdéseket, amikor a saját polgárai biztonságáról van szó.",
+      "src": [
+        [
+          "Pénzcentrum",
+          "https://www.penzcentrum.hu/vilag/20261228/rendkivuli-figyelmeztetest-adott-ki-a-magyar-kulugy-a-kubat-ert-tamadas-utan-az-orszagban-levo-magyaroknak-is-uzentek-1211427"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
+    },
+    {
+      "id": "rss-a397432a6d5bda2419",
+      "r": "Külföld",
+      "m": "",
+      "c": "Hírpult",
+      "w": "",
+      "st": "Jelentett",
+      "time": "dec. 28.",
+      "published_at": "2026-12-28T12:58:24+00:00",
+      "t": "Trump precíziós csapást jelentett be Kuba ellen, miközben a sziget gazdasága évek óta zuhan",
+      "s": "Donald Trump bejelentése szerint az Egyesült Államok „precíziós csapást mért Kubára” a szigetország drón- és rakétaprogramjának felszámolása érdekében. A támadás részleteiről a források egyelőre keveset közölnek, a gazdasági helyzetről szóló képet viszont több adat is alátámasztja.",
+      "p": [
+        "Donald Trump hétfőn jelentette be a csapást, de azt, hogy pontosan milyen programról és milyen támadó eszközökről van szó, a rendelkezésre álló információk szerint egyelőre nem tudni. A támadás jól illeszkedik az amerikai elnök Kuba-politikájába, amely az elmúlt hónapokban a szigetország gazdasági szorítására épült, és ez a törekvés a beszámolók szerint sikeres volt.",
+        "Az idei évben egész iparágak omlottak össze. A szállodaláncok egy része kivonult az országból, a korábbi húzóágazatnak számító cukoripar összeroppant, a nikkel kitermelése pedig leállt. A lakosság napi ellátása sem biztosított, a helyiek mindennapjairól szóló beszámolók szerint egy havannai férfi nyugdíja alig fedezi az ünnepi húst. A Telex összefoglalója szerint a karácsonyi asztalokon ezért jórészt hiányoztak a hagyományos fogások, és harminc tojás ára egyhavi átlagfizetésnek felel meg.",
+        "A jelenlegi helyzet gyökerei a forradalomig nyúlnak vissza. Az 1959-es forradalom után Fidel Castro kormánya államosította az amerikai érdekeltségek jelentős részét, így az Egyesült Államok elvesztette befolyását a szigeten. A washingtoni szankciók évtizedeken át korlátozták a gazdasági fejlődést, a kommunista rendszer bukását azonban nem érték el. A Szovjetunió felbomlása után Kuba GDP-je 1989 és 1993 között 35 százalékkal esett vissza, a Venezuelából érkező olaj pedig csak részben pótolta a kieső támogatást.",
+        "A 2026 eleji venezuelai beavatkozás után Kuba végleg elvesztette fő energiaforrását. Az elavult erőművek és a gyenge hálózat mellett az üzemanyaghiány volt az utolsó csepp a pohárban, a kormány májusban jelentette be, hogy elfogyott a gázolaj- és a fűtőolaj-készlete. Az amerikai kikötőkből a Wall Street Journal szerint novemberig több mint 1,6 millió hordónyi üzemanyag ment Kubába, ami azonban a hiány töredéke. Marco Rubio külügyminiszter decemberi állítása szerint az Egyesült Államok már az energiaellátás 80 százalékát biztosítja, a PolitiFactnak nyilatkozó Ricardo Torres közgazdász viszont 13-14 százalékra becsülte ezt az arányt.",
+        "A turizmus, amely komoly devizabevételt hozott, gyakorlatilag összeomlott. A spanyol Meliá nyáron felfüggesztette működését mind a 34 helyi szállodájában, a Kubába járó turisták mindössze 30 százaléka érkezett meg az idén, a szállodák 73 százaléka bezárt. A kanadai Sherritt is felfüggesztette részvételét a nikkel- és kobalttermelésben, a kitermelés június végére leállt. A cukortermelés 1989-es, évi 8 millió tonnás csúcsa után 2019-re 1,3 millió tonnára esett vissza, és tavaly a termelés a 19. század óta először maradt évi 200 ezer tonna alatt.",
+        "A kubai gazdasági miniszter, Joaquín Alonso Vázquez szerint az ország GDP-je idén 12 százalékkal zsugorodhat, ami meghaladja a koronavírus-járvány idején mért 10,9 százalékos csökkenést. A forrásokból az is kiderül, hogy a hivatalos és az informális árfolyam között óriási a különbség, így a lakosság jövedelmének forintban kifejezett értéke is bizonytalan. A beszámolók több pontja második kézből származik, és az amerikai energiaszállítások arányáról szóló adatok is eltérnek egymástól."
+      ],
+      "cav": "A támadás konkrét céljáról és eszközeiről a források nem közölnek információt, így a bejelentés csak Trump szavaira támaszkodik. Az amerikai energiaszállítások arányánál Rubio és Torres adatai között nagy a különbség, a forint-egyenértékek pedig becslések, nem hivatalos számítások.",
+      "op": "Egy ország gazdasági összeomlása nem csupán geopolitikai játszma, a legnagyobb terhet a hétköznapi lakosság viseli, akinek nyugdíja alig elég néhány fél kiló húsra. Ha egy katonai lépést nemzetbiztonsági indokkal jelentenek be, azt konkrétan kell igazolni, különben joggal kérdezhetjük, hogy valóban a biztonság a cél-e.",
+      "src": [
+        [
+          "Telex",
+          "https://telex.hu/gazdasag/2026/12/28/kuba-gazdasag-osszeomlas-trump-cukoripar-turizmus-gdp"
+        ]
+      ],
+      "img": "",
+      "imgs": "",
+      "imgl": "",
+      "cred": "",
+      "ai_edited": true
     }
   ]
 }
