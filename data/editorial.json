@@ -20809,7 +20809,7 @@
       "m": "",
       "c": "Hírpult",
       "w": "",
-      "st": "Jelentett",
+      "st": "Megerősített",
       "time": "dec. 30.",
       "published_at": "2026-12-30T09:30:00+00:00",
       "t": "Eltűnt a brazil kapus a hajóbaleset után, akinek 11 hónapos kisfia is meghalt",
@@ -20827,6 +20827,10 @@
         [
           "Origo",
           "https://www.origo.hu/sport/sport-futball/2026/12/diogenes-vinicius-da-silva-hajo-baleset-santos-neymar"
+        ],
+        [
+          "Csakfoci",
+          "https://www.csakfoci.hu/kulfoldi-foci/tragedia-elhunyt-a-hajobalesetet-szenvedett-25-eves-kapus"
         ]
       ],
       "img": "",
